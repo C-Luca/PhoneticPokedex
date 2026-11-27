@@ -1,0 +1,31 @@
+task,feature_set,model,species_id,name,evolution_chain_id,fold,y_true,y_pred,y_prob,ipa_transcription,arpabet_transcription,pronunciation_source,weight,evolution_stage,primary_type,ac_duration_sec,ac_centroid_mean,ac_f0_median,error_type
+evolution,Acoustic,RandomForest,246,Larvitar,126,3,0,1,0.7668576708092497,/ˈlɑːɹvətɑːɹ/,L AA1 R V AH0 T AA0 R,pokemonlp_wiki,720,0,rock,0.8591383219954648,1585.1214599609375,160.71538371704548,False_Positive
+evolution,Acoustic,RandomForest,129,Magikarp,64,0,0,1,0.7163260481897913,/ˈmædʒɪkɑːɹp/,M AE1 JH IH0 K AA0 R P,pokemonlp_wiki,100,0,water,0.7430385487528345,1555.3948974609375,154.87613210544217,False_Positive
+evolution,Acoustic,RandomForest,524,Roggenrola,268,3,0,1,0.701603682478575,/ˌɹɑːɡənˈɹoʊlə/,R AA2 G AH0 N R OW1 L AH0,pokemonlp_wiki,180,0,rock,0.905578231292517,1322.7283935546875,172.0624642129252,False_Positive
+evolution,Acoustic,RandomForest,550,Basculin,280,0,0,1,0.7015372893477877,/ˈbæskjuːlɪn/,B AE1 S K Y UW0 L IH0 N,pokemonlp_wiki,180,0,water,0.7894784580498866,2082.3212890625,156.80450464496434,False_Positive
+evolution,Acoustic,RandomForest,81,Magnemite,34,0,0,1,0.6871436963141211,/ˈmæɡnəmaɪt/,M AE1 G N AH0 M AY0 T,pokemonlp_wiki,60,0,electric,0.8591383219954648,1834.773193359375,154.35520110627905,False_Positive
+evolution,Acoustic,RandomForest,636,Larvesta,324,3,0,1,0.6786418936203326,/lɑːɹˈvɛstə/,L AA0 R V EH1 S T AH0,pokemonlp_wiki,288,0,bug,0.7894784580498866,2276.443359375,154.6823613775151,False_Positive
+evolution,Acoustic,RandomForest,917,Tarountula,482,0,0,1,0.6723521143070361,/təˈɹaʊntʃələ/,T AH0 R AW1 N CH AH0 L AH0,pokemonlp_wiki,40,0,bug,0.7894784580498866,1888.0975341796875,168.3840147789769,False_Positive
+evolution,Acoustic,RandomForest,449,Hippopotas,233,3,0,1,0.6648681870828653,/hɪpoʊpəˈtɑːs/,HH IH0 P OW0 P AH0 T AA1 S,pokemonlp_wiki,495,0,ground,0.8359183673469388,2411.40966796875,131.74536129032003,False_Positive
+evolution,Acoustic,RandomForest,307,Meditite,152,1,0,1,0.6533013535170592,/ˈmɛdətaɪt/,M EH1 D AH0 T AY0 T,pokemonlp_wiki,112,0,fighting,0.7894784580498866,2304.1474609375,153.0728702108357,False_Positive
+evolution,Acoustic,RandomForest,554,Darumaka,282,0,0,1,0.6511234163457916,/dɑːɹuːˈmɑːkə/,D AA0 R UW0 M AA1 K AH0,pokemonlp_wiki,375,0,fire,0.905578231292517,1684.1015625,170.7375999457775,False_Positive
+evolution,Acoustic,RandomForest,664,Scatterbug,342,0,0,1,0.6489731985813985,/ˈskætɚbʌɡ/,S K AE1 T ER0 B AH0 G,pokemonlp_wiki,25,0,bug,0.7430385487528345,2327.7158203125,150.73757898149714,False_Positive
+evolution,Acoustic,RandomForest,410,Shieldon,212,2,0,1,0.6467617374691503,/ˈʃiːldɑːn/,SH IY1 L D AA0 N,pokemonlp_wiki,570,0,rock,0.8359183673469388,1777.1339111328125,157.42233210234355,False_Positive
+evolution,Acoustic,RandomForest,924,Tandemaus,485,4,0,1,0.6368773204696409,/ˈtændəmaʊs/,T AE1 N D AH0 M AW0 S,pokemonlp_wiki,18,0,normal,0.8591383219954648,2443.64111328125,149.92345084671246,False_Positive
+evolution,Acoustic,RandomForest,216,Teddiursa,110,1,0,1,0.6345717775529679,/tɛdiːˈɝːsə/,T EH0 D IY0 ER1 S AH0,pokemonlp_wiki,88,0,normal,0.8126984126984127,2435.887451171875,173.18134588030242,False_Positive
+evolution,Acoustic,RandomForest,846,Arrokuda,445,3,0,1,0.6337225475693891,/ˌɛrəˈkuːdə/,EH2 R AH0 K UW1 D AH0,pokemonlp_wiki,10,0,water,0.7662585034013606,1550.312744140625,172.6070109333391,False_Positive
+evolution,Acoustic,RandomForest,705,Sliggoo,362,0,1,0,0.3008957624716921,/ˈslɪɡuː/,S L IH1 G UW0,pokemonlp_wiki,175,1,dragon,0.603718820861678,2670.197265625,190.30650861174408,False_Negative
+evolution,Acoustic,RandomForest,732,Trumbeak,377,4,1,0,0.3201557572282709,/ˈtɹʌmːbiːk/,T R AH1 M B IY0 K,pokemonlp_wiki,148,1,normal,0.5108390022675737,2008.0650634765625,134.15592977041115,False_Negative
+evolution,Acoustic,RandomForest,762,Steenee,392,2,1,0,0.351206497942525,/ˈstiːniː/,S T IY1 N IY0,pokemonlp_wiki,82,1,grass,0.603718820861678,3041.269775390625,204.1293720738801,False_Negative
+evolution,Acoustic,RandomForest,665,Spewpa,342,0,1,0,0.3539616728663536,/ˈspjuːpə/,S P Y UW1 P AH0,pokemonlp_wiki,84,1,bug,0.6501587301587302,2797.748291015625,174.88920517800065,False_Negative
+evolution,Acoustic,RandomForest,44,Gloom,18,4,1,0,0.3572722293176443,/ˈɡluːm/,G L UW1 M,pokemonlp_wiki,86,1,grass,0.5340589569160997,1322.4508056640625,136.4654077625667,False_Negative
+evolution,Acoustic,RandomForest,113,Chansey,51,2,1,0,0.3633888739718736,/ˈtʃænsiː/,CH AE1 N S IY0,pokemonlp_wiki,346,1,normal,0.626938775510204,3232.98681640625,182.1023214949828,False_Negative
+evolution,Acoustic,RandomForest,242,Blissey,51,2,1,0,0.3718189218608014,/ˈblɪsiː/,B L IH1 S IY0,pokemonlp_wiki,468,2,normal,0.5108390022675737,2810.243896484375,170.4760204239149,False_Negative
+evolution,Acoustic,RandomForest,310,Manectric,153,4,1,0,0.3748541977847224,/meɪˈnɛktɹɪk/,M EY0 N EH1 K T R IH0 K,pokemonlp_wiki,402,1,electric,0.6733786848072563,1774.802001953125,173.71613831712307,False_Negative
+evolution,Acoustic,RandomForest,419,Floatzel,216,0,1,0,0.3760627519970504,/ˈfloʊtsəl/,F L OW1 T S AH0 L,pokemonlp_wiki,335,1,water,0.626938775510204,2839.715087890625,170.43776927484203,False_Negative
+evolution,Acoustic,RandomForest,811,Thwackey,430,2,1,0,0.3802833301397123,/ˈθwækiː/,TH W AE1 K IY0,pokemonlp_wiki,140,1,grass,0.5340589569160997,2094.455810546875,194.47822883084973,False_Negative
+evolution,Acoustic,RandomForest,208,Steelix,41,1,1,0,0.38102962178129,/ˈstiːlɪks/,S T IY1 L IH0 K S,pokemonlp_wiki,4000,1,steel,0.6965986394557823,3864.1005859375,159.73451956269636,False_Negative
+evolution,Acoustic,RandomForest,670,Floette,344,2,1,0,0.3837753433707854,/floʊˈɛt/,F L OW0 EH1 T,pokemonlp_wiki,9,1,fairy,0.5340589569160997,2401.41943359375,174.1448933820032,False_Negative
+evolution,Acoustic,RandomForest,461,Weavile,109,3,1,0,0.3840473762701019,/ˈwiːvaɪl/,W IY1 V AY0 L,pokemonlp_wiki,340,1,dark,0.5804988662131519,1391.919189453125,136.86535802036565,False_Negative
+evolution,Acoustic,RandomForest,97,Hypno,42,1,1,0,0.3843365677418157,/ˈhɪpnoʊ/,HH IH1 P N OW0,pokemonlp_wiki,756,1,psychic,0.603718820861678,1443.47119140625,181.32829584563092,False_Negative
+evolution,Acoustic,RandomForest,583,Vanillish,296,4,1,0,0.3851436347286013,/vəˈnɪlɪʃ/,V AH0 N IH1 L IH0 SH,pokemonlp_wiki,410,1,ice,0.6965986394557823,2244.6513671875,179.25068896717767,False_Negative

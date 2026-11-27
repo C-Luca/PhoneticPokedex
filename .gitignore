@@ -1,0 +1,16 @@
+# Specificații locale
+SPEC.md
+
+# Python cache & environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Phonetic Pokédex — Interactive Presentation & Acoustic Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="/static/vendor/chart.umd.min.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <!-- Hidden shared audio element for Web Audio API oscilloscope + playback -->
+  <audio id="pokedex-audio" crossorigin="anonymous" preload="none"></audio>
+
+  <!-- Tactile Pokédex Chassis Header -->
+  <header class="pokedex-chassis">
+    <div class="chassis-inner">
+      <div class="chassis-brand">
+        <div id="scanner-lens" class="scanner-lens" title="Acoustic Scanner Lens">
+          <div class="lens-glass">
+            <span class="lens-specular"></span>
+          </div>
+        </div>
+        <div class="status-leds" aria-hidden="true">
+          <span class="led led-red" title="Symbolic IPA Track"></span>
+          <span class="led led-yellow" title="Acoustic Waveform Track"></span>
+          <span class="led led-green" title="Hybrid Model Track"></span>
+        </div>
+        <div class="brand-copy">
+          <div class="brand-kicker">COMPUTATIONAL PHONETICS FIELD MANUAL · BOUBA / KIKI LAB</div>
+          <h1 class="brand-title">THE PHONETIC POKÉDEX</h1>
+        </div>
+      </div>
+
+      <div class="chassis-status">
+        <span id="audio-status-pill" class="chassis-pill">STANDBY · 982 SPECIMENS</span>
+      </div>
+    </div>
+
+    <!-- Hardware Mode Switcher Bar -->
+    <nav class="mode-bar" aria-label="Lab Modes">
+      <div class="mode-bar-inner">
+        <button class="mode-btn is-active" data-mode="briefing" type="button">
+          <span class="mode-num">01</span>
+          <span class="mode-label">FIELD BRIEFING</span>
+        </button>
+        <button class="mode-btn" data-mode="arena" type="button">
+          <span class="mode-num">02</span>
+          <span class="mode-label">BATTLE ARENA</span>
+        </button>
+        <button class="mode-btn" data-mode="pokedex" type="button">
+          <span class="mode-num">03</span>
+          <span class="mode-label">PHONETIC POKÉDEX</span>
+        </button>
+        <button class="mode-btn" data-mode="labnotes" type="button">
+          <span class="mode-num">04</span>
+          <span class="mode-label">LAB NOTES</span>
+        </button>
+        <button class="mode-btn" data-mode="fossil" type="button">
+          <span class="mode-num">05</span>
+          <span class="mode-label">FOSSIL LAB</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="lab-shell">
+    <!-- ==================== MODE 01: FIELD BRIEFING ==================== -->
+    <section id="mode-briefing" class="mode-view is-active" aria-labelledby="tab-briefing">
+      <div class="hero-split instrument-panel corner-ticks">
+        <div class="hero-copy">
+          <div class="eyebrow-tag">
+            <svg class="inline-svg" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="1.8" />
+              <circle cx="12" cy="12" r="2.8" fill="none" stroke="currentColor" stroke-width="1.8" />
+            </svg>
+            PHONETICS RESEARCH QUESTION
+          </div>
+          <h2 class="hero-headline">
+            Can machines hear the <em>Bouba / Kiki</em> effect directly from physical sound waves better than from discrete IPA symbols?
+          </h2>
+          <p class="hero-lead">
+            Classic <em>Pokémonastics</em> studies transcribe Pokémon names into discrete phonemes (IPA/ARPAbet). This lab tests whether extracting continuous physical acoustics from controlled single-voice neural speech (<code>en-US-GuyNeural</code>) captures gradient sound-symbolic cues—pitch, spectral tilt, harmonicity, and duration—that symbolic categories flatten away.
+          </p>
+          <div class="hero-actions">
+            <button class="btn-hardware btn-primary" data-goto="arena" type="button">
+              Inspect Benchmark Proofs
+              <svg class="inline-svg" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 10h12m-5-5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="btn-hardware btn-secondary" data-goto="fossil" type="button">
+              Synthesize New Name
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-ledger" id="overview-ledger">
+          <div class="ledger-header">CORPUS &amp; EXPERIMENT TELEMETRY</div>
+          <div class="ledger-grid" id="overview-telemetry-rows">
+            <div class="ledger-skeleton">Loading corpus metrics…</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Prototype Duel: Pichu vs Snorlax -->
+      <div class="section-divider">
+        <span class="divider-line"></span>
+        <span class="divider-label">
+          <svg class="inline-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 12h3l2-6 4 12 3-9 2 3h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          PROTOTYPE ACOUSTIC DUEL · LIGHT/KIKI VS. HEAVY/BOUBA
+        </span>
+        <span class="divider-line"></span>
+      </div>
+
+      <div class="duel-grid" id="prototype-duel">
+        <article class="instrument-panel corner-ticks duel-card" id="duel-pichu">
+          <div class="duel-loading">Loading #0172 Pichu…</div>
+        </article>
+        <article class="instrument-panel corner-ticks duel-card" id="duel-snorlax">
+          <div class="duel-loading">Loading #0143 Snorlax…</div>
+        </article>
+      </div>
+
+      <!-- Expandable Acoustic Case Study Nuance Panel -->
+      <div class="instrument-panel case-study-panel">
+        <div class="case-study-bar">
+          <div>
+            <div class="mono-label">SPECTRAL NUANCE · PICHU VS. SNORLAX</div>
+            <p class="case-study-note">
+              Why does <strong>Snorlax</strong> show a higher mean spectral centroid (<code>3226 Hz</code> vs. <code>1632 Hz</code>)? Its high-frequency <code>/s/</code> edges raise the utterance average while its vocalic core stays long (<code>0.81s</code>) and deep-pitched (<code>136.4 Hz</code> vs. <code>167.6 Hz</code>).
+            </p>
+          </div>
+          <button id="toggle-case-study-btn" class="btn-hardware btn-secondary" type="button" aria-expanded="false">
+            View Full Spectrogram Comparison
+          </button>
+        </div>
+        <div id="case-study-drawer" class="case-study-drawer" hidden>
+          <img
+            src="/api/plots/acoustic_case_study.png"
+            alt="Side-by-side waveform and Mel-spectrogram with spectral centroid comparing Pichu and Snorlax"
+            class="plot-frame"
+          />
+        </div>
+      </div>
+
+      <!-- Horizontal Methodology Strip -->
+      <div class="section-divider">
+        <span class="divider-line"></span>
+        <span class="divider-label">METHODOLOGY &amp; ANTI-LEAKAGE PROTOCOL</span>
+        <span class="divider-line"></span>
+      </div>
+
+      <div class="method-strip instrument-panel">
+        <div class="method-step">
+          <div class="step-tag">STAGE 01</div>
+          <h3>Canonical Corpus</h3>
+          <p><code>1,025</code> default species filtered strictly to <code>^[A-Za-z]+$</code> → <strong>982 Pokémon</strong> across <code>508</code> evolutionary chains.</p>
+        </div>
+        <div class="method-arrow" aria-hidden="true">→</div>
+        <div class="method-step">
+          <div class="step-tag">STAGE 02</div>
+          <h3>Dual Realization</h3>
+          <p>Canonical General American <code>IPA</code> &rarr; <code>ARPAbet</code> transcriptions paired with single-voice neural TTS (<code>en-US-GuyNeural</code>), trimmed at <code>top_db=25</code>.</p>
+        </div>
+        <div class="method-arrow" aria-hidden="true">→</div>
+        <div class="method-step">
+          <div class="step-tag">STAGE 03</div>
+          <h3>4 Feature Tracks</h3>
+          <p>
+            <span class="dot-tag dot-ipa">IPA (18)</span>
+            <span class="dot-tag dot-ac">Acoustic (40)</span>
+            <span class="dot-tag dot-hyb">Hybrid (58)</span>
+            <span class="dot-tag dot-dtw">DTW-KNN</span>
+          </p>
+        </div>
+        <div class="method-arrow" aria-hidden="true">→</div>
+        <div class="method-step method-leakage">
+          <div class="leakage-badge">
+            <svg class="inline-svg" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3l7 3v6c0 4.5-3 8.2-7 9.5C8 20.2 5 16.5 5 12V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            ZERO FAMILY LEAKAGE
+          </div>
+          <p><code>StratifiedGroupKFold</code> grouped by <code>evolution_chain_id</code>: <em>Pichu</em> &amp; <em>Pikachu</em> never split across train/test.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MODE 02: BATTLE ARENA ==================== -->
+    <section id="mode-arena" class="mode-view" aria-labelledby="tab-arena">
+      <div class="arena-toolbar instrument-panel">
+        <div class="task-pills" role="tablist" aria-label="Benchmark Tasks">
+          <button class="task-pill is-active" data-arena-task="evolution" type="button">
+            Task 1: Evolution Stage <span class="pill-n">N=810</span>
+          </button>
+          <button class="task-pill" data-arena-task="weight_extreme" type="button">
+            Task 2: Weight Extremes <span class="pill-n">N=591</span>
+          </button>
+          <button class="task-pill" data-arena-task="regression" type="button">
+            Task 3: Continuous Regression <span class="pill-n">N=982</span>
+          </button>
+        </div>
+
+        <div class="view-toggle" id="arena-chart-toggle">
+          <button class="toggle-chip is-active" data-arena-view="interactive" type="button">Interactive Bars (± SD)</button>
+          <button class="toggle-chip" data-arena-view="roc" type="button">Pooled OOF ROC / R² Plot</button>
+        </div>
+      </div>
+
+      <div class="arena-main-grid">
+        <div class="instrument-panel corner-ticks arena-chart-panel">
+          <div class="panel-head">
+            <div>
+              <div class="mono-label" id="arena-chart-kicker">5-FOLD GROUPED NESTED CV</div>
+              <h2 class="panel-title" id="arena-chart-title">Evolution Stage Classification (ROC-AUC)</h2>
+            </div>
+            <div class="legend-strip" id="arena-legend-strip">
+              <span class="leg-item"><i style="background:#1E9E76"></i>IPA</span>
+              <span class="leg-item"><i style="background:#D96B1B"></i>Acoustic</span>
+              <span class="leg-item"><i style="background:#6357A6"></i>Hybrid</span>
+              <span class="leg-item" id="leg-dtw"><i style="background:#C53076"></i>DTW_KNN</span>
+            </div>
+          </div>
+
+          <div id="arena-interactive-wrap" class="chart-stage">
+            <canvas id="arena-chart"></canvas>
+          </div>
+          <div id="arena-plot-wrap" class="chart-stage-img" hidden>
+            <img id="arena-static-plot" class="plot-frame" alt="Task ROC or Regression Plot" />
+          </div>
+        </div>
+
+        <aside class="arena-side-stack">
+          <div class="instrument-panel callout-paradox">
+            <div class="mono-label">COMPUTATIONAL PHONETICS INSIGHT</div>
+            <h3 class="callout-title">The <code>DTW-KNN</code> Paradox</h3>
+            <p id="paradox-copy">
+              Length-normalized CMVN Dynamic Time Warping strips away absolute utterance duration and global pitch (<code>F0</code>)—our two strongest individual acoustic predictors—yet still clears chance (<code>AUC = 0.631</code> on Weight Extremes; <code>0.572</code> on Evolution) purely from normalized spectral shape trajectory.
+            </p>
+          </div>
+
+          <div class="instrument-panel arena-winners-panel">
+            <div class="mono-label">TOP MODEL WINNERS BY FEATURE TRACK</div>
+            <div id="arena-winners-list" class="winners-list"></div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Statistical Significance Verdict Panel -->
+      <div class="instrument-panel corner-ticks stats-panel">
+        <div class="panel-head">
+          <div>
+            <div class="mono-label">PAIRED OUT-OF-FOLD HYPOTHESIS TESTS</div>
+            <h3 class="panel-title">Statistical Significance Verdict (DeLong · 5,000-Resample Bootstrap · McNemar)</h3>
+          </div>
+          <div class="view-toggle">
+            <button class="toggle-chip is-active" data-stat-scope="headline" type="button">Headline &amp; DTW Comparisons</button>
+            <button class="toggle-chip" data-stat-scope="all" type="button">All Matched Families</button>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table" id="stats-table">
+            <thead>
+              <tr>
+                <th>Task</th>
+                <th>Model A → Model B</th>
+                <th>OOF AUC (A → B)</th>
+                <th>ΔAUC (95% Bootstrap CI)</th>
+                <th>DeLong p</th>
+                <th>Bootstrap p</th>
+                <th>McNemar p</th>
+                <th>Verdict</th>
+              </tr>
+            </thead>
+            <tbody id="stats-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MODE 03: PHONETIC POKÉDEX ==================== -->
+    <section id="mode-pokedex" class="mode-view" aria-labelledby="tab-pokedex">
+      <div class="pokedex-workspace">
+        <!-- Left Scanner Pane -->
+        <aside class="instrument-panel scanner-pane">
+          <div class="scanner-controls">
+            <div class="search-box">
+              <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2" />
+                <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <input id="dex-search" type="search" placeholder="Search name or #0143…" autocomplete="off" />
+            </div>
+
+            <div class="dex-filter-chips">
+              <button class="filter-chip is-active" data-dex-filter="all" type="button">All (982)</button>
+              <button class="filter-chip" data-dex-filter="weight" type="button">Task 2 Weight</button>
+              <button class="filter-chip" data-dex-filter="evolution" type="button">Task 1 Evo</button>
+              <button class="filter-chip" data-dex-filter="disagree" type="button">IPA ≠ Acoustic</button>
+            </div>
+
+            <div class="type-select-row">
+              <label for="dex-type-select" class="mono-label">PRIMARY TYPE</label>
+              <select id="dex-type-select" class="hardware-select">
+                <option value="all">All Types</option>
+              </select>
+            </div>
+            <div id="dex-count-readout" class="dex-count-readout">982 specimens matched</div>
+          </div>
+
+          <div id="dex-list" class="dex-list" role="listbox" aria-label="Pokémon Specimens"></div>
+        </aside>
+
+        <!-- Right Acoustic Dossier Pane -->
+        <div class="dossier-pane" id="dex-dossier">
+          <div class="instrument-panel dossier-placeholder">Loading specimen dossier…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MODE 04: LAB NOTES ==================== -->
+    <section id="mode-labnotes" class="mode-view" aria-labelledby="tab-labnotes">
+      <div class="arena-toolbar instrument-panel">
+        <div class="task-pills">
+          <button class="task-pill is-active" data-lab-task="weight_extreme" type="button">
+            Weight Extremes (Light/Kiki vs. Heavy/Bouba)
+          </button>
+          <button class="task-pill" data-lab-task="evolution" type="button">
+            Evolution Stage (Unevolved vs. Evolved)
+          </button>
+        </div>
+
+        <div class="view-toggle">
+          <button class="toggle-chip is-active" data-lab-chart="interactive" type="button">Interactive Coefficients</button>
+          <button class="toggle-chip" data-lab-chart="static" type="button">Saved 300 DPI Plot</button>
+        </div>
+      </div>
+
+      <!-- What the Models Learned -->
+      <div class="instrument-panel corner-ticks coef-panel">
+        <div class="panel-head">
+          <div>
+            <div class="mono-label">WHAT THE MODELS ACTUALLY LEARNED · STANDARDIZED LOGISTIC COEFFICIENTS</div>
+            <h2 class="panel-title" id="lab-coef-title">Kiki / Light (−) vs. Bouba / Heavy (+) Feature Weights</h2>
+          </div>
+          <div class="legend-strip">
+            <span class="leg-item"><i style="background:#2B6CB0"></i>Kiki / Unevolved / Light (−)</span>
+            <span class="leg-item"><i style="background:#C53076"></i>Bouba / Evolved / Heavy (+)</span>
+          </div>
+        </div>
+
+        <div id="lab-coef-interactive" class="coef-dual-grid">
+          <div class="coef-col">
+            <h3 class="coef-subtitle"><span class="dot-tag dot-ipa">IPA Features</span> Top 12 by |coef|</h3>
+            <div class="coef-canvas-wrap"><canvas id="coef-chart-ipa"></canvas></div>
+          </div>
+          <div class="coef-col">
+            <h3 class="coef-subtitle"><span class="dot-tag dot-ac">Acoustic Features</span> Top 14 by |coef|</h3>
+            <div class="coef-canvas-wrap"><canvas id="coef-chart-ac"></canvas></div>
+          </div>
+        </div>
+        <div id="lab-coef-static" class="chart-stage-img" hidden>
+          <img id="lab-coef-img" class="plot-frame" alt="Standardized LogisticRegression Coefficients" />
+        </div>
+      </div>
+
+      <!-- Error Analysis Sub-tabs -->
+      <div class="instrument-panel corner-ticks error-lab-panel">
+        <div class="panel-head">
+          <div class="subtab-bar">
+            <button class="subtab-btn is-active" data-error-tab="decoys" type="button">
+              Team Rocket's Decoys (High-Confidence Errors)
+            </button>
+            <button class="subtab-btn" data-error-tab="showdown" type="button">
+              Acoustic vs. IPA Showdown (Disagreements)
+            </button>
+          </div>
+          <div id="error-model-toggle" class="view-toggle">
+            <button class="toggle-chip is-active" data-error-track="Acoustic" type="button">Best Acoustic Model</button>
+            <button class="toggle-chip" data-error-track="IPA" type="button">Best IPA Model</button>
+          </div>
+        </div>
+
+        <div id="error-analysis-body" class="error-columns"></div>
+      </div>
+    </section>
+
+    <!-- ==================== MODE 05: FOSSIL LAB ==================== -->
+    <section id="mode-fossil" class="mode-view" aria-labelledby="tab-fossil">
+      <div class="instrument-panel corner-ticks fossil-synth-panel">
+        <div class="fossil-header">
+          <div>
+            <div class="eyebrow-tag">
+              <svg class="inline-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2a9 9 0 100 18 7 7 0 010-14 5 5 0 010 10 3 3 0 010-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              LIVE ACOUSTIC &amp; SYMBOLIC SYNTHESIZER
+            </div>
+            <h2 class="panel-title">Invent a New Pokémon Name — Live Sound-Symbolism Inference</h2>
+            <p class="fossil-sub">
+              Type any invented alphabetic name below. The backend synthesizes live neural speech (<code>en-US-GuyNeural</code>), runs the exact <code>g2p_en</code> + <code>librosa</code> pipeline, and evaluates all 6 exported classifiers + 2 regressors.
+            </p>
+          </div>
+        </div>
+
+        <form id="fossil-form" class="fossil-form" novalidate>
+          <div class="fossil-input-wrap">
+            <input
+              id="fossil-input"
+              type="text"
+              maxlength="24"
+              placeholder="Enter invented creature name (e.g. Drakono, Kipix, Moluna)…"
+              autocomplete="off"
+              required
+            />
+            <button id="fossil-submit-btn" class="btn-hardware btn-primary" type="submit">
+              Synthesize &amp; Analyze
+            </button>
+          </div>
+          <div class="preset-row">
+            <span class="mono-label">PRE-CACHED OFFLINE PRESETS:</span>
+            <button class="preset-chip" data-preset="Kipix" type="button">Kipix</button>
+            <button class="preset-chip" data-preset="Moluna" type="button">Moluna</button>
+            <button class="preset-chip" data-preset="Gorgadon" type="button">Gorgadon</button>
+            <button class="preset-chip" data-preset="Zippit" type="button">Zippit</button>
+          </div>
+          <div id="fossil-feedback" class="fossil-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div id="fossil-output" class="fossil-output" hidden></div>
+    </section>
+  </main>
+</body>
+</html>

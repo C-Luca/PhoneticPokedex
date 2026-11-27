@@ -1,0 +1,247 @@
+{
+  "n_rows": 982,
+  "n_ipa_features": 18,
+  "n_acoustic_features": 40,
+  "n_hybrid_features": 58,
+  "acoustic_features_preserved_bit_for_bit": true,
+  "pronunciation_source_counts": {
+    "pokemonlp_wiki": 977,
+    "manual_verified": 4,
+    "bulbapedia": 1
+  },
+  "short_signal_guard_count": 0,
+  "short_signal_guards": [],
+  "trimmed_duration_stats": {
+    "min": 0.3947392290249433,
+    "p05": 0.5340589569160997,
+    "median": 0.6965986394557823,
+    "p95": 0.8823582766439909,
+    "max": 0.9984580498866212
+  },
+  "duration_outliers": [],
+  "nan_counts_per_feature": {},
+  "inf_counts_total": 0,
+  "zero_variance_features": [],
+  "mfcc_seq_frame_length_stats": {
+    "n_sequences": 982,
+    "min": 18,
+    "median": 31.0,
+    "max": 44
+  },
+  "sample_transcriptions": [
+    {
+      "species_id": 1,
+      "name": "Bulbasaur",
+      "ipa_transcription": "/ˈbʊlbəsɔːɹ/",
+      "arpabet_transcription": "B UH1 L B AH0 S AO0 R",
+      "pronunciation_source": "pokemonlp_wiki",
+      "ac_duration_sec": 0.72
+    },
+    {
+      "species_id": 6,
+      "name": "Charizard",
+      "ipa_transcription": "/ˈtʃɑːɹɪzɑːɹd/",
+      "arpabet_transcription": "CH AA1 R IH0 Z AA0 R D",
+      "pronunciation_source": "pokemonlp_wiki",
+      "ac_duration_sec": 0.697
+    },
+    {
+      "species_id": 25,
+      "name": "Pikachu",
+      "ipa_transcription": "/ˈpiːkətʃuː/",
+      "arpabet_transcription": "P IY1 K AH0 CH UW0",
+      "pronunciation_source": "pokemonlp_wiki",
+      "ac_duration_sec": 0.743
+    },
+    {
+      "species_id": 39,
+      "name": "Jigglypuff",
+      "ipa_transcription": "/ˈdʒɪɡliːpʌf/",
+      "arpabet_transcription": "JH IH1 G L IY0 P AH0 F",
+      "pronunciation_source": "pokemonlp_wiki",
+      "ac_duration_sec": 0.673
+    },
+    {
+      "species_id": 76,
+      "name": "Golem",
+      "ipa_transcription": "/ˈɡɔːləm/",
+      "arpabet_transcription": "G AO1 L AH0 M",
+      "pronunciation_source": "pokemonlp_wiki",
+      "ac_duration_sec": 0.65
+    },
+    {
+      "species_id": 123,
+      "name": "Scyther",
+      "ipa_transcription": "/ˈsaɪθɚ/",
+      "arpabet_transcription": "S AY1 TH ER0",
+      "pronunciation_source": "pokemonlp_wiki",
+      "ac_duration_sec": 0.58
+    },
+    {
+      "species_id": 143,
+      "name": "Snorlax",
+      "ipa_transcription": "/ˈsnɔːɹlæks/",
+      "arpabet_transcription": "S N AO1 R L AE0 K S",
+      "pronunciation_source": "pokemonlp_wiki",
+      "ac_duration_sec": 0.813
+    },
+    {
+      "species_id": 151,
+      "name": "Mew",
+      "ipa_transcription": "/ˈmjuː/",
+      "arpabet_transcription": "M Y UW1",
+      "pronunciation_source": "pokemonlp_wiki",
+      "ac_duration_sec": 0.534
+    },
+    {
+      "species_id": 172,
+      "name": "Pichu",
+      "ipa_transcription": "/ˈpiːtʃu/",
+      "arpabet_transcription": "P IY1 CH UW0",
+      "pronunciation_source": "pokemonlp_wiki",
+      "ac_duration_sec": 0.58
+    },
+    {
+      "species_id": 321,
+      "name": "Wailord",
+      "ipa_transcription": "/ˈweɪlɔːɹd/",
+      "arpabet_transcription": "W EY1 L AO0 R D",
+      "pronunciation_source": "pokemonlp_wiki",
+      "ac_duration_sec": 0.673
+    }
+  ],
+  "exploratory_point_biserial_top5": {
+    "task_evolution": {
+      "ipa_top5": [
+        {
+          "feature": "ipa_n_phonemes",
+          "r": 0.31773730945222994,
+          "p_value": 1.8564757095307876e-20,
+          "n": 810
+        },
+        {
+          "feature": "ipa_n_syllables",
+          "r": 0.2597962517595142,
+          "p_value": 5.828997268716855e-14,
+          "n": 810
+        },
+        {
+          "feature": "ipa_n_vowels",
+          "r": 0.2597962517595142,
+          "p_value": 5.828997268716855e-14,
+          "n": 810
+        },
+        {
+          "feature": "ipa_n_consonants",
+          "r": 0.25239846256108633,
+          "p_value": 3.0845852510700896e-13,
+          "n": 810
+        },
+        {
+          "feature": "ipa_prop_voiceless_obstruents",
+          "r": -0.09203189720781874,
+          "p_value": 0.008772562855193462,
+          "n": 810
+        }
+      ],
+      "acoustic_top5": [
+        {
+          "feature": "ac_duration_sec",
+          "r": 0.2736978467593251,
+          "p_value": 2.2012809673057887e-15,
+          "n": 810
+        },
+        {
+          "feature": "ac_mfcc_11_std",
+          "r": 0.15979039886625523,
+          "p_value": 4.87522519365611e-06,
+          "n": 810
+        },
+        {
+          "feature": "ac_mfcc_4_mean",
+          "r": -0.12724295961273552,
+          "p_value": 0.0002827932119040198,
+          "n": 810
+        },
+        {
+          "feature": "ac_mfcc_13_std",
+          "r": 0.12546148602817458,
+          "p_value": 0.0003444708231826526,
+          "n": 810
+        },
+        {
+          "feature": "ac_f0_median",
+          "r": -0.12414196037257148,
+          "p_value": 0.00039801959872733355,
+          "n": 810
+        }
+      ]
+    },
+    "task_weight_extreme": {
+      "ipa_top5": [
+        {
+          "feature": "ipa_n_phonemes",
+          "r": 0.2668453633583385,
+          "p_value": 4.300634521011081e-11,
+          "n": 591
+        },
+        {
+          "feature": "ipa_n_syllables",
+          "r": 0.2249018726485047,
+          "p_value": 3.2601654619776554e-08,
+          "n": 591
+        },
+        {
+          "feature": "ipa_n_vowels",
+          "r": 0.2249018726485047,
+          "p_value": 3.2601654619776554e-08,
+          "n": 591
+        },
+        {
+          "feature": "ipa_n_consonants",
+          "r": 0.20814901326722202,
+          "p_value": 3.2989376217713337e-07,
+          "n": 591
+        },
+        {
+          "feature": "ipa_prop_voiceless_obstruents",
+          "r": -0.1712982705293015,
+          "p_value": 2.832746162906773e-05,
+          "n": 591
+        }
+      ],
+      "acoustic_top5": [
+        {
+          "feature": "ac_duration_sec",
+          "r": 0.2653435230767237,
+          "p_value": 5.5704858191565516e-11,
+          "n": 591
+        },
+        {
+          "feature": "ac_mfcc_13_std",
+          "r": 0.24571695511637598,
+          "p_value": 1.413726618441727e-09,
+          "n": 591
+        },
+        {
+          "feature": "ac_mfcc_4_mean",
+          "r": -0.21196619775385603,
+          "p_value": 1.978895891752424e-07,
+          "n": 591
+        },
+        {
+          "feature": "ac_mfcc_6_std",
+          "r": 0.1790996654329023,
+          "p_value": 1.1854413006995718e-05,
+          "n": 591
+        },
+        {
+          "feature": "ac_f0_median",
+          "r": -0.1618506351113523,
+          "p_value": 7.736263583019743e-05,
+          "n": 591
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,983 @@
+species_id,name,canonical_ipa,canonical_arpabet,pronunciation_source
+1,Bulbasaur,/ˈbʊlbəsɔːɹ/,B UH1 L B AH0 S AO0 R,pokemonlp_wiki
+2,Ivysaur,/ˈaɪviːsɔːɹ/,AY1 V IY0 S AO0 R,pokemonlp_wiki
+3,Venusaur,/ˈviːnəsɔːɹ/,V IY1 N AH0 S AO0 R,pokemonlp_wiki
+4,Charmander,/ˈtʃɑːɹmændɚ/,CH AA1 R M AE0 N D ER0,pokemonlp_wiki
+5,Charmeleon,/tʃɑːɹˈmiːljən/,CH AA0 R M IY1 L Y AH0 N,pokemonlp_wiki
+6,Charizard,/ˈtʃɑːɹɪzɑːɹd/,CH AA1 R IH0 Z AA0 R D,pokemonlp_wiki
+7,Squirtle,/ˈskwɝːɾəl/,S K W ER1 T AH0 L,pokemonlp_wiki
+8,Wartortle,/ˈwɔːɹtɔːɹɾəl/,W AO1 R T AO0 R T AH0 L,pokemonlp_wiki
+9,Blastoise,/ˈblæstɔɪs/,B L AE1 S T OY0 S,pokemonlp_wiki
+10,Caterpie,/ˈkæɾɚpiː/,K AE1 T ER0 P IY0,pokemonlp_wiki
+11,Metapod,/ˈmɛɾəpɑːd/,M EH1 T AH0 P AA0 D,pokemonlp_wiki
+12,Butterfree,/ˈbʌɾɚfɹiː/,B AH1 T ER0 F R IY0,pokemonlp_wiki
+13,Weedle,/ˈwiːdəl/,W IY1 D AH0 L,pokemonlp_wiki
+14,Kakuna,/kəˈkuːnə/,K AH0 K UW1 N AH0,pokemonlp_wiki
+15,Beedrill,/ˈbiːdɹɪl/,B IY1 D R IH0 L,pokemonlp_wiki
+16,Pidgey,/ˈpɪdʒiː/,P IH1 JH IY0,pokemonlp_wiki
+17,Pidgeotto,/ˌpɪdʒiːˈoʊɾoʊ/,P IH2 JH IY0 OW1 T OW0,pokemonlp_wiki
+18,Pidgeot,/ˈpɪdʒiːɑːt/,P IH1 JH IY0 AA0 T,pokemonlp_wiki
+19,Rattata,/ɹəˈtæɾə/,R AH0 T AE1 T AH0,pokemonlp_wiki
+20,Raticate,/ˈɹæɾɪkeɪt/,R AE1 T IH0 K EY0 T,pokemonlp_wiki
+21,Spearow,/ˈspɪɹoʊ/,S P IH1 R OW0,pokemonlp_wiki
+22,Fearow,/ˈfɪɹoʊ/,F IH1 R OW0,pokemonlp_wiki
+23,Ekans,/ˈɛkənz/,EH1 K AH0 N Z,pokemonlp_wiki
+24,Arbok,/ˈɑːɹbɑːk/,AA1 R B AA0 K,pokemonlp_wiki
+25,Pikachu,/ˈpiːkətʃuː/,P IY1 K AH0 CH UW0,pokemonlp_wiki
+26,Raichu,/ˈɹaɪtʃuː/,R AY1 CH UW0,pokemonlp_wiki
+27,Sandshrew,/ˈsændʃɹuː/,S AE1 N D SH R UW0,pokemonlp_wiki
+28,Sandslash,/ˈsændslæʃ/,S AE1 N D S L AE0 SH,pokemonlp_wiki
+30,Nidorina,/ˌniːdoʊˈɹiːnə/,N IY2 D OW0 R IY1 N AH0,pokemonlp_wiki
+31,Nidoqueen,/ˈniːdoʊkwiːn/,N IY1 D OW0 K W IY0 N,pokemonlp_wiki
+33,Nidorino,/ˌniːdoʊˈɹiːnoʊ/,N IY2 D OW0 R IY1 N OW0,pokemonlp_wiki
+34,Nidoking,/ˈniːdoʊkɪŋ/,N IY1 D OW0 K IH0 NG,pokemonlp_wiki
+35,Clefairy,/klɛˈfɛɹiː/,K L EH0 F EH1 R IY0,pokemonlp_wiki
+36,Clefable,/klɛˈfeɪbəl/,K L EH0 F EY1 B AH0 L,pokemonlp_wiki
+37,Vulpix,/ˈvʊlpɪks/,V UH1 L P IH0 K S,pokemonlp_wiki
+38,Ninetales,/ˈnaɪnteɪlz/,N AY1 N T EY0 L Z,pokemonlp_wiki
+39,Jigglypuff,/ˈdʒɪɡliːpʌf/,JH IH1 G L IY0 P AH0 F,pokemonlp_wiki
+40,Wigglytuff,/ˈwɪɡliːtʌf/,W IH1 G L IY0 T AH0 F,pokemonlp_wiki
+41,Zubat,/ˈzuːbæt/,Z UW1 B AE0 T,pokemonlp_wiki
+42,Golbat,/ˈɡɔːlbæt/,G AO1 L B AE0 T,pokemonlp_wiki
+43,Oddish,/ˈɑːdɪʃ/,AA1 D IH0 SH,pokemonlp_wiki
+44,Gloom,/ˈɡluːm/,G L UW1 M,pokemonlp_wiki
+45,Vileplume,/ˈvaɪlpluːm/,V AY1 L P L UW0 M,pokemonlp_wiki
+46,Paras,/ˈpɛɹəs/,P EH1 R AH0 S,pokemonlp_wiki
+47,Parasect,/ˈpɛɹəsɛkt/,P EH1 R AH0 S EH0 K T,pokemonlp_wiki
+48,Venonat,/ˈvɛnoʊnæt/,V EH1 N OW0 N AE0 T,pokemonlp_wiki
+49,Venomoth,/ˈvɛnoʊmɑːθ/,V EH1 N OW0 M AA0 TH,pokemonlp_wiki
+50,Diglett,/ˈdɪɡlət/,D IH1 G L AH0 T,pokemonlp_wiki
+51,Dugtrio,/dʌɡˈtɹiːoʊ/,D AH0 G T R IY1 OW0,pokemonlp_wiki
+52,Meowth,/miːˈaʊθ/,M IY0 AW1 TH,pokemonlp_wiki
+53,Persian,/ˈpɝːʒən/,P ER1 ZH AH0 N,pokemonlp_wiki
+54,Psyduck,/ˈsaɪdʌk/,S AY1 D AH0 K,pokemonlp_wiki
+55,Golduck,/ˈɡɔːldʌk/,G AO1 L D AH0 K,pokemonlp_wiki
+56,Mankey,/ˈmæŋkiː/,M AE1 NG K IY0,pokemonlp_wiki
+57,Primeape,/ˈpɹaɪmeɪp/,P R AY1 M EY0 P,pokemonlp_wiki
+58,Growlithe,/ˈɡɹaʊlɪθ/,G R AW1 L IH0 TH,pokemonlp_wiki
+59,Arcanine,/ˈɑːɹkənɑɪn/,AA1 R K AH0 N AA0 IH0 N,pokemonlp_wiki
+60,Poliwag,/ˈpɑːliːwæɡ/,P AA1 L IY0 W AE0 G,pokemonlp_wiki
+61,Poliwhirl,/ˈpɑːliːwɝːl/,P AA1 L IY0 W ER0 L,pokemonlp_wiki
+62,Poliwrath,/ˈpɑːliːɹæθ/,P AA1 L IY0 R AE0 TH,pokemonlp_wiki
+63,Abra,/ˈæbɹə/,AE1 B R AH0,pokemonlp_wiki
+64,Kadabra,/kəˈdæbɹə/,K AH0 D AE1 B R AH0,pokemonlp_wiki
+65,Alakazam,/ˌæləkəˈzæm/,AE2 L AH0 K AH0 Z AE1 M,pokemonlp_wiki
+66,Machop,/məˈtʃɑːp/,M AH0 CH AA1 P,pokemonlp_wiki
+67,Machoke,/məˈtʃoʊk/,M AH0 CH OW1 K,pokemonlp_wiki
+68,Machamp,/məˈtʃæmp/,M AH0 CH AE1 M P,pokemonlp_wiki
+69,Bellsprout,/ˈbɛlspɹaʊt/,B EH1 L S P R AW0 T,pokemonlp_wiki
+70,Weepinbell,/ˈwiːpɪnbɛl/,W IY1 P IH0 N B EH0 L,pokemonlp_wiki
+71,Victreebel,/ˈvɪktriːbɛl/,V IH1 K T R IY0 B EH0 L,pokemonlp_wiki
+72,Tentacool,/ˈtɛntəkuːl/,T EH1 N T AH0 K UW0 L,pokemonlp_wiki
+73,Tentacruel,/ˈtɛntəkɹuːl/,T EH1 N T AH0 K R UW0 L,pokemonlp_wiki
+74,Geodude,/ˈdʒiːoʊduːd/,JH IY1 OW0 D UW0 D,pokemonlp_wiki
+75,Graveler,/ˈɡɹævəlɚ/,G R AE1 V AH0 L ER0,pokemonlp_wiki
+76,Golem,/ˈɡɔːləm/,G AO1 L AH0 M,pokemonlp_wiki
+77,Ponyta,/ˈpoʊniːtɑː/,P OW1 N IY0 T AA0,pokemonlp_wiki
+78,Rapidash,/ˈɹæpɪdæʃ/,R AE1 P IH0 D AE0 SH,pokemonlp_wiki
+79,Slowpoke,/ˈsloʊpoʊk/,S L OW1 P OW0 K,pokemonlp_wiki
+80,Slowbro,/ˈsloʊbɹoʊ/,S L OW1 B R OW0,pokemonlp_wiki
+81,Magnemite,/ˈmæɡnəmaɪt/,M AE1 G N AH0 M AY0 T,pokemonlp_wiki
+82,Magneton,/ˈmæɡnətɑːn/,M AE1 G N AH0 T AA0 N,pokemonlp_wiki
+84,Doduo,/doʊˈduːoʊ/,D OW0 D UW1 OW0,pokemonlp_wiki
+85,Dodrio,/doʊˈdɹiːoʊ/,D OW0 D R IY1 OW0,pokemonlp_wiki
+86,Seel,/ˈsiːl/,S IY1 L,pokemonlp_wiki
+87,Dewgong,/ˈduːɡɑːŋ/,D UW1 G AA0 NG,pokemonlp_wiki
+88,Grimer,/ˈɡɹaɪmɚ/,G R AY1 M ER0,pokemonlp_wiki
+89,Muk,/ˈmʌk/,M AH1 K,pokemonlp_wiki
+90,Shellder,/ˈʃɛldɚ/,SH EH1 L D ER0,pokemonlp_wiki
+91,Cloyster,/ˈklɔɪstɚ/,K L OY1 S T ER0,pokemonlp_wiki
+92,Gastly,/ˈɡæsliː/,G AE1 S L IY0,pokemonlp_wiki
+93,Haunter,/ˈhɑːntɚ/,HH AA1 N T ER0,pokemonlp_wiki
+94,Gengar,/ˈɡɛŋɡɑːɹ/,G EH1 NG G AA0 R,pokemonlp_wiki
+95,Onix,/ˈɑːnɪks/,AA1 N IH0 K S,pokemonlp_wiki
+96,Drowzee,/ˈdɹaʊziː/,D R AW1 Z IY0,pokemonlp_wiki
+97,Hypno,/ˈhɪpnoʊ/,HH IH1 P N OW0,pokemonlp_wiki
+98,Krabby,/ˈkɹæbiː/,K R AE1 B IY0,pokemonlp_wiki
+99,Kingler,/ˈkɪŋlɚ/,K IH1 NG L ER0,pokemonlp_wiki
+100,Voltorb,/ˈvɔːltɔːɹb/,V AO1 L T AO0 R B,pokemonlp_wiki
+101,Electrode,/ɪˈlɛktɹoʊd/,IH0 L EH1 K T R OW0 D,pokemonlp_wiki
+102,Exeggcute,/ˈɛɡzəɡkjuːt/,EH1 G Z AH0 G K Y UW0 T,pokemonlp_wiki
+103,Exeggutor,/ɛɡzˈɛɡjuːtɔːɹ/,EH0 G Z EH1 G Y UW0 T AO0 R,pokemonlp_wiki
+104,Cubone,/ˈkjuːboʊn/,K Y UW1 B OW0 N,pokemonlp_wiki
+105,Marowak,/ˈmɛɹoʊwæk/,M EH1 R OW0 W AE0 K,pokemonlp_wiki
+106,Hitmonlee,/ˈhɪtmɑːnliː/,HH IH1 T M AA0 N L IY0,pokemonlp_wiki
+107,Hitmonchan,/ˈhɪtmɑːntʃæn/,HH IH1 T M AA0 N CH AE0 N,pokemonlp_wiki
+108,Lickitung,/ˈlɪkɪtʌŋ/,L IH1 K IH0 T AH0 NG,pokemonlp_wiki
+109,Koffing,/ˈkɑːfɪŋ/,K AA1 F IH0 NG,pokemonlp_wiki
+110,Weezing,/ˈwiːzɪŋ/,W IY1 Z IH0 NG,pokemonlp_wiki
+111,Rhyhorn,/ˈɹaɪhɔːɹn/,R AY1 HH AO0 R N,pokemonlp_wiki
+112,Rhydon,/ˈɹaɪdɑːn/,R AY1 D AA0 N,pokemonlp_wiki
+113,Chansey,/ˈtʃænsiː/,CH AE1 N S IY0,pokemonlp_wiki
+114,Tangela,/ˈtæŋɡələ/,T AE1 NG G AH0 L AH0,pokemonlp_wiki
+115,Kangaskhan,/ˈkæŋɡəskɑːn/,K AE1 NG G AH0 S K AA0 N,pokemonlp_wiki
+116,Horsea,/ˈhɔːɹsiː/,HH AO1 R S IY0,pokemonlp_wiki
+117,Seadra,/ˈsiːdɹə/,S IY1 D R AH0,pokemonlp_wiki
+118,Goldeen,/ɡɔːlˈdiːn/,G AO0 L D IY1 N,pokemonlp_wiki
+119,Seaking,/ˈsiːkɪŋ/,S IY1 K IH0 NG,pokemonlp_wiki
+120,Staryu,/ˈstɑːɹjuː/,S T AA1 R Y UW0,pokemonlp_wiki
+121,Starmie,/ˈstɑːɹmiː/,S T AA1 R M IY0,pokemonlp_wiki
+123,Scyther,/ˈsaɪθɚ/,S AY1 TH ER0,pokemonlp_wiki
+124,Jynx,/ˈdʒɪŋks/,JH IH1 NG K S,pokemonlp_wiki
+125,Electabuzz,/əˈlɛktəbʌz/,AH0 L EH1 K T AH0 B AH0 Z,pokemonlp_wiki
+126,Magmar,/ˈmæɡmɑːɹ/,M AE1 G M AA0 R,pokemonlp_wiki
+127,Pinsir,/ˈpɪnsɚ/,P IH1 N S ER0,pokemonlp_wiki
+128,Tauros,/ˈtɔːɹoʊs/,T AO1 R OW0 S,pokemonlp_wiki
+129,Magikarp,/ˈmædʒɪkɑːɹp/,M AE1 JH IH0 K AA0 R P,pokemonlp_wiki
+130,Gyarados,/ˈɡɛɹədoʊs/,G EH1 R AH0 D OW0 S,pokemonlp_wiki
+131,Lapras,/ˈlæpɹəs/,L AE1 P R AH0 S,pokemonlp_wiki
+132,Ditto,/ˈdɪtoʊ/,D IH1 T OW0,pokemonlp_wiki
+133,Eevee,/ˈiːviː/,IY1 V IY0,pokemonlp_wiki
+134,Vaporeon,/veɪˈpɔːɹiːɑːn/,V EY0 P AO1 R IY0 AA0 N,pokemonlp_wiki
+135,Jolteon,/ˈdʒɔːltiːɑːn/,JH AO1 L T IY0 AA0 N,pokemonlp_wiki
+136,Flareon,/ˈflɛɹiːɑːn/,F L EH1 R IY0 AA0 N,pokemonlp_wiki
+137,Porygon,/ˈpɔːɹiːɡɑːn/,P AO1 R IY0 G AA0 N,pokemonlp_wiki
+138,Omanyte,/ˈɑːmənɑɪt/,AA1 M AH0 N AA0 IH0 T,pokemonlp_wiki
+139,Omastar,/ˈɑːməstɑːɹ/,AA1 M AH0 S T AA0 R,pokemonlp_wiki
+140,Kabuto,/kəˈbuːtoʊ/,K AH0 B UW1 T OW0,pokemonlp_wiki
+141,Kabutops,/ˈkɑːbuːtɑːps/,K AA1 B UW0 T AA0 P S,pokemonlp_wiki
+142,Aerodactyl,/ɛɹəˈdæktəl/,EH0 R AH0 D AE1 K T AH0 L,pokemonlp_wiki
+143,Snorlax,/ˈsnɔːɹlæks/,S N AO1 R L AE0 K S,pokemonlp_wiki
+144,Articuno,/ˌɑːɹɾɪˈkuːnoʊ/,AA2 R T IH0 K UW1 N OW0,pokemonlp_wiki
+145,Zapdos,/ˈzæpdoʊs/,Z AE1 P D OW0 S,pokemonlp_wiki
+146,Moltres,/ˈmɔːltɹeɪs/,M AO1 L T R EY0 S,pokemonlp_wiki
+147,Dratini,/dɹəˈtiːniː/,D R AH0 T IY1 N IY0,pokemonlp_wiki
+148,Dragonair,/ˈdɹæɡənɛɹ/,D R AE1 G AH0 N EH0 R,pokemonlp_wiki
+149,Dragonite,/ˈdɹæɡənaɪt/,D R AE1 G AH0 N AY0 T,pokemonlp_wiki
+150,Mewtwo,/ˈmjuːtuː/,M Y UW1 T UW0,pokemonlp_wiki
+151,Mew,/ˈmjuː/,M Y UW1,pokemonlp_wiki
+152,Chikorita,/ˌtʃɪkɔːɹˈiːɾə/,CH IH2 K AO0 R IY1 T AH0,pokemonlp_wiki
+153,Bayleef,/ˈbeɪliːf/,B EY1 L IY0 F,pokemonlp_wiki
+154,Meganium,/məˈɡeɪniːəm/,M AH0 G EY1 N IY0 AH0 M,pokemonlp_wiki
+155,Cyndaquil,/ˈsɪndəkwɪl/,S IH1 N D AH0 K W IH0 L,pokemonlp_wiki
+156,Quilava,/kwɪˈlɑːvə/,K W IH0 L AA1 V AH0,pokemonlp_wiki
+157,Typhlosion,/taɪˈfloʊʒən/,T AY0 F L OW1 ZH AH0 N,pokemonlp_wiki
+158,Totodile,/ˈtoʊɾədaɪl/,T OW1 T AH0 D AY0 L,pokemonlp_wiki
+159,Croconaw,/ˈkɹɑːkənɑː/,K R AA1 K AH0 N AA0,pokemonlp_wiki
+160,Feraligatr,/fɚˈæləɡeɪɾɚ/,F ER0 AE1 L AH0 G EY0 T ER0,pokemonlp_wiki
+161,Sentret,/ˈsɛntɹət/,S EH1 N T R AH0 T,pokemonlp_wiki
+162,Furret,/ˈfɝːət/,F ER1 AH0 T,pokemonlp_wiki
+163,Hoothoot,/ˈhuːtˌhuːt/,HH UW1 T HH UW2 T,pokemonlp_wiki
+164,Noctowl,/ˈnɑːktaʊl/,N AA1 K T AW0 L,pokemonlp_wiki
+165,Ledyba,/ˈlɛdiːbə/,L EH1 D IY0 B AH0,pokemonlp_wiki
+166,Ledian,/ˈlɛdiːɑːn/,L EH1 D IY0 AA0 N,pokemonlp_wiki
+167,Spinarak,/ˈspɪnəɹæk/,S P IH1 N AH0 R AE0 K,pokemonlp_wiki
+168,Ariados,/ˈɛɹiːədoʊs/,EH1 R IY0 AH0 D OW0 S,pokemonlp_wiki
+169,Crobat,/ˈkɹoʊbæt/,K R OW1 B AE0 T,pokemonlp_wiki
+170,Chinchou,/ˈtʃɪntʃaʊ/,CH IH1 N CH AW0,pokemonlp_wiki
+171,Lanturn,/ˈlæntɚn/,L AE1 N T ER0 N,pokemonlp_wiki
+172,Pichu,/ˈpiːtʃu/,P IY1 CH UW0,pokemonlp_wiki
+173,Cleffa,/ˈklɛfə/,K L EH1 F AH0,pokemonlp_wiki
+174,Igglybuff,/ˈɪɡliːbʌf/,IH1 G L IY0 B AH0 F,pokemonlp_wiki
+175,Togepi,/ˈtoʊgəpiː/,T OW1 G AH0 P IY0,pokemonlp_wiki
+176,Togetic,/ˈtoʊɡətɪk/,T OW1 G AH0 T IH0 K,pokemonlp_wiki
+177,Natu,/ˈnɑːtuː/,N AA1 T UW0,pokemonlp_wiki
+178,Xatu,/ˈzɑːtuː/,Z AA1 T UW0,pokemonlp_wiki
+179,Mareep,/məˈɹiːp/,M AH0 R IY1 P,pokemonlp_wiki
+180,Flaaffy,/ˈflæfiː/,F L AE1 F IY0,pokemonlp_wiki
+181,Ampharos,/ˈæmfəɹɑːs/,AE1 M F AH0 R AA0 S,pokemonlp_wiki
+182,Bellossom,/bɛlˈɑːsəm/,B EH0 L AA1 S AH0 M,pokemonlp_wiki
+183,Marill,/ˈmɛɹəl/,M EH1 R AH0 L,pokemonlp_wiki
+184,Azumarill,/əˈzuːməɹɪl/,AH0 Z UW1 M AH0 R IH0 L,pokemonlp_wiki
+185,Sudowoodo,/ˌsuːdoʊˈwuːdoʊ/,S UW2 D OW0 W UW1 D OW0,pokemonlp_wiki
+186,Politoed,/ˈpɑːliːtoʊd/,P AA1 L IY0 T OW0 D,pokemonlp_wiki
+187,Hoppip,/ˈhɑːpɪp/,HH AA1 P IH0 P,pokemonlp_wiki
+188,Skiploom,/ˈskɪpluːm/,S K IH1 P L UW0 M,pokemonlp_wiki
+189,Jumpluff,/ˈdʒʌmplʌf/,JH AH1 M P L AH0 F,pokemonlp_wiki
+190,Aipom,/ˈeɪpɑːm/,EY1 P AA0 M,pokemonlp_wiki
+191,Sunkern,/ˈsʌŋkɚn/,S AH1 NG K ER0 N,pokemonlp_wiki
+192,Sunflora,/ˌsʌnˈflɔːɹə/,S AH2 N F L AO1 R AH0,pokemonlp_wiki
+193,Yanma,/ˈjænmə/,Y AE1 N M AH0,pokemonlp_wiki
+194,Wooper,/ˈwuːpɚ/,W UW1 P ER0,pokemonlp_wiki
+195,Quagsire,/ˈkwæɡsaɪɚ/,K W AE1 G S AY0 ER0,pokemonlp_wiki
+196,Espeon,/ˈɛspiːɑːn/,EH1 S P IY0 AA0 N,pokemonlp_wiki
+197,Umbreon,/ˈʌmbɹiːɑːn/,AH1 M B R IY0 AA0 N,pokemonlp_wiki
+198,Murkrow,/ˈmɝːkɹoʊ/,M ER1 K R OW0,pokemonlp_wiki
+199,Slowking,/ˈsloʊkɪŋ/,S L OW1 K IH0 NG,pokemonlp_wiki
+200,Misdreavus,/mɪsˈdɹiːvəs/,M IH0 S D R IY1 V AH0 S,pokemonlp_wiki
+201,Unown,/ʌˈnoʊn/,AH0 N OW1 N,pokemonlp_wiki
+202,Wobbuffet,/ˈwɑːbəfɛt/,W AA1 B AH0 F EH0 T,pokemonlp_wiki
+203,Girafarig,/dʒɚːˈæfəɹɪɡ/,JH ER0 AE1 F AH0 R IH0 G,pokemonlp_wiki
+204,Pineco,/ˈpaɪnkoʊ/,P AY1 N K OW0,pokemonlp_wiki
+205,Forretress,/ˈfɔːɹətɹəs/,F AO1 R AH0 T R AH0 S,pokemonlp_wiki
+206,Dunsparce,/ˈdʌnspɑːɹs/,D AH1 N S P AA0 R S,pokemonlp_wiki
+207,Gligar,/ˈɡlaɪɡɑːɹ/,G L AY1 G AA0 R,pokemonlp_wiki
+208,Steelix,/ˈstiːlɪks/,S T IY1 L IH0 K S,pokemonlp_wiki
+209,Snubbull,/ˈsnʌbʊl/,S N AH1 B UH0 L,pokemonlp_wiki
+210,Granbull,/ˈɡɹænbʊl/,G R AE1 N B UH0 L,pokemonlp_wiki
+211,Qwilfish,/ˈkwɪlfɪʃ/,K W IH1 L F IH0 SH,pokemonlp_wiki
+212,Scizor,/ˈsɪzɔːɹ/,S IH1 Z AO0 R,pokemonlp_wiki
+213,Shuckle,/ˈʃʌkəl/,SH AH1 K AH0 L,pokemonlp_wiki
+214,Heracross,/ˈhɛɹəkɹɑːs/,HH EH1 R AH0 K R AA0 S,pokemonlp_wiki
+215,Sneasel,/ˈsniːzəl/,S N IY1 Z AH0 L,pokemonlp_wiki
+216,Teddiursa,/tɛdiːˈɝːsə/,T EH0 D IY0 ER1 S AH0,pokemonlp_wiki
+217,Ursaring,/ˈɝːsəɹɪŋ/,ER1 S AH0 R IH0 NG,pokemonlp_wiki
+218,Slugma,/ˈslʌgmə/,S L AH1 G M AH0,pokemonlp_wiki
+219,Magcargo,/mæɡˈkɑːɹɡoʊ/,M AE0 G K AA1 R G OW0,pokemonlp_wiki
+220,Swinub,/ˈswaɪnʌb/,S W AY1 N AH0 B,pokemonlp_wiki
+221,Piloswine,/ˈpaɪloʊˌswaɪn/,P AY1 L OW0 S W AY2 N,pokemonlp_wiki
+222,Corsola,/ˈkɔːɹsələ/,K AO1 R S AH0 L AH0,pokemonlp_wiki
+223,Remoraid,/ˈɹɛməɹeɪd/,R EH1 M AH0 R EY0 D,pokemonlp_wiki
+224,Octillery,/ɑːkˈtɪlɚiː/,AA0 K T IH1 L ER0 IY0,pokemonlp_wiki
+225,Delibird,/ˈdɛliːbɚd/,D EH1 L IY0 B ER0 D,pokemonlp_wiki
+226,Mantine,/ˈmæntiːn/,M AE1 N T IY0 N,pokemonlp_wiki
+227,Skarmory,/ˈskɑːɹmɚiː/,S K AA1 R M ER0 IY0,pokemonlp_wiki
+228,Houndour,/ˈhaʊndaʊɚ/,HH AW1 N D AW0 ER0,pokemonlp_wiki
+229,Houndoom,/ˈhaʊnduːm/,HH AW1 N D UW0 M,pokemonlp_wiki
+230,Kingdra,/ˈkɪŋdɹə/,K IH1 NG D R AH0,pokemonlp_wiki
+231,Phanpy,/ˈfænpiː/,F AE1 N P IY0,pokemonlp_wiki
+232,Donphan,/ˈdɑːnfæn/,D AA1 N F AE0 N,pokemonlp_wiki
+234,Stantler,/ˈstæntlɚ/,S T AE1 N T L ER0,pokemonlp_wiki
+235,Smeargle,/ˈsmɪɹɡəl/,S M IH1 R G AH0 L,pokemonlp_wiki
+236,Tyrogue,/ˈtaɪɹoʊɡ/,T AY1 R OW0 G,pokemonlp_wiki
+237,Hitmontop,/ˈhɪtmɑːntɑːp/,HH IH1 T M AA0 N T AA0 P,pokemonlp_wiki
+238,Smoochum,/ˈsmuːtʃəm/,S M UW1 CH AH0 M,pokemonlp_wiki
+239,Elekid,/ˈɛləkɪd/,EH1 L AH0 K IH0 D,pokemonlp_wiki
+240,Magby,/ˈmægbiː/,M AE1 G B IY0,pokemonlp_wiki
+241,Miltank,/ˈmɪltæŋk/,M IH1 L T AE0 NG K,pokemonlp_wiki
+242,Blissey,/ˈblɪsiː/,B L IH1 S IY0,pokemonlp_wiki
+243,Raikou,/ˈɹaɪkoʊ/,R AY1 K OW0,pokemonlp_wiki
+244,Entei,/ˈɛnteɪ/,EH1 N T EY0,pokemonlp_wiki
+245,Suicune,/ˈswiːkuːn/,S W IY1 K UW0 N,pokemonlp_wiki
+246,Larvitar,/ˈlɑːɹvətɑːɹ/,L AA1 R V AH0 T AA0 R,pokemonlp_wiki
+247,Pupitar,/ˈpjuːpətɑːɹ/,P Y UW1 P AH0 T AA0 R,pokemonlp_wiki
+248,Tyranitar,/taɪˈɹænətɑːɹ/,T AY0 R AE1 N AH0 T AA0 R,pokemonlp_wiki
+249,Lugia,/ˈluːɡiːə/,L UW1 G IY0 AH0,pokemonlp_wiki
+251,Celebi,/ˈsɛləbiː/,S EH1 L AH0 B IY0,pokemonlp_wiki
+252,Treecko,/ˈtɹiːkoʊ/,T R IY1 K OW0,pokemonlp_wiki
+253,Grovyle,/ˈɡɹoʊvaɪl/,G R OW1 V AY0 L,pokemonlp_wiki
+254,Sceptile,/ˈsɛptaɪl/,S EH1 P T AY0 L,pokemonlp_wiki
+255,Torchic,/ˈtɔːɹtʃɪk/,T AO1 R CH IH0 K,pokemonlp_wiki
+256,Combusken,/kəmˈbʌskən/,K AH0 M B AH1 S K AH0 N,pokemonlp_wiki
+257,Blaziken,/ˈbleɪzəkən/,B L EY1 Z AH0 K AH0 N,pokemonlp_wiki
+258,Mudkip,/ˈmʌdkɪp/,M AH1 D K IH0 P,pokemonlp_wiki
+259,Marshtomp,/ˈmɑːɹʃtɑːmp/,M AA1 R SH T AA0 M P,pokemonlp_wiki
+260,Swampert,/ˈswɑːmpɚt/,S W AA1 M P ER0 T,pokemonlp_wiki
+261,Poochyena,/ˌpuːtʃiːˈjɛnə/,P UW2 CH IY0 Y EH1 N AH0,pokemonlp_wiki
+262,Mightyena,/ˌmaɪtiːˈjɛnə/,M AY2 T IY0 Y EH1 N AH0,pokemonlp_wiki
+263,Zigzagoon,/zɪɡzəˈɡuːn/,Z IH0 G Z AH0 G UW1 N,pokemonlp_wiki
+264,Linoone,/laɪˈnuːn/,L AY0 N UW1 N,pokemonlp_wiki
+265,Wurmple,/ˈwɝːmpəl/,W ER1 M P AH0 L,pokemonlp_wiki
+266,Silcoon,/ˈsɪlkuːn/,S IH1 L K UW0 N,pokemonlp_wiki
+267,Beautifly,/ˈbjuːtəflaɪ/,B Y UW1 T AH0 F L AY0,pokemonlp_wiki
+268,Cascoon,/ˈkæskuːn/,K AE1 S K UW0 N,pokemonlp_wiki
+269,Dustox,/ˈdʌstɑːks/,D AH1 S T AA0 K S,pokemonlp_wiki
+270,Lotad,/ˈloʊtæd/,L OW1 T AE0 D,pokemonlp_wiki
+271,Lombre,/ˈlɑːmbɹeɪ/,L AA1 M B R EY0,pokemonlp_wiki
+272,Ludicolo,/ˌluːdiːˈkoʊloʊ/,L UW2 D IY0 K OW1 L OW0,pokemonlp_wiki
+273,Seedot,/ˈsiːdɑːt/,S IY1 D AA0 T,pokemonlp_wiki
+274,Nuzleaf,/ˈnʌzliːf/,N AH1 Z L IY0 F,pokemonlp_wiki
+275,Shiftry,/ˈʃɪftɹiː/,SH IH1 F T R IY0,pokemonlp_wiki
+276,Taillow,/ˈteɪloʊ/,T EY1 L OW0,pokemonlp_wiki
+277,Swellow,/ˈswɛloʊ/,S W EH1 L OW0,pokemonlp_wiki
+278,Wingull,/ˈwɪŋɡəl/,W IH1 NG G AH0 L,pokemonlp_wiki
+279,Pelipper,/ˈpɛlɪpɚ/,P EH1 L IH0 P ER0,pokemonlp_wiki
+280,Ralts,/ˈɹɑːlts/,R AA1 L T S,pokemonlp_wiki
+281,Kirlia,/ˈkɝːliːə/,K ER1 L IY0 AH0,pokemonlp_wiki
+282,Gardevoir,/ˈɡɑːɹdəvwɑːɹ/,G AA1 R D AH0 V W AA0 R,pokemonlp_wiki
+283,Surskit,/ˈsɝːskɪt/,S ER1 S K IH0 T,pokemonlp_wiki
+284,Masquerain,/mæskɚˈeɪn/,M AE0 S K ER0 EY1 N,pokemonlp_wiki
+285,Shroomish,/ˈʃɹuːmɪʃ/,SH R UW1 M IH0 SH,pokemonlp_wiki
+286,Breloom,/ˈbɹɛluːm/,B R EH1 L UW0 M,pokemonlp_wiki
+287,Slakoth,/ˈslækɑːθ/,S L AE1 K AA0 TH,pokemonlp_wiki
+288,Vigoroth,/ˈvɪɡɚɑːθ/,V IH1 G ER0 AA0 TH,pokemonlp_wiki
+289,Slaking,/ˈslækɪŋ/,S L AE1 K IH0 NG,pokemonlp_wiki
+290,Nincada,/nɪnˈkɑːdə/,N IH0 N K AA1 D AH0,pokemonlp_wiki
+291,Ninjask,/ˈnɪndʒæsk/,N IH1 N JH AE0 S K,pokemonlp_wiki
+292,Shedinja,/ʃɛdˈɪndʒə/,SH EH0 D IH1 N JH AH0,pokemonlp_wiki
+293,Whismur,/ˈhwɪsmɚ/,HH W IH1 S M ER0,pokemonlp_wiki
+294,Loudred,/ˈlaʊdɹɛd/,L AW1 D R EH0 D,pokemonlp_wiki
+295,Exploud,/ɛkˈsplaʊd/,EH0 K S P L AW1 D,pokemonlp_wiki
+296,Makuhita,/ˌmɑːkuːˈhiːtə/,M AA2 K UW0 HH IY1 T AH0,pokemonlp_wiki
+297,Hariyama,/ˌhɑːɹiːˈjɑːmə/,HH AA2 R IY0 Y AA1 M AH0,pokemonlp_wiki
+298,Azurill,/əˈzuːɹɪl/,AH0 Z UW1 R IH0 L,pokemonlp_wiki
+299,Nosepass,/ˈnoʊzpæs/,N OW1 Z P AE0 S,pokemonlp_wiki
+300,Skitty,/ˈskɪtiː/,S K IH1 T IY0,pokemonlp_wiki
+301,Delcatty,/ˈdɛlkætiː/,D EH1 L K AE0 T IY0,pokemonlp_wiki
+302,Sableye,/ˈseɪbəlaɪ/,S EY1 B AH0 L AY0,pokemonlp_wiki
+303,Mawile,/ˈmɑːwaɪl/,M AA1 W AY0 L,pokemonlp_wiki
+304,Aron,/ˈɛɹɑːn/,EH1 R AA0 N,pokemonlp_wiki
+305,Lairon,/ˈlɛɹɑːn/,L EH1 R AA0 N,pokemonlp_wiki
+306,Aggron,/ˈæɡɹɑːn/,AE1 G R AA0 N,pokemonlp_wiki
+307,Meditite,/ˈmɛdətaɪt/,M EH1 D AH0 T AY0 T,pokemonlp_wiki
+308,Medicham,/ˈmɛdətʃæm/,M EH1 D AH0 CH AE0 M,pokemonlp_wiki
+309,Electrike,/ɪˈlɛktɹɑɪk/,IH0 L EH1 K T R AA0 IH0 K,pokemonlp_wiki
+310,Manectric,/meɪˈnɛktɹɪk/,M EY0 N EH1 K T R IH0 K,pokemonlp_wiki
+311,Plusle,/ˈplʌsəl/,P L AH1 S AH0 L,pokemonlp_wiki
+312,Minun,/ˈmaɪnən/,M AY1 N AH0 N,pokemonlp_wiki
+313,Volbeat,/ˈvoʊlbiːt/,V OW1 L B IY0 T,pokemonlp_wiki
+314,Illumise,/ɪluˈmiːzeɪ/,IH0 L UW0 M IY1 Z EY0,pokemonlp_wiki
+315,Roselia,/ɹoʊˈzɛliːə/,R OW0 Z EH1 L IY0 AH0,pokemonlp_wiki
+316,Gulpin,/ˈɡʊlpɪn/,G UH1 L P IH0 N,pokemonlp_wiki
+317,Swalot,/ˈswɑːlɑːt/,S W AA1 L AA0 T,pokemonlp_wiki
+318,Carvanha,/kɑːɹˈvɑːnə/,K AA0 R V AA1 N AH0,pokemonlp_wiki
+319,Sharpedo,/ʃɑːɹˈpiːdoʊ/,SH AA0 R P IY1 D OW0,pokemonlp_wiki
+320,Wailmer,/ˈweɪlmɚ/,W EY1 L M ER0,pokemonlp_wiki
+321,Wailord,/ˈweɪlɔːɹd/,W EY1 L AO0 R D,pokemonlp_wiki
+322,Numel,/ˈnʌməl/,N AH1 M AH0 L,pokemonlp_wiki
+323,Camerupt,/ˈkæmɚʌpt/,K AE1 M ER0 AH0 P T,pokemonlp_wiki
+324,Torkoal,/ˈtɔːɹkoʊl/,T AO1 R K OW0 L,pokemonlp_wiki
+325,Spoink,/ˈspɔɪŋk/,S P OY1 NG K,bulbapedia
+326,Grumpig,/ˈɡɹʌmpɪɡ/,G R AH1 M P IH0 G,pokemonlp_wiki
+327,Spinda,/ˈspɪndə/,S P IH1 N D AH0,pokemonlp_wiki
+328,Trapinch,/ˈtɹæpɪntʃ/,T R AE1 P IH0 N CH,pokemonlp_wiki
+329,Vibrava,/vaɪˈbɹɑːvə/,V AY0 B R AA1 V AH0,pokemonlp_wiki
+330,Flygon,/ˈflaɪɡɑːn/,F L AY1 G AA0 N,pokemonlp_wiki
+331,Cacnea,/ˈkækniːə/,K AE1 K N IY0 AH0,pokemonlp_wiki
+332,Cacturne,/ˈkæktɚn/,K AE1 K T ER0 N,pokemonlp_wiki
+333,Swablu,/ˈswɑːbluː/,S W AA1 B L UW0,pokemonlp_wiki
+334,Altaria,/ɑːlˈtɑːɹiːə/,AA0 L T AA1 R IY0 AH0,pokemonlp_wiki
+335,Zangoose,/ˈzæŋɡus/,Z AE1 NG G UW0 S,pokemonlp_wiki
+336,Seviper,/səˈvaɪpɚ/,S AH0 V AY1 P ER0,pokemonlp_wiki
+337,Lunatone,/ˈluːnətoʊn/,L UW1 N AH0 T OW0 N,pokemonlp_wiki
+338,Solrock,/ˈsɔːlɹɑːk/,S AO1 L R AA0 K,pokemonlp_wiki
+339,Barboach,/ˈbɑːɹboʊtʃ/,B AA1 R B OW0 CH,pokemonlp_wiki
+340,Whiscash,/ˈhwɪskæʃ/,HH W IH1 S K AE0 SH,pokemonlp_wiki
+341,Corphish,/ˈkɔːɹfɪʃ/,K AO1 R F IH0 SH,pokemonlp_wiki
+342,Crawdaunt,/ˈkrɑːdɑːnt/,K R AA1 D AA0 N T,pokemonlp_wiki
+343,Baltoy,/ˈbɑːltɔɪ/,B AA1 L T OY0,pokemonlp_wiki
+344,Claydol,/ˈkleɪdɔl/,K L EY1 D AO0 L,pokemonlp_wiki
+345,Lileep,/lɪlˈiːp/,L IH0 L IY1 P,pokemonlp_wiki
+346,Cradily,/kɹeɪˈdɪliː/,K R EY0 D IH1 L IY0,pokemonlp_wiki
+347,Anorith,/ˈænəɹɪθ/,AE1 N AH0 R IH0 TH,pokemonlp_wiki
+348,Armaldo,/ɑːɹˈmɑːldoʊ/,AA0 R M AA1 L D OW0,pokemonlp_wiki
+349,Feebas,/ˈfiːbæs/,F IY1 B AE0 S,pokemonlp_wiki
+350,Milotic,/ˈmaɪloʊtɪk/,M AY1 L OW0 T IH0 K,pokemonlp_wiki
+351,Castform,/ˈkæstfɔːɹm/,K AE1 S T F AO0 R M,pokemonlp_wiki
+352,Kecleon,/ˈkɛkliːɑːn/,K EH1 K L IY0 AA0 N,pokemonlp_wiki
+353,Shuppet,/ˈʃʌpət/,SH AH1 P AH0 T,pokemonlp_wiki
+354,Banette,/beɪˈnɛt/,B EY0 N EH1 T,pokemonlp_wiki
+355,Duskull,/ˈdʌskəl/,D AH1 S K AH0 L,pokemonlp_wiki
+356,Dusclops,/ˈdʌsklɑːps/,D AH1 S K L AA0 P S,pokemonlp_wiki
+357,Tropius,/ˈtɹɑːpiːəs/,T R AA1 P IY0 AH0 S,pokemonlp_wiki
+358,Chimecho,/tʃaɪˈmɛkoʊ/,CH AY0 M EH1 K OW0,pokemonlp_wiki
+359,Absol,/ˈæbsɔːl/,AE1 B S AO0 L,pokemonlp_wiki
+360,Wynaut,/ˈwaɪnɑːt/,W AY1 N AA0 T,pokemonlp_wiki
+361,Snorunt,/ˈsnoʊɹʌnt/,S N OW1 R AH0 N T,pokemonlp_wiki
+362,Glalie,/ˈɡleɪliː/,G L EY1 L IY0,pokemonlp_wiki
+363,Spheal,/ˈsfiːl/,S F IY1 L,pokemonlp_wiki
+364,Sealeo,/ˈsiːliːoʊ/,S IY1 L IY0 OW0,pokemonlp_wiki
+365,Walrein,/ˈwɑːlɹeɪn/,W AA1 L R EY0 N,pokemonlp_wiki
+366,Clamperl,/ˈklæmpɚl/,K L AE1 M P ER0 L,pokemonlp_wiki
+367,Huntail,/ˈhʌnteɪl/,HH AH1 N T EY0 L,pokemonlp_wiki
+368,Gorebyss,/ˈɡɔːɹəbɪs/,G AO1 R AH0 B IH0 S,pokemonlp_wiki
+369,Relicanth,/ˈɹɛlɪkænθ/,R EH1 L IH0 K AE0 N TH,pokemonlp_wiki
+370,Luvdisc,/ˈlʌvdɪsk/,L AH1 V D IH0 S K,pokemonlp_wiki
+371,Bagon,/ˈbeɪɡɑːn/,B EY1 G AA0 N,pokemonlp_wiki
+372,Shelgon,/ˈʃɛlɡɑːn/,SH EH1 L G AA0 N,pokemonlp_wiki
+373,Salamence,/ˈsæləmɛns/,S AE1 L AH0 M EH0 N S,pokemonlp_wiki
+374,Beldum,/ˈbɛldʌm/,B EH1 L D AH0 M,pokemonlp_wiki
+375,Metang,/məˈtæŋ/,M AH0 T AE1 NG,pokemonlp_wiki
+376,Metagross,/ˈmɛtəɡroʊs/,M EH1 T AH0 G R OW0 S,pokemonlp_wiki
+377,Regirock,/ˈɹɛdʒiːɹɑːk/,R EH1 JH IY0 R AA0 K,pokemonlp_wiki
+378,Regice,/ˈɹɛdʒaɪs/,R EH1 JH AY0 S,pokemonlp_wiki
+379,Registeel,/ˈɹɛdʒiːstiːl/,R EH1 JH IY0 S T IY0 L,pokemonlp_wiki
+380,Latias,/ˈlɑːtiːɑːs/,L AA1 T IY0 AA0 S,pokemonlp_wiki
+381,Latios,/ˈlɑːtiːoʊs/,L AA1 T IY0 OW0 S,pokemonlp_wiki
+382,Kyogre,/kaɪˈoʊɡɚ/,K AY0 OW1 G ER0,pokemonlp_wiki
+383,Groudon,/ˈɡɹaʊdɑːn/,G R AW1 D AA0 N,pokemonlp_wiki
+384,Rayquaza,/ɹeɪˈkweɪzə/,R EY0 K W EY1 Z AH0,pokemonlp_wiki
+385,Jirachi,/dʒɚˈɑːtʃiː/,JH ER0 AA1 CH IY0,pokemonlp_wiki
+386,Deoxys,/diːˈɑːksɪs/,D IY0 AA1 K S IH0 S,pokemonlp_wiki
+387,Turtwig,/ˈtɝːtwɪɡ/,T ER1 T W IH0 G,pokemonlp_wiki
+388,Grotle,/ˈɡɹɑːɾəl/,G R AA1 T AH0 L,pokemonlp_wiki
+389,Torterra,/tɔːɹˈtɛɹə/,T AO0 R T EH1 R AH0,pokemonlp_wiki
+390,Chimchar,/ˈtʃɪmtʃɑːɹ/,CH IH1 M CH AA0 R,pokemonlp_wiki
+391,Monferno,/mɑːnˈfɝːnoʊ/,M AA0 N F ER1 N OW0,pokemonlp_wiki
+392,Infernape,/ɪnˈfɝːneɪp/,IH0 N F ER1 N EY0 P,pokemonlp_wiki
+393,Piplup,/ˈpɪplʌp/,P IH1 P L AH0 P,pokemonlp_wiki
+394,Prinplup,/ˈpɹɪnplʌp/,P R IH1 N P L AH0 P,pokemonlp_wiki
+395,Empoleon,/ɛmˈpɔːliːɑːn/,EH0 M P AO1 L IY0 AA0 N,pokemonlp_wiki
+396,Starly,/ˈstɑːɹliː/,S T AA1 R L IY0,pokemonlp_wiki
+397,Staravia,/stɑːɹˈeɪviːə/,S T AA0 R EY1 V IY0 AH0,pokemonlp_wiki
+398,Staraptor,/stɑːɹˈæptɚ/,S T AA0 R AE1 P T ER0,pokemonlp_wiki
+399,Bidoof,/ˈbiːduːf/,B IY1 D UW0 F,pokemonlp_wiki
+400,Bibarel,/ˈbiːbɛɹəl/,B IY1 B EH0 R AH0 L,pokemonlp_wiki
+401,Kricketot,/ˈkɹɪkətɑːt/,K R IH1 K AH0 T AA0 T,pokemonlp_wiki
+402,Kricketune,/ˈkɹɪkətuːn/,K R IH1 K AH0 T UW0 N,pokemonlp_wiki
+403,Shinx,/ˈʃiːŋks/,SH IY1 NG K S,pokemonlp_wiki
+404,Luxio,/ˈlʌksiːoʊ/,L AH1 K S IY0 OW0,pokemonlp_wiki
+405,Luxray,/ˈlʌksɹeɪ/,L AH1 K S R EY0,pokemonlp_wiki
+406,Budew,/bəˈduː/,B AH0 D UW1,pokemonlp_wiki
+407,Roserade,/ˈɹoʊzɹeɪd/,R OW1 Z R EY0 D,pokemonlp_wiki
+408,Cranidos,/ˈkɹeɪniːdoʊs/,K R EY1 N IY0 D OW0 S,pokemonlp_wiki
+409,Rampardos,/ræmˈpɑːɹdoʊs/,R AE0 M P AA1 R D OW0 S,pokemonlp_wiki
+410,Shieldon,/ˈʃiːldɑːn/,SH IY1 L D AA0 N,pokemonlp_wiki
+411,Bastiodon,/ˈbæstiːoʊdɑːn/,B AE1 S T IY0 OW0 D AA0 N,pokemonlp_wiki
+412,Burmy,/ˈbɝːmiː/,B ER1 M IY0,pokemonlp_wiki
+413,Wormadam,/ˈwɝːmədæm/,W ER1 M AH0 D AE0 M,pokemonlp_wiki
+414,Mothim,/ˈmɑːθɪm/,M AA1 TH IH0 M,pokemonlp_wiki
+415,Combee,/ˈkoʊmbiː/,K OW1 M B IY0,pokemonlp_wiki
+416,Vespiquen,/ˈvɛspɪkwɛn/,V EH1 S P IH0 K W EH0 N,pokemonlp_wiki
+417,Pachirisu,/pɑːtʃiˈɹiːsuː/,P AA0 CH IY0 R IY1 S UW0,pokemonlp_wiki
+418,Buizel,/ˈbwiːzəl/,B W IY1 Z AH0 L,pokemonlp_wiki
+419,Floatzel,/ˈfloʊtsəl/,F L OW1 T S AH0 L,pokemonlp_wiki
+420,Cherubi,/tʃɚˈuːbiː/,CH ER0 UW1 B IY0,pokemonlp_wiki
+421,Cherrim,/ˈtʃɛɹɪm/,CH EH1 R IH0 M,pokemonlp_wiki
+422,Shellos,/ˈʃɛlɑːs/,SH EH1 L AA0 S,pokemonlp_wiki
+423,Gastrodon,/ˈɡæstɹoʊdɑːn/,G AE1 S T R OW0 D AA0 N,pokemonlp_wiki
+424,Ambipom,/ˈæmbɪpɑːm/,AE1 M B IH0 P AA0 M,pokemonlp_wiki
+425,Drifloon,/ˈdɹɪfluːn/,D R IH1 F L UW0 N,pokemonlp_wiki
+426,Drifblim,/ˈdɹɪfblɪm/,D R IH1 F B L IH0 M,pokemonlp_wiki
+427,Buneary,/bəˈnɪɹiː/,B AH0 N IH1 R IY0,pokemonlp_wiki
+428,Lopunny,/ˈlɑːpəniː/,L AA1 P AH0 N IY0,pokemonlp_wiki
+429,Mismagius,/mɪsˈmæɡiːəs/,M IH0 S M AE1 G IY0 AH0 S,pokemonlp_wiki
+430,Honchkrow,/ˈhɑːntʃkɹoʊ/,HH AA1 N CH K R OW0,pokemonlp_wiki
+431,Glameow,/ˈɡlæmiːaʊ/,G L AE1 M IY0 AW0,pokemonlp_wiki
+432,Purugly,/pɚˈʌɡliː/,P ER0 AH1 G L IY0,pokemonlp_wiki
+433,Chingling,/ˈtʃɪŋlɪŋ/,CH IH1 NG L IH0 NG,pokemonlp_wiki
+434,Stunky,/ˈstʌŋkiː/,S T AH1 NG K IY0,pokemonlp_wiki
+435,Skuntank,/ˈskʌntæŋk/,S K AH1 N T AE0 NG K,pokemonlp_wiki
+436,Bronzor,/ˈbɹɑːnzɔːɹ/,B R AA1 N Z AO0 R,pokemonlp_wiki
+437,Bronzong,/ˈbɹɑːnzɑːŋ/,B R AA1 N Z AA0 NG,pokemonlp_wiki
+438,Bonsly,/ˈbɑːnslaɪ/,B AA1 N S L AY0,pokemonlp_wiki
+440,Happiny,/həˈpiːniː/,HH AH0 P IY1 N IY0,pokemonlp_wiki
+441,Chatot,/ˈtʃætɑːt/,CH AE1 T AA0 T,pokemonlp_wiki
+442,Spiritomb,/ˈspɪɹətuːm/,S P IH1 R AH0 T UW0 M,pokemonlp_wiki
+443,Gible,/ˈɡɪbəl/,G IH1 B AH0 L,pokemonlp_wiki
+444,Gabite,/ɡəˈbaɪt/,G AH0 B AY1 T,pokemonlp_wiki
+445,Garchomp,/ˈɡɑːɹtʃɑːmp/,G AA1 R CH AA0 M P,pokemonlp_wiki
+446,Munchlax,/ˈmʌntʃlæks/,M AH1 N CH L AE0 K S,pokemonlp_wiki
+447,Riolu,/ɹiːˈoʊluː/,R IY0 OW1 L UW0,pokemonlp_wiki
+448,Lucario,/luːˈkɑːɹiːoʊ/,L UW0 K AA1 R IY0 OW0,pokemonlp_wiki
+449,Hippopotas,/hɪpoʊpəˈtɑːs/,HH IH0 P OW0 P AH0 T AA1 S,pokemonlp_wiki
+450,Hippowdon,/hɪˈpaʊdɑːn/,HH IH0 P AW1 D AA0 N,pokemonlp_wiki
+451,Skorupi,/skɔːɹˈuːpiː/,S K AO0 R UW1 P IY0,pokemonlp_wiki
+452,Drapion,/ˈdɹæpiːɑːn/,D R AE1 P IY0 AA0 N,pokemonlp_wiki
+453,Croagunk,/ˈkɹoʊɡʌŋk/,K R OW1 G AH0 NG K,pokemonlp_wiki
+454,Toxicroak,/ˈtɑːksɪkɹoʊk/,T AA1 K S IH0 K R OW0 K,pokemonlp_wiki
+455,Carnivine,/ˈkɑːɹnɪvaɪn/,K AA1 R N IH0 V AY0 N,pokemonlp_wiki
+456,Finneon,/ˈfɪniːɑːn/,F IH1 N IY0 AA0 N,pokemonlp_wiki
+457,Lumineon,/luːˈmɪniːɑːn/,L UW0 M IH1 N IY0 AA0 N,pokemonlp_wiki
+458,Mantyke,/ˈmæntɑɪk/,M AE1 N T AA0 IH0 K,pokemonlp_wiki
+459,Snover,/ˈsnoʊvɚ/,S N OW1 V ER0,pokemonlp_wiki
+460,Abomasnow,/əˈbɑːməsnoʊ/,AH0 B AA1 M AH0 S N OW0,pokemonlp_wiki
+461,Weavile,/ˈwiːvaɪl/,W IY1 V AY0 L,pokemonlp_wiki
+462,Magnezone,/ˈmæɡnəzoʊn/,M AE1 G N AH0 Z OW0 N,pokemonlp_wiki
+463,Lickilicky,/ˌlɪkiːˈlɪkiː/,L IH2 K IY0 L IH1 K IY0,pokemonlp_wiki
+464,Rhyperior,/ˈɹɑːɪpɪɹiːɚ/,R AA1 IH0 P IH0 R IY0 ER0,pokemonlp_wiki
+465,Tangrowth,/ˈtæŋɡroʊθ/,T AE1 NG G R OW0 TH,pokemonlp_wiki
+466,Electivire,/ɪˈlɛktəvɑɪɹ/,IH0 L EH1 K T AH0 V AA0 IH0 R,pokemonlp_wiki
+467,Magmortar,/mæɡˈmɔːɹtɚ/,M AE0 G M AO1 R T ER0,pokemonlp_wiki
+468,Togekiss,/ˈtoʊɡəkɪs/,T OW1 G AH0 K IH0 S,pokemonlp_wiki
+469,Yanmega,/jænˈmɛɡə/,Y AE0 N M EH1 G AH0,pokemonlp_wiki
+470,Leafeon,/ˈliːfiːɑːn/,L IY1 F IY0 AA0 N,pokemonlp_wiki
+471,Glaceon,/ˈɡleɪsiːɑːn/,G L EY1 S IY0 AA0 N,pokemonlp_wiki
+472,Gliscor,/ˈɡlaɪskɔːɹ/,G L AY1 S K AO0 R,pokemonlp_wiki
+473,Mamoswine,/ˈmæmoʊswaɪn/,M AE1 M OW0 S W AY0 N,pokemonlp_wiki
+475,Gallade,/ɡəˈleɪd/,G AH0 L EY1 D,pokemonlp_wiki
+476,Probopass,/ˈpɹoʊboʊpæs/,P R OW1 B OW0 P AE0 S,pokemonlp_wiki
+477,Dusknoir,/ˈdʌsknwɑːɹ/,D AH1 S K N W AA0 R,pokemonlp_wiki
+478,Froslass,/ˈfɹɑːslæs/,F R AA1 S L AE0 S,pokemonlp_wiki
+479,Rotom,/ˈɹoʊtɑːm/,R OW1 T AA0 M,pokemonlp_wiki
+480,Uxie,/ˈjuːksiː/,Y UW1 K S IY0,pokemonlp_wiki
+481,Mesprit,/ˈmɛspɹɪt/,M EH1 S P R IH0 T,pokemonlp_wiki
+482,Azelf,/ˈæzɛlf/,AE1 Z EH0 L F,pokemonlp_wiki
+483,Dialga,/diːˈɑːlɡə/,D IY0 AA1 L G AH0,pokemonlp_wiki
+484,Palkia,/ˈpɑːlkiːə/,P AA1 L K IY0 AH0,pokemonlp_wiki
+485,Heatran,/ˈhiːtɹæn/,HH IY1 T R AE0 N,pokemonlp_wiki
+486,Regigigas,/ˌɹɛdʒiːˈɡiːɡəs/,R EH2 JH IY0 G IY1 G AH0 S,pokemonlp_wiki
+487,Giratina,/ˌɡɪɹəˈtiːnə/,G IH2 R AH0 T IY1 N AH0,pokemonlp_wiki
+488,Cresselia,/kɹɛsˈɛliːə/,K R EH0 S EH1 L IY0 AH0,pokemonlp_wiki
+489,Phione,/fiːˈoʊneɪ/,F IY0 OW1 N EY0,pokemonlp_wiki
+490,Manaphy,/ˈmænəfiː/,M AE1 N AH0 F IY0,pokemonlp_wiki
+491,Darkrai,/ˈdɑːɹkɹaɪ/,D AA1 R K R AY0,pokemonlp_wiki
+492,Shaymin,/ˈʃeɪmɪn/,SH EY1 M IH0 N,pokemonlp_wiki
+493,Arceus,/ˈɑːɹkiːəs/,AA1 R K IY0 AH0 S,pokemonlp_wiki
+494,Victini,/vɪkˈtiːniː/,V IH0 K T IY1 N IY0,pokemonlp_wiki
+495,Snivy,/ˈsnaɪviː/,S N AY1 V IY0,pokemonlp_wiki
+496,Servine,/ˈsɝːvaɪn/,S ER1 V AY0 N,pokemonlp_wiki
+497,Serperior,/sɚˈpɪɹiːɚ/,S ER0 P IH1 R IY0 ER0,pokemonlp_wiki
+498,Tepig,/ˈtɛpɪɡ/,T EH1 P IH0 G,pokemonlp_wiki
+499,Pignite,/pɪɡˈnaɪt/,P IH0 G N AY1 T,pokemonlp_wiki
+500,Emboar,/ˈɛmbɔːɹ/,EH1 M B AO0 R,pokemonlp_wiki
+501,Oshawott,/ˈɑːʃəwɑːt/,AA1 SH AH0 W AA0 T,pokemonlp_wiki
+502,Dewott,/ˈduwɑːt/,D UW1 W AA0 T,pokemonlp_wiki
+503,Samurott,/ˈsæmɚɑːt/,S AE1 M ER0 AA0 T,pokemonlp_wiki
+504,Patrat,/pəˈtɹæt/,P AH0 T R AE1 T,pokemonlp_wiki
+505,Watchog,/ˈwɑːtʃɑːɡ/,W AA1 CH AA0 G,pokemonlp_wiki
+506,Lillipup,/ˈlɪliːpʌp/,L IH1 L IY0 P AH0 P,pokemonlp_wiki
+507,Herdier,/ˈhɝːdiːɚ/,HH ER1 D IY0 ER0,pokemonlp_wiki
+508,Stoutland,/ˈstaʊtlənd/,S T AW1 T L AH0 N D,pokemonlp_wiki
+509,Purrloin,/ˈpɝːlɔɪn/,P ER1 L OY0 N,pokemonlp_wiki
+510,Liepard,/ˈlaɪpɚd/,L AY1 P ER0 D,pokemonlp_wiki
+511,Pansage,/ˈpænseɪdʒ/,P AE1 N S EY0 JH,pokemonlp_wiki
+512,Simisage,/ˈsɪmiːseɪdʒ/,S IH1 M IY0 S EY0 JH,pokemonlp_wiki
+513,Pansear,/ˈpænsɪɹ/,P AE1 N S IH0 R,pokemonlp_wiki
+514,Simisear,/ˈsɪmiːsɪɹ/,S IH1 M IY0 S IH0 R,pokemonlp_wiki
+515,Panpour,/ˈpænpɔːɹ/,P AE1 N P AO0 R,pokemonlp_wiki
+516,Simipour,/ˈsɪmiːpɔːɹ/,S IH1 M IY0 P AO0 R,pokemonlp_wiki
+517,Munna,/ˈmuːnə/,M UW1 N AH0,pokemonlp_wiki
+518,Musharna,/muːˈʃɑːɹnə/,M UW0 SH AA1 R N AH0,pokemonlp_wiki
+519,Pidove,/piːˈdʌv/,P IY0 D AH1 V,pokemonlp_wiki
+520,Tranquill,/ˈtɹæŋkwɪl/,T R AE1 NG K W IH0 L,pokemonlp_wiki
+521,Unfezant,/ʌnˈfɛzənt/,AH0 N F EH1 Z AH0 N T,pokemonlp_wiki
+522,Blitzle,/ˈblɪtsəl/,B L IH1 T S AH0 L,pokemonlp_wiki
+523,Zebstrika,/zɛbˈstɹaɪkə/,Z EH0 B S T R AY1 K AH0,pokemonlp_wiki
+524,Roggenrola,/ˌɹɑːɡənˈɹoʊlə/,R AA2 G AH0 N R OW1 L AH0,pokemonlp_wiki
+525,Boldore,/ˈboʊldɔːɹ/,B OW1 L D AO0 R,pokemonlp_wiki
+526,Gigalith,/ˈɡɪɡəlɪθ/,G IH1 G AH0 L IH0 TH,pokemonlp_wiki
+527,Woobat,/ˈwuːbæt/,W UW1 B AE0 T,pokemonlp_wiki
+528,Swoobat,/ˈswuːbæt/,S W UW1 B AE0 T,pokemonlp_wiki
+529,Drilbur,/ˈdɹɪlbɚ/,D R IH1 L B ER0,pokemonlp_wiki
+530,Excadrill,/ˈɛksədrɪl/,EH1 K S AH0 D R IH0 L,pokemonlp_wiki
+531,Audino,/ˈɑːdɪnoʊ/,AA1 D IH0 N OW0,pokemonlp_wiki
+532,Timburr,/ˈtɪmbɚ/,T IH1 M B ER0,pokemonlp_wiki
+533,Gurdurr,/ˈɡɝːdɚ/,G ER1 D ER0,pokemonlp_wiki
+534,Conkeldurr,/kɑːŋˈkɛldɚ/,K AA0 NG K EH1 L D ER0,pokemonlp_wiki
+535,Tympole,/ˈtɪmpɔːl/,T IH1 M P AO0 L,pokemonlp_wiki
+536,Palpitoad,/ˈpælpətoʊd/,P AE1 L P AH0 T OW0 D,pokemonlp_wiki
+537,Seismitoad,/ˈsaɪzmətoʊd/,S AY1 Z M AH0 T OW0 D,pokemonlp_wiki
+538,Throh,/ˈθɹoʊ/,TH R OW1,pokemonlp_wiki
+539,Sawk,/ˈsɑːk/,S AA1 K,pokemonlp_wiki
+540,Sewaddle,/səˈwɑːdəl/,S AH0 W AA1 D AH0 L,pokemonlp_wiki
+541,Swadloon,/swɑːdˈluːn/,S W AA0 D L UW1 N,pokemonlp_wiki
+542,Leavanny,/liːˈvæniː/,L IY0 V AE1 N IY0,pokemonlp_wiki
+543,Venipede,/ˈvɛnɪpiːd/,V EH1 N IH0 P IY0 D,pokemonlp_wiki
+544,Whirlipede,/ˈhwɝːlɪpiːd/,HH W ER1 L IH0 P IY0 D,pokemonlp_wiki
+545,Scolipede,/ˈskoʊlɪpiːd/,S K OW1 L IH0 P IY0 D,pokemonlp_wiki
+546,Cottonee,/ˈkɑːʔəniː/,K AA1 T AH0 N IY0,pokemonlp_wiki
+547,Whimsicott,/ˈhwɪmsɪkɑːt/,HH W IH1 M S IH0 K AA0 T,pokemonlp_wiki
+548,Petilil,/ˈpɛɾəlɪl/,P EH1 T AH0 L IH0 L,pokemonlp_wiki
+549,Lilligant,/ˈlɪləɡənt/,L IH1 L AH0 G AH0 N T,pokemonlp_wiki
+550,Basculin,/ˈbæskjuːlɪn/,B AE1 S K Y UW0 L IH0 N,pokemonlp_wiki
+551,Sandile,/ˈsændaɪl/,S AE1 N D AY0 L,pokemonlp_wiki
+552,Krokorok,/ˈkɹɑːkoʊɹɑːk/,K R AA1 K OW0 R AA0 K,pokemonlp_wiki
+553,Krookodile,/ˈkɹʊkoʊdaɪl/,K R UH1 K OW0 D AY0 L,pokemonlp_wiki
+554,Darumaka,/dɑːɹuːˈmɑːkə/,D AA0 R UW0 M AA1 K AH0,pokemonlp_wiki
+555,Darmanitan,/dɑːɹˈmænɪtæn/,D AA0 R M AE1 N IH0 T AE0 N,pokemonlp_wiki
+556,Maractus,/məˈɹæktəs/,M AH0 R AE1 K T AH0 S,pokemonlp_wiki
+557,Dwebble,/ˈdwɛbəl/,D W EH1 B AH0 L,pokemonlp_wiki
+558,Crustle,/ˈkɹʌstəl/,K R AH1 S T AH0 L,pokemonlp_wiki
+559,Scraggy,/ˈskɹæɡiː/,S K R AE1 G IY0,pokemonlp_wiki
+560,Scrafty,/ˈskɹæftiː/,S K R AE1 F T IY0,pokemonlp_wiki
+561,Sigilyph,/ˈsɪdʒəlɪf/,S IH1 JH AH0 L IH0 F,pokemonlp_wiki
+562,Yamask,/ˈjɑːmæsk/,Y AA1 M AE0 S K,pokemonlp_wiki
+563,Cofagrigus,/ˌkɑːfəˈɡɹiːɡəs/,K AA2 F AH0 G R IY1 G AH0 S,pokemonlp_wiki
+564,Tirtouga,/tɪɹˈtuːɡə/,T IH0 R T UW1 G AH0,pokemonlp_wiki
+565,Carracosta,/ˌkɑːɹəˈkɑːstə/,K AA2 R AH0 K AA1 S T AH0,pokemonlp_wiki
+566,Archen,/ˈɑːɹkən/,AA1 R K AH0 N,pokemonlp_wiki
+567,Archeops,/ˈɑːɹkiːɑːps/,AA1 R K IY0 AA0 P S,pokemonlp_wiki
+568,Trubbish,/ˈtɹʌbɪʃ/,T R AH1 B IH0 SH,pokemonlp_wiki
+569,Garbodor,/ɡɑːɹˈboʊdɚ/,G AA0 R B OW1 D ER0,pokemonlp_wiki
+570,Zorua,/ˈzɔːɹuːə/,Z AO1 R UW0 AH0,pokemonlp_wiki
+571,Zoroark,/ˈzɔːɹoʊɑːɹk/,Z AO1 R OW0 AA0 R K,pokemonlp_wiki
+572,Minccino,/mɪnˈtʃiːnoʊ/,M IH0 N CH IY1 N OW0,pokemonlp_wiki
+573,Cinccino,/tʃɪnˈtʃiːnoʊ/,CH IH0 N CH IY1 N OW0,pokemonlp_wiki
+574,Gothita,/ɡɑːθˈiːɾə/,G AA0 TH IY1 T AH0,pokemonlp_wiki
+575,Gothorita,/ˌɡɑːθɔːɹˈiːɾə/,G AA2 TH AO0 R IY1 T AH0,pokemonlp_wiki
+576,Gothitelle,/ˈɡɑːθɪtɛl/,G AA1 TH IH0 T EH0 L,pokemonlp_wiki
+577,Solosis,/soʊˈloʊsɪs/,S OW0 L OW1 S IH0 S,pokemonlp_wiki
+578,Duosion,/duːˈoʊʒən/,D UW0 OW1 ZH AH0 N,pokemonlp_wiki
+579,Reuniclus,/ˌɹiːjuːˈniːkləs/,R IY2 Y UW0 N IY1 K L AH0 S,pokemonlp_wiki
+580,Ducklett,/ˈdʌklət/,D AH1 K L AH0 T,pokemonlp_wiki
+581,Swanna,/ˈswɑːnə/,S W AA1 N AH0,pokemonlp_wiki
+582,Vanillite,/vəˈnɪlaɪt/,V AH0 N IH1 L AY0 T,pokemonlp_wiki
+583,Vanillish,/vəˈnɪlɪʃ/,V AH0 N IH1 L IH0 SH,pokemonlp_wiki
+584,Vanilluxe,/vəˈnɪlʌks/,V AH0 N IH1 L AH0 K S,pokemonlp_wiki
+585,Deerling,/ˈdɪɹlɪŋ/,D IH1 R L IH0 NG,pokemonlp_wiki
+586,Sawsbuck,/ˈsɑːzbʌk/,S AA1 Z B AH0 K,pokemonlp_wiki
+587,Emolga,/əˈmɔːlɡə/,AH0 M AO1 L G AH0,pokemonlp_wiki
+588,Karrablast,/ˈkɑːɹəblæst/,K AA1 R AH0 B L AE0 S T,pokemonlp_wiki
+589,Escavalier,/ˌɛskævəˈlɪɹ/,EH2 S K AE0 V AH0 L IH1 R,pokemonlp_wiki
+590,Foongus,/ˈfuːŋɡəs/,F UW1 NG G AH0 S,pokemonlp_wiki
+591,Amoonguss,/əˈmuːŋɡəs/,AH0 M UW1 NG G AH0 S,pokemonlp_wiki
+592,Frillish,/ˈfɹɪlɪʃ/,F R IH1 L IH0 SH,pokemonlp_wiki
+593,Jellicent,/ˈdʒɛlɪsənt/,JH EH1 L IH0 S AH0 N T,pokemonlp_wiki
+594,Alomomola,/əˌloʊməˈmoʊlə/,AH0 L OW2 M AH0 M OW1 L AH0,pokemonlp_wiki
+595,Joltik,/ˈdʒɔːltɪk/,JH AO1 L T IH0 K,pokemonlp_wiki
+596,Galvantula,/ɡælˈvæntʃuːlə/,G AE0 L V AE1 N CH UW0 L AH0,pokemonlp_wiki
+597,Ferroseed,/fɚˈɑːsiːd/,F ER0 AA1 S IY0 D,pokemonlp_wiki
+598,Ferrothorn,/fɚˈɑːθɔːɹn/,F ER0 AA1 TH AO0 R N,pokemonlp_wiki
+599,Klink,/ˈklɪŋk/,K L IH1 NG K,pokemonlp_wiki
+600,Klang,/ˈklæŋ/,K L AE1 NG,pokemonlp_wiki
+601,Klinklang,/ˈklɪŋklæŋ/,K L IH1 NG K L AE0 NG,pokemonlp_wiki
+602,Tynamo,/ˈtaɪnəmoʊ/,T AY1 N AH0 M OW0,pokemonlp_wiki
+603,Eelektrik,/ˈiːlɛktɹɪk/,IY1 L EH0 K T R IH0 K,pokemonlp_wiki
+604,Eelektross,/ˈiːlɛktɹaːs/,IY1 L EH0 K T R AA0 S,pokemonlp_wiki
+605,Elgyem,/ˈɛldʒiːjɛm/,EH1 L JH IY0 Y EH0 M,pokemonlp_wiki
+606,Beheeyem,/ˈbiːhiːjɛm/,B IY1 HH IY0 Y EH0 M,pokemonlp_wiki
+607,Litwick,/ˈlɪtwɪk/,L IH1 T W IH0 K,pokemonlp_wiki
+608,Lampent,/ˈlæmpɛnt/,L AE1 M P EH0 N T,pokemonlp_wiki
+609,Chandelure,/ʃændəˈlʊəɹ/,SH AE0 N D AH0 L UH1 R,pokemonlp_wiki
+610,Axew,/ˈæksjuː/,AE1 K S Y UW0,pokemonlp_wiki
+611,Fraxure,/ˈfɹækʃɚ/,F R AE1 K SH ER0,pokemonlp_wiki
+612,Haxorus,/ˈhæksɔːɹəs/,HH AE1 K S AO0 R AH0 S,pokemonlp_wiki
+613,Cubchoo,/ˈkʌbtʃuː/,K AH1 B CH UW0,pokemonlp_wiki
+614,Beartic,/ˈbɛɹtɪk/,B EH1 R T IH0 K,pokemonlp_wiki
+615,Cryogonal,/kɹaɪˈɑːɡənəl/,K R AY0 AA1 G AH0 N AH0 L,pokemonlp_wiki
+616,Shelmet,/ˈʃɛlmət/,SH EH1 L M AH0 T,pokemonlp_wiki
+617,Accelgor,/ækˈsɛlɡɔːɹ/,AE0 K S EH1 L G AO0 R,pokemonlp_wiki
+618,Stunfisk,/ˈstʌnfɪsk/,S T AH1 N F IH0 S K,pokemonlp_wiki
+619,Mienfoo,/ˈmiːnfuː/,M IY1 N F UW0,pokemonlp_wiki
+620,Mienshao,/ˈmiːnʃaʊ/,M IY1 N SH AW0,pokemonlp_wiki
+621,Druddigon,/ˈdɹʌdɪɡən/,D R AH1 D IH0 G AH0 N,pokemonlp_wiki
+622,Golett,/ˈɡɔːlɛt/,G AO1 L EH0 T,pokemonlp_wiki
+623,Golurk,/ˈɡɔːlɚk/,G AO1 L ER0 K,pokemonlp_wiki
+624,Pawniard,/ˈpɑːnjɑːɹd/,P AA1 N Y AA0 R D,pokemonlp_wiki
+625,Bisharp,/ˈbɪʃɑːɹp/,B IH1 SH AA0 R P,pokemonlp_wiki
+626,Bouffalant,/ˈbuːfəlɑːnt/,B UW1 F AH0 L AA0 N T,pokemonlp_wiki
+627,Rufflet,/ˈɹʌflət/,R AH1 F L AH0 T,pokemonlp_wiki
+628,Braviary,/ˈbɹeɪviːɛɹiː/,B R EY1 V IY0 EH0 R IY0,pokemonlp_wiki
+629,Vullaby,/ˈvʌləbaɪ/,V AH1 L AH0 B AY0,pokemonlp_wiki
+630,Mandibuzz,/ˈmændɪbʌz/,M AE1 N D IH0 B AH0 Z,pokemonlp_wiki
+631,Heatmor,/ˈhiːʔmɔːɹ/,HH IY1 T M AO0 R,pokemonlp_wiki
+632,Durant,/dɚˈænt/,D ER0 AE1 N T,pokemonlp_wiki
+633,Deino,/ˈdaɪnoʊ/,D AY1 N OW0,pokemonlp_wiki
+634,Zweilous,/ˈzvaɪləs/,Z V AY1 L AH0 S,pokemonlp_wiki
+635,Hydreigon,/ˌhaɪˈdraɪɡən/,HH AY2 D R AY1 G AH0 N,pokemonlp_wiki
+636,Larvesta,/lɑːɹˈvɛstə/,L AA0 R V EH1 S T AH0,pokemonlp_wiki
+637,Volcarona,/ˌvɑːlkəˈɹoʊnə/,V AA2 L K AH0 R OW1 N AH0,pokemonlp_wiki
+638,Cobalion,/koʊˈbeɪliːən/,K OW0 B EY1 L IY0 AH0 N,pokemonlp_wiki
+639,Terrakion,/tɚˈækiːən/,T ER0 AE1 K IY0 AH0 N,pokemonlp_wiki
+640,Virizion,/vɚˈaɪziːən/,V ER0 AY1 Z IY0 AH0 N,pokemonlp_wiki
+641,Tornadus,/tɔːɹˈneɪdəs/,T AO0 R N EY1 D AH0 S,pokemonlp_wiki
+642,Thundurus,/ˈθʌndɚəs/,TH AH1 N D ER0 AH0 S,pokemonlp_wiki
+643,Reshiram,/ˈɹɛʃəɹæm/,R EH1 SH AH0 R AE0 M,pokemonlp_wiki
+644,Zekrom,/ˈzɛkɹɑːm/,Z EH1 K R AA0 M,pokemonlp_wiki
+645,Landorus,/ˈlændɚəs/,L AE1 N D ER0 AH0 S,pokemonlp_wiki
+646,Kyurem,/ˈkjuːɹɛm/,K Y UW1 R EH0 M,pokemonlp_wiki
+647,Keldeo,/ˈkɛldiːoʊ/,K EH1 L D IY0 OW0,pokemonlp_wiki
+648,Meloetta,/ˌmɛloʊˈɛɾə/,M EH2 L OW0 EH1 T AH0,pokemonlp_wiki
+649,Genesect,/ˈdʒɛnəsɛkt/,JH EH1 N AH0 S EH0 K T,pokemonlp_wiki
+650,Chespin,/ˈtʃɛspɪn/,CH EH1 S P IH0 N,pokemonlp_wiki
+651,Quilladin,/ˈkwɪlədɪn/,K W IH1 L AH0 D IH0 N,pokemonlp_wiki
+652,Chesnaught,/ˈtʃɛsnɑːt/,CH EH1 S N AA0 T,pokemonlp_wiki
+653,Fennekin,/ˈfɛnəkɪn/,F EH1 N AH0 K IH0 N,pokemonlp_wiki
+654,Braixen,/ˈbɹeɪksɪn/,B R EY1 K S IH0 N,pokemonlp_wiki
+655,Delphox,/ˈdɛlfɑːks/,D EH1 L F AA0 K S,pokemonlp_wiki
+656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,pokemonlp_wiki
+657,Frogadier,/fɹɑːɡəˈdɪɹ/,F R AA0 G AH0 D IH1 R,pokemonlp_wiki
+658,Greninja,/ɡɹəˈnɪndʒə/,G R AH0 N IH1 N JH AH0,pokemonlp_wiki
+659,Bunnelby,/ˈbʌnəlbiː/,B AH1 N AH0 L B IY0,pokemonlp_wiki
+660,Diggersby,/ˈdɪɡɚzbiː/,D IH1 G ER0 Z B IY0,pokemonlp_wiki
+661,Fletchling,/ˈflɛtʃlɪŋ/,F L EH1 CH L IH0 NG,pokemonlp_wiki
+662,Fletchinder,/ˈflɛtʃɪndɚ/,F L EH1 CH IH0 N D ER0,pokemonlp_wiki
+663,Talonflame,/ˈtælənfleɪm/,T AE1 L AH0 N F L EY0 M,pokemonlp_wiki
+664,Scatterbug,/ˈskætɚbʌɡ/,S K AE1 T ER0 B AH0 G,pokemonlp_wiki
+665,Spewpa,/ˈspjuːpə/,S P Y UW1 P AH0,pokemonlp_wiki
+666,Vivillon,/ˈvɪviːjɑːn/,V IH1 V IY0 Y AA0 N,pokemonlp_wiki
+667,Litleo,/ˈlɪtliːoʊ/,L IH1 T L IY0 OW0,pokemonlp_wiki
+668,Pyroar,/ˈpaɪɹɔːɹ/,P AY1 R AO0 R,pokemonlp_wiki
+670,Floette,/floʊˈɛt/,F L OW0 EH1 T,pokemonlp_wiki
+671,Florges,/ˈflɔːɹdʒɪs/,F L AO1 R JH IH0 S,pokemonlp_wiki
+672,Skiddo,/skɪˈduː/,S K IH0 D UW1,pokemonlp_wiki
+673,Gogoat,/ˈɡoʊɡoʊt/,G OW1 G OW0 T,pokemonlp_wiki
+674,Pancham,/ˈpæntʃəm/,P AE1 N CH AH0 M,pokemonlp_wiki
+675,Pangoro,/ˈpæŋɡɚoʊ/,P AE1 NG G ER0 OW0,pokemonlp_wiki
+676,Furfrou,/ˈfɝːfɹuː/,F ER1 F R UW0,pokemonlp_wiki
+677,Espurr,/ˈɛspɚ/,EH1 S P ER0,pokemonlp_wiki
+678,Meowstic,/miˈaʊstɪk/,M IY0 AW1 S T IH0 K,pokemonlp_wiki
+679,Honedge,/ˈhoʊnɛdʒ/,HH OW1 N EH0 JH,pokemonlp_wiki
+680,Doublade,/ˈdʌbleɪd/,D AH1 B L EY0 D,pokemonlp_wiki
+681,Aegislash,/ˈiːdʒɪslæʃ/,IY1 JH IH0 S L AE0 SH,pokemonlp_wiki
+682,Spritzee,/ˈspɹɪtsiː/,S P R IH1 T S IY0,pokemonlp_wiki
+683,Aromatisse,/əɹoʊməˈtiːs/,AH0 R OW0 M AH0 T IY1 S,pokemonlp_wiki
+684,Swirlix,/ˈswɝːlɪks/,S W ER1 L IH0 K S,pokemonlp_wiki
+685,Slurpuff,/ˈslɝːpʌf/,S L ER1 P AH0 F,pokemonlp_wiki
+686,Inkay,/ˈɪŋkeɪ/,IH1 NG K EY0,pokemonlp_wiki
+687,Malamar,/ˈmæləmɑːɹ/,M AE1 L AH0 M AA0 R,pokemonlp_wiki
+688,Binacle,/ˈbaɪnəkəl/,B AY1 N AH0 K AH0 L,pokemonlp_wiki
+689,Barbaracle,/bɑːɹˈbɛɹəkəl/,B AA0 R B EH1 R AH0 K AH0 L,pokemonlp_wiki
+690,Skrelp,/ˈskɹɛlp/,S K R EH1 L P,pokemonlp_wiki
+691,Dragalge,/dɹəˈɡældʒiː/,D R AH0 G AE1 L JH IY0,pokemonlp_wiki
+692,Clauncher,/ˈklɑːntʃɚ/,K L AA1 N CH ER0,pokemonlp_wiki
+693,Clawitzer,/ˈklɑːwɪtsɚ/,K L AA1 W IH0 T S ER0,pokemonlp_wiki
+694,Helioptile,/hiːliːˈɑːptaɪl/,HH IY0 L IY0 AA1 P T AY0 L,pokemonlp_wiki
+695,Heliolisk,/ˈhiːliːoʊlɪsk/,HH IY1 L IY0 OW0 L IH0 S K,pokemonlp_wiki
+696,Tyrunt,/ˈtaɪɹʌnt/,T AY1 R AH0 N T,pokemonlp_wiki
+697,Tyrantrum,/taɪˈɹæntɹʌm/,T AY0 R AE1 N T R AH0 M,pokemonlp_wiki
+698,Amaura,/əˈmɔːɹə/,AH0 M AO1 R AH0,pokemonlp_wiki
+699,Aurorus,/əˈɹɔːɹəs/,AH0 R AO1 R AH0 S,pokemonlp_wiki
+700,Sylveon,/ˈsɪlviːɑːn/,S IH1 L V IY0 AA0 N,pokemonlp_wiki
+701,Hawlucha,/hɑːˈluːtʃə/,HH AA0 L UW1 CH AH0,pokemonlp_wiki
+702,Dedenne,/dəˈdɛneɪ/,D AH0 D EH1 N EY0,pokemonlp_wiki
+703,Carbink,/ˈkɑːɹbɪŋk/,K AA1 R B IH0 NG K,pokemonlp_wiki
+704,Goomy,/ˈɡuːmiː/,G UW1 M IY0,pokemonlp_wiki
+705,Sliggoo,/ˈslɪɡuː/,S L IH1 G UW0,pokemonlp_wiki
+706,Goodra,/ˈɡuːdɹə/,G UW1 D R AH0,pokemonlp_wiki
+707,Klefki,/ˈklɛfkiː/,K L EH1 F K IY0,pokemonlp_wiki
+708,Phantump,/ˈfæntʌmp/,F AE1 N T AH0 M P,pokemonlp_wiki
+709,Trevenant,/ˈtɹɛvənɪnt/,T R EH1 V AH0 N IH0 N T,pokemonlp_wiki
+710,Pumpkaboo,/ˈpʌmpkəbuː/,P AH1 M P K AH0 B UW0,pokemonlp_wiki
+711,Gourgeist,/ˈɡɔːɹɡaɪst/,G AO1 R G AY0 S T,pokemonlp_wiki
+712,Bergmite,/ˈbɝːɡmaɪt/,B ER1 G M AY0 T,pokemonlp_wiki
+713,Avalugg,/ˈævəlʌɡ/,AE1 V AH0 L AH0 G,pokemonlp_wiki
+714,Noibat,/ˈnɔɪbæt/,N OY1 B AE0 T,pokemonlp_wiki
+715,Noivern,/ˈnɔɪvɚn/,N OY1 V ER0 N,pokemonlp_wiki
+716,Xerneas,/ˈzɝːniːəs/,Z ER1 N IY0 AH0 S,pokemonlp_wiki
+717,Yveltal,/iːˈvɛltɑːl/,IY0 V EH1 L T AA0 L,pokemonlp_wiki
+718,Zygarde,/ˈzaɪɡɑːɹd/,Z AY1 G AA0 R D,pokemonlp_wiki
+719,Diancie,/daɪˈɑːnsiː/,D AY0 AA1 N S IY0,pokemonlp_wiki
+720,Hoopa,/ˈhuːpə/,HH UW1 P AH0,pokemonlp_wiki
+721,Volcanion,/vɑːlˈkaɪniːən/,V AA0 L K AY1 N IY0 AH0 N,pokemonlp_wiki
+722,Rowlet,/ˈɹaʊlət/,R AW1 L AH0 T,pokemonlp_wiki
+723,Dartrix,/ˈdɑːɹtrɪks/,D AA1 R T R IH0 K S,pokemonlp_wiki
+724,Decidueye,/dɪˈsɪdʒjuːaɪ/,D IH0 S IH1 JH Y UW0 AY0,pokemonlp_wiki
+725,Litten,/ˈlɪɾən/,L IH1 T AH0 N,pokemonlp_wiki
+726,Torracat,/ˈtɔːɹəkæt/,T AO1 R AH0 K AE0 T,pokemonlp_wiki
+727,Incineroar,/ɪnˈsɪnəɹɔːɹ/,IH0 N S IH1 N AH0 R AO0 R,pokemonlp_wiki
+728,Popplio,/ˈpɑːpliːoʊ/,P AA1 P L IY0 OW0,pokemonlp_wiki
+729,Brionne,/bɹiːˈɑːn/,B R IY0 AA1 N,pokemonlp_wiki
+730,Primarina,/ˌpɹiːməˈɹinə/,P R IY2 M AH0 R IY1 N AH0,pokemonlp_wiki
+731,Pikipek,/ˈpɪkiːpɛk/,P IH1 K IY0 P EH0 K,pokemonlp_wiki
+732,Trumbeak,/ˈtɹʌmːbiːk/,T R AH1 M B IY0 K,pokemonlp_wiki
+733,Toucannon,/tuːˈkænən/,T UW0 K AE1 N AH0 N,pokemonlp_wiki
+734,Yungoos,/ˈjʌŋɡuːs/,Y AH1 NG G UW0 S,pokemonlp_wiki
+735,Gumshoos,/ˈɡʌmʃuːz/,G AH1 M SH UW0 Z,pokemonlp_wiki
+736,Grubbin,/ˈɡɹʌbɪn/,G R AH1 B IH0 N,pokemonlp_wiki
+737,Charjabug,/ˈtʃɑːɹdʒəbʌɡ/,CH AA1 R JH AH0 B AH0 G,pokemonlp_wiki
+738,Vikavolt,/ˈvaɪːkəvɔːlt/,V AY1 K AH0 V AO0 L T,pokemonlp_wiki
+739,Crabrawler,/kɹæbˈɹɑːlɚ/,K R AE0 B R AA1 L ER0,pokemonlp_wiki
+740,Crabominable,/kræbˈɑːmɪnəbəl/,K R AE0 B AA1 M IH0 N AH0 B AH0 L,pokemonlp_wiki
+741,Oricorio,/ˌɔːɹɪˈkɔːɹiːoʊ/,AO2 R IH0 K AO1 R IY0 OW0,pokemonlp_wiki
+742,Cutiefly,/ˈkjutiːflaɪ/,K Y UW1 T IY0 F L AY0,pokemonlp_wiki
+743,Ribombee,/ɹəˈbɑːmbiː/,R AH0 B AA1 M B IY0,pokemonlp_wiki
+744,Rockruff,/ˈɹɑːkɹʌf/,R AA1 K R AH0 F,pokemonlp_wiki
+745,Lycanroc,/ˈlaɪkənɹɑːk/,L AY1 K AH0 N R AA0 K,pokemonlp_wiki
+746,Wishiwashi,/ˈwɪʃiːˌwɑːʃi/,W IH1 SH IY0 W AA2 SH IY0,pokemonlp_wiki
+747,Mareanie,/məˈɹiːniː/,M AH0 R IY1 N IY0,pokemonlp_wiki
+748,Toxapex,/ˈtɑːksəpɛks/,T AA1 K S AH0 P EH0 K S,pokemonlp_wiki
+749,Mudbray,/ˈmʌdbɹeɪ/,M AH1 D B R EY0,pokemonlp_wiki
+750,Mudsdale,/ˈmʌdzdeɪl/,M AH1 D Z D EY0 L,pokemonlp_wiki
+751,Dewpider,/ˈduːpədɚ/,D UW1 P AH0 D ER0,pokemonlp_wiki
+752,Araquanid,/əˈɹæːkwənɪd/,AH0 R AE1 K W AH0 N IH0 D,pokemonlp_wiki
+753,Fomantis,/foʊˈmæntɪs/,F OW0 M AE1 N T IH0 S,pokemonlp_wiki
+754,Lurantis,/lɚˈæntɪs/,L ER0 AE1 N T IH0 S,pokemonlp_wiki
+755,Morelull,/ˈmɔːɹəlʊl/,M AO1 R AH0 L UH0 L,pokemonlp_wiki
+756,Shiinotic,/ʃiːˈnɑːtɪk/,SH IY0 N AA1 T IH0 K,pokemonlp_wiki
+757,Salandit,/səˈlændɪt/,S AH0 L AE1 N D IH0 T,pokemonlp_wiki
+758,Salazzle,/səˈlæzəl/,S AH0 L AE1 Z AH0 L,pokemonlp_wiki
+759,Stufful,/ˈstʌfəl/,S T AH1 F AH0 L,pokemonlp_wiki
+760,Bewear,/bəˈwɛɹ/,B AH0 W EH1 R,pokemonlp_wiki
+761,Bounsweet,/ˈbaʊnswiːt/,B AW1 N S W IY0 T,pokemonlp_wiki
+762,Steenee,/ˈstiːniː/,S T IY1 N IY0,pokemonlp_wiki
+763,Tsareena,/zɑːˈɹiːnə/,Z AA0 R IY1 N AH0,pokemonlp_wiki
+764,Comfey,/ˈkʌmfeɪ/,K AH1 M F EY0,pokemonlp_wiki
+765,Oranguru,/əˈɹæŋɡəɹuː/,AH0 R AE1 NG G AH0 R UW0,pokemonlp_wiki
+766,Passimian,/ˌpæˈsɪmiːən/,P AE2 S IH1 M IY0 AH0 N,pokemonlp_wiki
+767,Wimpod,/ˈwɪmpɑːd/,W IH1 M P AA0 D,pokemonlp_wiki
+768,Golisopod,/gəˈlaɪsoʊpɑːd/,G AH0 L AY1 S OW0 P AA0 D,pokemonlp_wiki
+769,Sandygast,/ˈsændiːɡæst/,S AE1 N D IY0 G AE0 S T,pokemonlp_wiki
+770,Palossand,/ˈpæləsænd/,P AE1 L AH0 S AE0 N D,pokemonlp_wiki
+771,Pyukumuku,/ˌpjuːkuːˈmuːkuː/,P Y UW2 K UW0 M UW1 K UW0,pokemonlp_wiki
+773,Silvally,/sɪlˈvælaɪː/,S IH0 L V AE1 L AY0,pokemonlp_wiki
+774,Minior,/ˈmɪniːɔːɹ/,M IH1 N IY0 AO0 R,pokemonlp_wiki
+775,Komala,/koʊˈmɑːlə/,K OW0 M AA1 L AH0,pokemonlp_wiki
+776,Turtonator,/ˈtɝːɾəneɪɾɚ/,T ER1 T AH0 N EY0 T ER0,pokemonlp_wiki
+777,Togedemaru,/ˌtoʊɡədɛˈmɑːɹuː/,T OW2 G AH0 D EH0 M AA1 R UW0,pokemonlp_wiki
+778,Mimikyu,/ˈmiːmiːkjuː/,M IY1 M IY0 K Y UW0,pokemonlp_wiki
+779,Bruxish,/ˈbɹʌksɪʃ/,B R AH1 K S IH0 SH,pokemonlp_wiki
+780,Drampa,/ˈdɹæmpə/,D R AE1 M P AH0,pokemonlp_wiki
+781,Dhelmise,/dɛlˈmaɪz/,D EH0 L M AY1 Z,pokemonlp_wiki
+789,Cosmog,/ˈkɑːzmɑːɡ/,K AA1 Z M AA0 G,pokemonlp_wiki
+790,Cosmoem,/ˈkɑːzmoʊɛm/,K AA1 Z M OW0 EH0 M,pokemonlp_wiki
+791,Solgaleo,/ˌsoʊlɡəˈleɪoʊ/,S OW2 L G AH0 L EY1 OW0,pokemonlp_wiki
+792,Lunala,/luːˈnɑːlə/,L UW0 N AA1 L AH0,pokemonlp_wiki
+793,Nihilego,/ˌnaɪəːˈliːɡoʊ/,N AY2 AH0 L IY1 G OW0,pokemonlp_wiki
+794,Buzzwole,/ˈbʌzwɔːl/,B AH1 Z W AO0 L,pokemonlp_wiki
+795,Pheromosa,/ˌfɛɹəˈmoʊsə/,F EH2 R AH0 M OW1 S AH0,pokemonlp_wiki
+796,Xurkitree,/ˈzɝkɪtriː/,Z ER1 K IH0 T R IY0,pokemonlp_wiki
+797,Celesteela,/ˌsɛləˈstiːlə/,S EH2 L AH0 S T IY1 L AH0,pokemonlp_wiki
+798,Kartana,/kɑːɹˈtɑːnə/,K AA0 R T AA1 N AH0,pokemonlp_wiki
+799,Guzzlord,/ˈɡʌzlɔːɹd/,G AH1 Z L AO0 R D,pokemonlp_wiki
+800,Necrozma,/nɛˈkɹoʊzmə/,N EH0 K R OW1 Z M AH0,pokemonlp_wiki
+801,Magearna,/məˈɡɪɹnə/,M AH0 G IH1 R N AH0,pokemonlp_wiki
+802,Marshadow,/ˈmɑːɹʃædoʊ/,M AA1 R SH AE0 D OW0,pokemonlp_wiki
+803,Poipole,/ˈpɔːɪpɔl/,P OY1 P AO0 L,pokemonlp_wiki
+804,Naganadel,/ˌnɑːgəˈnɑːdəl/,N AA2 G AH0 N AA1 D AH0 L,pokemonlp_wiki
+805,Stakataka,/ˌstækəˈtækə/,S T AE2 K AH0 T AE1 K AH0,pokemonlp_wiki
+806,Blacephalon,/bləˈsɛfəlɑːn/,B L AH0 S EH1 F AH0 L AA0 N,pokemonlp_wiki
+807,Zeraora,/ˌzɛɹəʔˈɔːɹə/,Z EH2 R AH0 AO1 R AH0,pokemonlp_wiki
+808,Meltan,/ˈmɛltæn/,M EH1 L T AE0 N,pokemonlp_wiki
+809,Melmetal,/ˈmɛlmɛɾəl/,M EH1 L M EH0 T AH0 L,pokemonlp_wiki
+810,Grookey,/ˈɡɹuːkiː/,G R UW1 K IY0,pokemonlp_wiki
+811,Thwackey,/ˈθwækiː/,TH W AE1 K IY0,pokemonlp_wiki
+812,Rillaboom,/ˈɹɪləbuːm/,R IH1 L AH0 B UW0 M,pokemonlp_wiki
+813,Scorbunny,/ˈskɔːɹbʌniː/,S K AO1 R B AH0 N IY0,pokemonlp_wiki
+814,Raboot,/ˈɹæbuːt/,R AE1 B UW0 T,pokemonlp_wiki
+815,Cinderace,/ˈsɪndɚeɪs/,S IH1 N D ER0 EY0 S,pokemonlp_wiki
+816,Sobble,/ˈsɑːbəl/,S AA1 B AH0 L,pokemonlp_wiki
+817,Drizzile,/ˈdɹɪzaɪl/,D R IH1 Z AY0 L,pokemonlp_wiki
+818,Inteleon,/ɪnˈtɛliːən/,IH0 N T EH1 L IY0 AH0 N,pokemonlp_wiki
+819,Skwovet,/ˈskwʌːvət/,S K W AH1 V AH0 T,pokemonlp_wiki
+820,Greedent,/ˈɡɹiːdənt/,G R IY1 D AH0 N T,pokemonlp_wiki
+821,Rookidee,/ˈɹʊkədiː/,R UH1 K AH0 D IY0,pokemonlp_wiki
+822,Corvisquire,/ˈkɔːɹvəskwaɪɹ/,K AO1 R V AH0 S K W AY0 R,pokemonlp_wiki
+823,Corviknight,/ˈkɔːɹvənaɪt/,K AO1 R V AH0 N AY0 T,pokemonlp_wiki
+824,Blipbug,/ˈblɪpbʌɡ/,B L IH1 P B AH0 G,pokemonlp_wiki
+825,Dottler,/ˈdɑːtlɚ/,D AA1 T L ER0,pokemonlp_wiki
+826,Orbeetle,/ˈɔɹbiːɾəl/,AO1 R B IY0 T AH0 L,pokemonlp_wiki
+827,Nickit,/ˈnɪkət/,N IH1 K AH0 T,pokemonlp_wiki
+828,Thievul,/ˈθiːvəl/,TH IY1 V AH0 L,pokemonlp_wiki
+829,Gossifleur,/ˈɡɑːsəflɚ/,G AA1 S AH0 F L ER0,pokemonlp_wiki
+830,Eldegoss,/ˈɛldəɡɑːs/,EH1 L D AH0 G AA0 S,pokemonlp_wiki
+831,Wooloo,/ˈwuːluː/,W UW1 L UW0,pokemonlp_wiki
+832,Dubwool,/ˈdʌbwʊl/,D AH1 B W UH0 L,pokemonlp_wiki
+833,Chewtle,/ˈtʃuːɾəl/,CH UW1 T AH0 L,pokemonlp_wiki
+834,Drednaw,/ˈdɹɛdnɑː/,D R EH1 D N AA0,pokemonlp_wiki
+835,Yamper,/ˈjæmpɚ/,Y AE1 M P ER0,pokemonlp_wiki
+836,Boltund,/ˈbɔːltənd/,B AO1 L T AH0 N D,pokemonlp_wiki
+837,Rolycoly,/ˌɹɔːliːˈkɔːliː/,R AO2 L IY0 K AO1 L IY0,pokemonlp_wiki
+838,Carkol,/ˈkɑɹkɔːl/,K AA1 R K AO0 L,pokemonlp_wiki
+839,Coalossal,/kɔːlˈɑːsəl/,K AO0 L AA1 S AH0 L,pokemonlp_wiki
+840,Applin,/ˈæplɪn/,AE1 P L IH0 N,pokemonlp_wiki
+841,Flapple,/ˈflæpəl/,F L AE1 P AH0 L,pokemonlp_wiki
+842,Appletun,/ˈæpəltən/,AE1 P AH0 L T AH0 N,pokemonlp_wiki
+843,Silicobra,/sɪləˈkoʊbɹə/,S IH0 L AH0 K OW1 B R AH0,pokemonlp_wiki
+844,Sandaconda,/ˌsændəˈkɑːndə/,S AE2 N D AH0 K AA1 N D AH0,manual_verified
+845,Cramorant,/ˈkɹæmɚənt/,K R AE1 M ER0 AH0 N T,pokemonlp_wiki
+846,Arrokuda,/ˌɛrəˈkuːdə/,EH2 R AH0 K UW1 D AH0,pokemonlp_wiki
+847,Barraskewda,/ˌbɛrəˈskjuːdə/,B EH2 R AH0 S K Y UW1 D AH0,pokemonlp_wiki
+848,Toxel,/ˈtɑːksəl/,T AA1 K S AH0 L,manual_verified
+849,Toxtricity,/tɑksˈtɹɪsətiː/,T AA0 K S T R IH1 S AH0 T IY0,pokemonlp_wiki
+850,Sizzlipede,/ˈsɪzləpiːd/,S IH1 Z L AH0 P IY0 D,pokemonlp_wiki
+851,Centiskorch,/ˈsɛntəskɔːɹtʃ/,S EH1 N T AH0 S K AO0 R CH,pokemonlp_wiki
+852,Clobbopus,/ˈklɑːbəpʊs/,K L AA1 B AH0 P UH0 S,pokemonlp_wiki
+853,Grapploct,/ˈɡɹæplɑːkt/,G R AE1 P L AA0 K T,pokemonlp_wiki
+854,Sinistea,/ˈsɪnəstiː/,S IH1 N AH0 S T IY0,pokemonlp_wiki
+855,Polteageist,/ˈpɔːltiːɡaɪst/,P AO1 L T IY0 G AY0 S T,pokemonlp_wiki
+856,Hatenna,/həˈtɛnə/,HH AH0 T EH1 N AH0,pokemonlp_wiki
+857,Hattrem,/ˈhætɹɛm/,HH AE1 T R EH0 M,pokemonlp_wiki
+858,Hatterene,/ˈhætɚiːn/,HH AE1 T ER0 IY0 N,pokemonlp_wiki
+859,Impidimp,/ˈɪmpɪdɪmp/,IH1 M P IH0 D IH0 M P,pokemonlp_wiki
+860,Morgrem,/ˈmɔːɹɡɹɛm/,M AO1 R G R EH0 M,pokemonlp_wiki
+861,Grimmsnarl,/ˈɡɹɪmsnɑɹl/,G R IH1 M S N AA0 R L,pokemonlp_wiki
+862,Obstagoon,/ˈɑːbstəɡuːn/,AA1 B S T AH0 G UW0 N,pokemonlp_wiki
+863,Perrserker,/pɚˈsɝkɚ/,P ER0 S ER1 K ER0,pokemonlp_wiki
+864,Cursola,/ˈkɝsələ/,K ER1 S AH0 L AH0,pokemonlp_wiki
+867,Runerigus,/ɹuːnɛˈɹiːɡəs/,R UW0 N EH0 R IY1 G AH0 S,pokemonlp_wiki
+868,Milcery,/ˈmɪlsɚiː/,M IH1 L S ER0 IY0,pokemonlp_wiki
+869,Alcremie,/ˈælkɹəmiː/,AE1 L K R AH0 M IY0,pokemonlp_wiki
+870,Falinks,/ˈfeɪlɪŋks/,F EY1 L IH0 NG K S,pokemonlp_wiki
+871,Pincurchin,/pɪnˈkɚtʃən/,P IH0 N K ER1 CH AH0 N,pokemonlp_wiki
+872,Snom,/ˈsnɑːm/,S N AA1 M,pokemonlp_wiki
+873,Frosmoth,/ˈfɹɑːsmɑːθ/,F R AA1 S M AA0 TH,pokemonlp_wiki
+874,Stonjourner,/ˈstoʊndʒɚnɚ/,S T OW1 N JH ER0 N ER0,pokemonlp_wiki
+875,Eiscue,/ˈaɪskju/,AY1 S K Y UW0,pokemonlp_wiki
+876,Indeedee,/ɪnˈdiːdiː/,IH0 N D IY1 D IY0,pokemonlp_wiki
+877,Morpeko,/mɔːɹˈpɛkoʊ/,M AO0 R P EH1 K OW0,pokemonlp_wiki
+878,Cufant,/ˈkjuːfənt/,K Y UW1 F AH0 N T,pokemonlp_wiki
+879,Copperajah,/ˌkɑːpɚˈɑːʒə/,K AA2 P ER0 AA1 ZH AH0,manual_verified
+880,Dracozolt,/ˈdɹækəzɔːlt/,D R AE1 K AH0 Z AO0 L T,pokemonlp_wiki
+881,Arctozolt,/ˈɑɹktəzɔːlt/,AA1 R K T AH0 Z AO0 L T,pokemonlp_wiki
+882,Dracovish,/ˈdɹækəvɪʃ/,D R AE1 K AH0 V IH0 SH,pokemonlp_wiki
+883,Arctovish,/ˈɑɹktəvɪʃ/,AA1 R K T AH0 V IH0 SH,pokemonlp_wiki
+884,Duraludon,/dɚˈælədɑn/,D ER0 AE1 L AH0 D AA0 N,pokemonlp_wiki
+885,Dreepy,/ˈdɹiːpiː/,D R IY1 P IY0,pokemonlp_wiki
+886,Drakloak,/ˈdɹækloʊk/,D R AE1 K L OW0 K,pokemonlp_wiki
+887,Dragapult,/ˈdɹæɡəpʊlt/,D R AE1 G AH0 P UH0 L T,pokemonlp_wiki
+888,Zacian,/ˈzɑːʃiːən/,Z AA1 SH IY0 AH0 N,pokemonlp_wiki
+889,Zamazenta,/ˌzɑːməˈzɛntə/,Z AA2 M AH0 Z EH1 N T AH0,pokemonlp_wiki
+890,Eternatus,/ɪˈtɝnətəs/,IH0 T ER1 N AH0 T AH0 S,pokemonlp_wiki
+891,Kubfu,/kʌbˈfuː/,K AH0 B F UW1,pokemonlp_wiki
+892,Urshifu,/ˈɝʃiːfuː/,ER1 SH IY0 F UW0,pokemonlp_wiki
+893,Zarude,/zɑːˈɹuːd/,Z AA0 R UW1 D,pokemonlp_wiki
+894,Regieleki,/ˌɹɛdʒiːəˈlɛkiː/,R EH2 JH IY0 AH0 L EH1 K IY0,pokemonlp_wiki
+895,Regidrago,/ˌɹɛdʒiːˈdɹɛɪɡoʊ/,R EH2 JH IY0 D R EH1 IH0 G OW0,pokemonlp_wiki
+896,Glastrier,/ˈɡlæstɹiːɚ/,G L AE1 S T R IY0 ER0,pokemonlp_wiki
+897,Spectrier,/ˈspɛktɹiːɚ/,S P EH1 K T R IY0 ER0,pokemonlp_wiki
+898,Calyrex,/ˈkæləɹɛks/,K AE1 L AH0 R EH0 K S,pokemonlp_wiki
+899,Wyrdeer,/ˈwɪɹdɪɹ/,W IH1 R D IH0 R,pokemonlp_wiki
+900,Kleavor,/ˈkliːvɔːɹ/,K L IY1 V AO0 R,pokemonlp_wiki
+901,Ursaluna,/ˌɝsəˈluːnə/,ER2 S AH0 L UW1 N AH0,pokemonlp_wiki
+902,Basculegion,/ˌbæskjuːˈliːdʒən/,B AE2 S K Y UW0 L IY1 JH AH0 N,pokemonlp_wiki
+903,Sneasler,/ˈsniːzlɚ/,S N IY1 Z L ER0,pokemonlp_wiki
+904,Overqwil,/ˈoʊvɚkwɪl/,OW1 V ER0 K W IH0 L,pokemonlp_wiki
+905,Enamorus,/ɪˈnæmɚɪs/,IH0 N AE1 M ER0 IH0 S,pokemonlp_wiki
+906,Sprigatito,/ˌspɹɪɡəˈtiːtoʊ/,S P R IH2 G AH0 T IY1 T OW0,pokemonlp_wiki
+907,Floragato,/ˌflɔɹəˈɡɑːtoʊ/,F L AO2 R AH0 G AA1 T OW0,pokemonlp_wiki
+908,Meowscarada,/miˈaʊskəˈɹɑːdə/,M IY0 AW1 S K AH0 R AA1 D AH0,pokemonlp_wiki
+909,Fuecoco,/fweɪˈkoʊkoʊ/,F W EY0 K OW1 K OW0,pokemonlp_wiki
+910,Crocalor,/ˈkɹɑːkəlɔɹ/,K R AA1 K AH0 L AO0 R,pokemonlp_wiki
+911,Skeledirge,/ˈskɛlədɚdʒ/,S K EH1 L AH0 D ER0 JH,pokemonlp_wiki
+912,Quaxly,/ˈkwæksliː/,K W AE1 K S L IY0,pokemonlp_wiki
+913,Quaxwell,/ˈkwækswɛl/,K W AE1 K S W EH0 L,pokemonlp_wiki
+914,Quaquaval,/ˈkwækwəvɑːl/,K W AE1 K W AH0 V AA0 L,pokemonlp_wiki
+915,Lechonk,/ləˈtʃɑːnk/,L AH0 CH AA1 N K,pokemonlp_wiki
+916,Oinkologne,/ˈɔɪŋkəloʊn/,OY1 NG K AH0 L OW0 N,pokemonlp_wiki
+917,Tarountula,/təˈɹaʊntʃələ/,T AH0 R AW1 N CH AH0 L AH0,pokemonlp_wiki
+918,Spidops,/ˈspaɪdɑps/,S P AY1 D AA0 P S,pokemonlp_wiki
+919,Nymble,/ˈnɪmbəl/,N IH1 M B AH0 L,pokemonlp_wiki
+920,Lokix,/ˈloʊkɪks/,L OW1 K IH0 K S,pokemonlp_wiki
+921,Pawmi,/ˈpɑːmiː/,P AA1 M IY0,pokemonlp_wiki
+922,Pawmo,/ˈpɑːmoʊ/,P AA1 M OW0,pokemonlp_wiki
+923,Pawmot,/ˈpɑːmət/,P AA1 M AH0 T,pokemonlp_wiki
+924,Tandemaus,/ˈtændəmaʊs/,T AE1 N D AH0 M AW0 S,pokemonlp_wiki
+925,Maushold,/ˈmaʊshɔld/,M AW1 S HH AO0 L D,pokemonlp_wiki
+926,Fidough,/ˈfaɪdoʊ/,F AY1 D OW0,pokemonlp_wiki
+927,Dachsbun,/ˈdɑːksbʌn/,D AA1 K S B AH0 N,pokemonlp_wiki
+928,Smoliv,/ˈsmoʊlɪv/,S M OW1 L IH0 V,pokemonlp_wiki
+929,Dolliv,/ˈdɑːlɪv/,D AA1 L IH0 V,pokemonlp_wiki
+930,Arboliva,/ɑɹˈbɑːləvə/,AA0 R B AA1 L AH0 V AH0,pokemonlp_wiki
+931,Squawkabilly,/ˈskwɑːkəbɪliː/,S K W AA1 K AH0 B IH0 L IY0,pokemonlp_wiki
+932,Nacli,/ˈnækliː/,N AE1 K L IY0,pokemonlp_wiki
+933,Naclstack,/ˈnækəlstæk/,N AE1 K AH0 L S T AE0 K,pokemonlp_wiki
+934,Garganacl,/ˈɡɑːɹɡənækəl/,G AA1 R G AH0 N AE0 K AH0 L,pokemonlp_wiki
+935,Charcadet,/ˈtʃɑːɹkədɛt/,CH AA1 R K AH0 D EH0 T,pokemonlp_wiki
+936,Armarouge,/ˈɑːɹmɚuːʒ/,AA1 R M ER0 UW0 ZH,pokemonlp_wiki
+937,Ceruledge,/səˈɹuːlɛdʒ/,S AH0 R UW1 L EH0 JH,pokemonlp_wiki
+938,Tadbulb,/ˈtædbʊlb/,T AE1 D B UH0 L B,pokemonlp_wiki
+939,Bellibolt,/ˈbɛliːbɔlt/,B EH1 L IY0 B AO0 L T,pokemonlp_wiki
+940,Wattrel,/ˈwɑːtɹəl/,W AA1 T R AH0 L,pokemonlp_wiki
+941,Kilowattrel,/ˌkiːloʊˈwɑtɹəl/,K IY2 L OW0 W AA1 T R AH0 L,pokemonlp_wiki
+942,Maschiff,/ˈmæstʃɪf/,M AE1 S CH IH0 F,pokemonlp_wiki
+943,Mabosstiff,/məˈbɑːstɪf/,M AH0 B AA1 S T IH0 F,pokemonlp_wiki
+944,Shroodle,/ˈʃɹuːdəl/,SH R UW1 D AH0 L,pokemonlp_wiki
+945,Grafaiai,/ɡɹəˈfaɪaɪ/,G R AH0 F AY1 AY0,pokemonlp_wiki
+946,Bramblin,/ˈbɹæmblɪn/,B R AE1 M B L IH0 N,pokemonlp_wiki
+947,Brambleghast,/ˈbɹæmbəlɡæst/,B R AE1 M B AH0 L G AE0 S T,pokemonlp_wiki
+948,Toedscool,/ˈtoʊdzkuːl/,T OW1 D Z K UW0 L,pokemonlp_wiki
+949,Toedscruel,/ˈtoʊdzkɹuːl/,T OW1 D Z K R UW0 L,pokemonlp_wiki
+950,Klawf,/ˈklɑːf/,K L AA1 F,pokemonlp_wiki
+951,Capsakid,/ˈkæpsəkɪd/,K AE1 P S AH0 K IH0 D,pokemonlp_wiki
+952,Scovillain,/ˈskoʊvɪlən/,S K OW1 V IH0 L AH0 N,pokemonlp_wiki
+953,Rellor,/ˈɹɛlɔɹ/,R EH1 L AO0 R,pokemonlp_wiki
+954,Rabsca,/ˈɹæbskə/,R AE1 B S K AH0,pokemonlp_wiki
+955,Flittle,/ˈflɪɾəl/,F L IH1 T AH0 L,pokemonlp_wiki
+956,Espathra,/ɛsˈpæθɹə/,EH0 S P AE1 TH R AH0,pokemonlp_wiki
+957,Tinkatink,/ˈtiːŋkətiːŋk/,T IY1 NG K AH0 T IY0 NG K,pokemonlp_wiki
+958,Tinkatuff,/ˈtiːŋkətʌf/,T IY1 NG K AH0 T AH0 F,pokemonlp_wiki
+959,Tinkaton,/ˈtiːŋkətʌn/,T IY1 NG K AH0 T AH0 N,pokemonlp_wiki
+960,Wiglett,/ˈwɪɡlət/,W IH1 G L AH0 T,pokemonlp_wiki
+961,Wugtrio,/wʌɡˈtɹiːoʊ/,W AH0 G T R IY1 OW0,pokemonlp_wiki
+962,Bombirdier,/ˌbɑːmbɚˈdɪɹ/,B AA2 M B ER0 D IH1 R,pokemonlp_wiki
+963,Finizen,/ˈfɪnɪzən/,F IH1 N IH0 Z AH0 N,pokemonlp_wiki
+964,Palafin,/ˈpæləfɪn/,P AE1 L AH0 F IH0 N,pokemonlp_wiki
+965,Varoom,/vəˈɹuːm/,V AH0 R UW1 M,pokemonlp_wiki
+966,Revavroom,/ˈɹɛvəvɹuːm/,R EH1 V AH0 V R UW0 M,pokemonlp_wiki
+967,Cyclizar,/ˈsaɪkləzɑːɹ/,S AY1 K L AH0 Z AA0 R,pokemonlp_wiki
+968,Orthworm,/ˈɔɹθwɚm/,AO1 R TH W ER0 M,pokemonlp_wiki
+969,Glimmet,/ˈɡlɪmət/,G L IH1 M AH0 T,pokemonlp_wiki
+970,Glimmora,/ɡləˈmɔɹə/,G L AH0 M AO1 R AH0,pokemonlp_wiki
+971,Greavard,/ˈɡɹiːvɑːɹd/,G R IY1 V AA0 R D,pokemonlp_wiki
+972,Houndstone,/ˈhaʊndstoʊn/,HH AW1 N D S T OW0 N,pokemonlp_wiki
+973,Flamigo,/fləˈmiːɡoʊ/,F L AH0 M IY1 G OW0,pokemonlp_wiki
+974,Cetoddle,/səˈtɑːdəl/,S AH0 T AA1 D AH0 L,pokemonlp_wiki
+975,Cetitan,/səˈtaɪtən/,S AH0 T AY1 T AH0 N,pokemonlp_wiki
+976,Veluza,/vəˈluːzə/,V AH0 L UW1 Z AH0,pokemonlp_wiki
+977,Dondozo,/doʊnˈdoʊnzoʊ/,D OW0 N D OW1 N Z OW0,pokemonlp_wiki
+978,Tatsugiri,/ˌtɑːtsuːˈɡɪɹiː/,T AA2 T S UW0 G IH1 R IY0,manual_verified
+979,Annihilape,/əˈnaɪəleɪp/,AH0 N AY1 AH0 L EY0 P,pokemonlp_wiki
+980,Clodsire,/ˈklɑːdsaɪɚ/,K L AA1 D S AY0 ER0,pokemonlp_wiki
+981,Farigiraf,/fəˈɹɪɡəɹæf/,F AH0 R IH1 G AH0 R AE0 F,pokemonlp_wiki
+982,Dudunsparce,/dəˈdʌnspɑːɹs/,D AH0 D AH1 N S P AA0 R S,pokemonlp_wiki
+983,Kingambit,/kiːŋˈɡæmbɪt/,K IY0 NG G AE1 M B IH0 T,pokemonlp_wiki
+996,Frigibax,/ˈfɹɪdʒɪbæks/,F R IH1 JH IH0 B AE0 K S,pokemonlp_wiki
+997,Arctibax,/ˈɑɹktɪbæks/,AA1 R K T IH0 B AE0 K S,pokemonlp_wiki
+998,Baxcalibur,/bæksˈkælɪbɚ/,B AE0 K S K AE1 L IH0 B ER0,pokemonlp_wiki
+999,Gimmighoul,/ˈɡɪmiːɡuːl/,G IH1 M IY0 G UW0 L,pokemonlp_wiki
+1000,Gholdengo,/ˈɡɔldənɡoʊ/,G AO1 L D AH0 N G OW0,pokemonlp_wiki
+1007,Koraidon,/kɔːɹˈaɪdɑːn/,K AO0 R AY1 D AA0 N,pokemonlp_wiki
+1008,Miraidon,/mɪɹˈaɪdɑːn/,M IH0 R AY1 D AA0 N,pokemonlp_wiki
+1011,Dipplin,/ˈdɪplən/,D IH1 P L AH0 N,pokemonlp_wiki
+1012,Poltchageist,/ˈpɔːltʃəɡaɪst/,P AO1 L CH AH0 G AY0 S T,pokemonlp_wiki
+1013,Sinistcha,/ˈsɪnəstʃə/,S IH1 N AH0 S CH AH0,pokemonlp_wiki
+1014,Okidogi,/ˌoʊkiːˈdoʊɡiː/,OW2 K IY0 D OW1 G IY0,pokemonlp_wiki
+1015,Munkidori,/ˌmʌŋkiːˈdɔːɹiː/,M AH2 NG K IY0 D AO1 R IY0,pokemonlp_wiki
+1016,Fezandipiti,/ˌfɛzənˈdɪpəɾiː/,F EH2 Z AH0 N D IH1 P AH0 T IY0,pokemonlp_wiki
+1017,Ogerpon,/ˈoʊɡɚpɑːn/,OW1 G ER0 P AA0 N,pokemonlp_wiki
+1018,Archaludon,/ɑːɹˈtʃælədɑːn/,AA0 R CH AE1 L AH0 D AA0 N,pokemonlp_wiki
+1019,Hydrapple,/ˌhaɪˈdɹæpəl/,HH AY2 D R AE1 P AH0 L,pokemonlp_wiki
+1024,Terapagos,/tɚˈɑːpəɡoʊs/,T ER0 AA1 P AH0 G OW0 S,pokemonlp_wiki
+1025,Pecharunt,/ˈpɛtʃəɹʌnt/,P EH1 CH AH0 R AH0 N T,pokemonlp_wiki

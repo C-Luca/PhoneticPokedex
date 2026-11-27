@@ -1,0 +1,22 @@
+{
+  "844": {
+    "name": "Sandaconda",
+    "canonical_ipa": "/ˌsændəˈkɑːndə/",
+    "reason": "Pokémon Let's Play Wiki IPA omitted primary stress mark despite respelling SAND-uh-KAHN-duh."
+  },
+  "848": {
+    "name": "Toxel",
+    "canonical_ipa": "/ˈtɑːksəl/",
+    "reason": "Pokémon Let's Play Wiki IPA omitted primary stress mark despite respelling TAHKS-ull."
+  },
+  "879": {
+    "name": "Copperajah",
+    "canonical_ipa": "/ˌkɑːpɚˈɑːʒə/",
+    "reason": "Pokémon Let's Play Wiki IPA omitted primary stress mark despite respelling KAH-purr-AH-zhuh."
+  },
+  "978": {
+    "name": "Tatsugiri",
+    "canonical_ipa": "/ˌtɑːtsuːˈɡɪɹiː/",
+    "reason": "Pokémon Let's Play Wiki IPA omitted primary stress mark despite respelling taht-soo-GEER-ee."
+  }
+}

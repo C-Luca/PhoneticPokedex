@@ -1,0 +1,23 @@
+{
+  "voice": "en-US-GuyNeural",
+  "rate": "+0%",
+  "pitch": "+0Hz",
+  "sample_rate": 22050,
+  "synthesis_counts": {
+    "cached": 0,
+    "generated": 982,
+    "recovered": 0,
+    "failed_initial": 0
+  },
+  "total_expected": 982,
+  "total_valid": 982,
+  "failed_count": 0,
+  "failed_files": [],
+  "raw_duration_sec_stats": {
+    "min": 1.6560090702947845,
+    "p05": 1.872018140589569,
+    "median": 1.872018140589569,
+    "p95": 1.9680272108843537,
+    "max": 2.088027210884354
+  }
+}

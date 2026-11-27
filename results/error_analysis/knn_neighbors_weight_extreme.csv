@@ -1,0 +1,101 @@
+task,selection_role,target_species_id,target_name,target_ipa,target_arpabet,target_fold,target_y_true,target_pred_nca,target_prob_nca,target_pred_dtw,target_prob_dtw,neighbor_model,neighbor_rank,neighbor_species_id,neighbor_name,neighbor_ipa,neighbor_arpabet,neighbor_y_true,distance
+weight_extreme,prototypical_correct,195,Quagsire,/ˈkwæɡsaɪɚ/,K W AE1 G S AY0 ER0,2,1,1,0.9436,1,0.9118,"NCA_KNN_Acoustic(nc=12,euclidean)",1,6,Charizard,/ˈtʃɑːɹɪzɑːɹd/,CH AA1 R IH0 Z AA0 R D,1,5.264872
+weight_extreme,prototypical_correct,195,Quagsire,/ˈkwæɡsaɪɚ/,K W AE1 G S AY0 ER0,2,1,1,0.9436,1,0.9118,"NCA_KNN_Acoustic(nc=12,euclidean)",2,896,Glastrier,/ˈɡlæstɹiːɚ/,G L AE1 S T R IY0 ER0,1,5.335061
+weight_extreme,prototypical_correct,195,Quagsire,/ˈkwæɡsaɪɚ/,K W AE1 G S AY0 ER0,2,1,1,0.9436,1,0.9118,"NCA_KNN_Acoustic(nc=12,euclidean)",3,888,Zacian,/ˈzɑːʃiːən/,Z AA1 SH IY0 AH0 N,1,5.96291
+weight_extreme,prototypical_correct,195,Quagsire,/ˈkwæɡsaɪɚ/,K W AE1 G S AY0 ER0,2,1,1,0.9436,1,0.9118,"NCA_KNN_Acoustic(nc=12,euclidean)",4,486,Regigigas,/ˌɹɛdʒiːˈɡiːɡəs/,R EH2 JH IY0 G IY1 G AH0 S,1,6.592081
+weight_extreme,prototypical_correct,195,Quagsire,/ˈkwæɡsaɪɚ/,K W AE1 G S AY0 ER0,2,1,1,0.9436,1,0.9118,"NCA_KNN_Acoustic(nc=12,euclidean)",5,115,Kangaskhan,/ˈkæŋɡəskɑːn/,K AE1 NG G AH0 S K AA0 N,1,7.076853
+weight_extreme,prototypical_correct,195,Quagsire,/ˈkwæɡsaɪɚ/,K W AE1 G S AY0 ER0,2,1,1,0.9436,1,0.9118,DTW_KNN,1,212,Scizor,/ˈsɪzɔːɹ/,S IH1 Z AO0 R,1,2.816308
+weight_extreme,prototypical_correct,195,Quagsire,/ˈkwæɡsaɪɚ/,K W AE1 G S AY0 ER0,2,1,1,0.9436,1,0.9118,DTW_KNN,2,899,Wyrdeer,/ˈwɪɹdɪɹ/,W IH1 R D IH0 R,1,2.858437
+weight_extreme,prototypical_correct,195,Quagsire,/ˈkwæɡsaɪɚ/,K W AE1 G S AY0 ER0,2,1,1,0.9436,1,0.9118,DTW_KNN,3,123,Scyther,/ˈsaɪθɚ/,S AY1 TH ER0,1,2.89171
+weight_extreme,prototypical_correct,195,Quagsire,/ˈkwæɡsaɪɚ/,K W AE1 G S AY0 ER0,2,1,1,0.9436,1,0.9118,DTW_KNN,4,91,Cloyster,/ˈklɔɪstɚ/,K L OY1 S T ER0,1,2.916032
+weight_extreme,prototypical_correct,195,Quagsire,/ˈkwæɡsaɪɚ/,K W AE1 G S AY0 ER0,2,1,1,0.9436,1,0.9118,DTW_KNN,5,896,Glastrier,/ˈɡlæstɹiːɚ/,G L AE1 S T R IY0 ER0,1,2.930342
+weight_extreme,prototypical_correct,497,Serperior,/sɚˈpɪɹiːɚ/,S ER0 P IH1 R IY0 ER0,4,1,1,0.9169,1,0.8744,"NCA_KNN_Acoustic(nc=8,cosine)",1,486,Regigigas,/ˌɹɛdʒiːˈɡiːɡəs/,R EH2 JH IY0 G IY1 G AH0 S,1,0.094215
+weight_extreme,prototypical_correct,497,Serperior,/sɚˈpɪɹiːɚ/,S ER0 P IH1 R IY0 ER0,4,1,1,0.9169,1,0.8744,"NCA_KNN_Acoustic(nc=8,cosine)",2,235,Smeargle,/ˈsmɪɹɡəl/,S M IH1 R G AH0 L,1,0.099522
+weight_extreme,prototypical_correct,497,Serperior,/sɚˈpɪɹiːɚ/,S ER0 P IH1 R IY0 ER0,4,1,1,0.9169,1,0.8744,"NCA_KNN_Acoustic(nc=8,cosine)",3,563,Cofagrigus,/ˌkɑːfəˈɡɹiːɡəs/,K AA2 F AH0 G R IY1 G AH0 S,1,0.152901
+weight_extreme,prototypical_correct,497,Serperior,/sɚˈpɪɹiːɚ/,S ER0 P IH1 R IY0 ER0,4,1,1,0.9169,1,0.8744,"NCA_KNN_Acoustic(nc=8,cosine)",4,181,Ampharos,/ˈæmfəɹɑːs/,AE1 M F AH0 R AA0 S,1,0.155754
+weight_extreme,prototypical_correct,497,Serperior,/sɚˈpɪɹiːɚ/,S ER0 P IH1 R IY0 ER0,4,1,1,0.9169,1,0.8744,"NCA_KNN_Acoustic(nc=8,cosine)",5,716,Xerneas,/ˈzɝːniːəs/,Z ER1 N IY0 AH0 S,1,0.159378
+weight_extreme,prototypical_correct,497,Serperior,/sɚˈpɪɹiːɚ/,S ER0 P IH1 R IY0 ER0,4,1,1,0.9169,1,0.8744,DTW_KNN,1,791,Solgaleo,/ˌsoʊlɡəˈleɪoʊ/,S OW2 L G AH0 L EY1 OW0,1,2.492227
+weight_extreme,prototypical_correct,497,Serperior,/sɚˈpɪɹiːɚ/,S ER0 P IH1 R IY0 ER0,4,1,1,0.9169,1,0.8744,DTW_KNN,2,464,Rhyperior,/ˈɹɑːɪpɪɹiːɚ/,R AA1 IH0 P IH0 R IY0 ER0,1,2.699175
+weight_extreme,prototypical_correct,497,Serperior,/sɚˈpɪɹiːɚ/,S ER0 P IH1 R IY0 ER0,4,1,1,0.9169,1,0.8744,DTW_KNN,3,123,Scyther,/ˈsaɪθɚ/,S AY1 TH ER0,1,3.019849
+weight_extreme,prototypical_correct,497,Serperior,/sɚˈpɪɹiːɚ/,S ER0 P IH1 R IY0 ER0,4,1,1,0.9169,1,0.8744,DTW_KNN,4,569,Garbodor,/ɡɑːɹˈboʊdɚ/,G AA0 R B OW1 D ER0,1,3.128846
+weight_extreme,prototypical_correct,497,Serperior,/sɚˈpɪɹiːɚ/,S ER0 P IH1 R IY0 ER0,4,1,1,0.9169,1,0.8744,DTW_KNN,5,545,Scolipede,/ˈskoʊlɪpiːd/,S K OW1 L IH0 P IY0 D,1,3.144263
+weight_extreme,prototypical_correct,3,Venusaur,/ˈviːnəsɔːɹ/,V IY1 N AH0 S AO0 R,2,1,1,0.9318,1,0.8169,"NCA_KNN_Acoustic(nc=12,euclidean)",1,181,Ampharos,/ˈæmfəɹɑːs/,AE1 M F AH0 R AA0 S,1,4.578089
+weight_extreme,prototypical_correct,3,Venusaur,/ˈviːnəsɔːɹ/,V IY1 N AH0 S AO0 R,2,1,1,0.9318,1,0.8169,"NCA_KNN_Acoustic(nc=12,euclidean)",2,315,Roselia,/ɹoʊˈzɛliːə/,R OW0 Z EH1 L IY0 AH0,0,6.461404
+weight_extreme,prototypical_correct,3,Venusaur,/ˈviːnəsɔːɹ/,V IY1 N AH0 S AO0 R,2,1,1,0.9318,1,0.8169,"NCA_KNN_Acoustic(nc=12,euclidean)",3,781,Dhelmise,/dɛlˈmaɪz/,D EH0 L M AY1 Z,1,6.463331
+weight_extreme,prototypical_correct,3,Venusaur,/ˈviːnəsɔːɹ/,V IY1 N AH0 S AO0 R,2,1,1,0.9318,1,0.8169,"NCA_KNN_Acoustic(nc=12,euclidean)",4,933,Naclstack,/ˈnækəlstæk/,N AE1 K AH0 L S T AE0 K,1,6.612458
+weight_extreme,prototypical_correct,3,Venusaur,/ˈviːnəsɔːɹ/,V IY1 N AH0 S AO0 R,2,1,1,0.9318,1,0.8169,"NCA_KNN_Acoustic(nc=12,euclidean)",5,205,Forretress,/ˈfɔːɹətɹəs/,F AO1 R AH0 T R AH0 S,1,6.625983
+weight_extreme,prototypical_correct,3,Venusaur,/ˈviːnəsɔːɹ/,V IY1 N AH0 S AO0 R,2,1,1,0.9318,1,0.8169,DTW_KNN,1,727,Incineroar,/ɪnˈsɪnəɹɔːɹ/,IH0 N S IH1 N AH0 R AO0 R,1,2.683413
+weight_extreme,prototypical_correct,3,Venusaur,/ˈviːnəsɔːɹ/,V IY1 N AH0 S AO0 R,2,1,1,0.9318,1,0.8169,DTW_KNN,2,625,Bisharp,/ˈbɪʃɑːɹp/,B IH1 SH AA0 R P,1,2.747316
+weight_extreme,prototypical_correct,3,Venusaur,/ˈviːnəsɔːɹ/,V IY1 N AH0 S AO0 R,2,1,1,0.9318,1,0.8169,DTW_KNN,3,390,Chimchar,/ˈtʃɪmtʃɑːɹ/,CH IH1 M CH AA0 R,0,2.836128
+weight_extreme,prototypical_correct,3,Venusaur,/ˈviːnəsɔːɹ/,V IY1 N AH0 S AO0 R,2,1,1,0.9318,1,0.8169,DTW_KNN,4,477,Dusknoir,/ˈdʌsknwɑːɹ/,D AH1 S K N W AA0 R,1,2.882932
+weight_extreme,prototypical_correct,3,Venusaur,/ˈviːnəsɔːɹ/,V IY1 N AH0 S AO0 R,2,1,1,0.9318,1,0.8169,DTW_KNN,5,525,Boldore,/ˈboʊldɔːɹ/,B OW1 L D AO0 R,1,2.905657
+weight_extreme,prototypical_correct,656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,2,0,0,0.0,0,0.0863,"NCA_KNN_Acoustic(nc=12,euclidean)",1,494,Victini,/vɪkˈtiːniː/,V IH0 K T IY1 N IY0,0,5.423059
+weight_extreme,prototypical_correct,656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,2,0,0,0.0,0,0.0863,"NCA_KNN_Acoustic(nc=12,euclidean)",2,821,Rookidee,/ˈɹʊkədiː/,R UH1 K AH0 D IY0,0,6.128416
+weight_extreme,prototypical_correct,656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,2,0,0,0.0,0,0.0863,"NCA_KNN_Acoustic(nc=12,euclidean)",3,885,Dreepy,/ˈdɹiːpiː/,D R IY1 P IY0,0,6.347008
+weight_extreme,prototypical_correct,656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,2,0,0,0.0,0,0.0863,"NCA_KNN_Acoustic(nc=12,euclidean)",4,211,Qwilfish,/ˈkwɪlfɪʃ/,K W IH1 L F IH0 SH,0,7.859048
+weight_extreme,prototypical_correct,656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,2,0,0,0.0,0,0.0863,"NCA_KNN_Acoustic(nc=12,euclidean)",5,707,Klefki,/ˈklɛfkiː/,K L EH1 F K IY0,0,8.328868
+weight_extreme,prototypical_correct,656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,2,0,0,0.0,0,0.0863,DTW_KNN,1,810,Grookey,/ˈɡɹuːkiː/,G R UW1 K IY0,0,2.371707
+weight_extreme,prototypical_correct,656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,2,0,0,0.0,0,0.0863,DTW_KNN,2,821,Rookidee,/ˈɹʊkədiː/,R UH1 K AH0 D IY0,0,2.586763
+weight_extreme,prototypical_correct,656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,2,0,0,0.0,0,0.0863,DTW_KNN,3,885,Dreepy,/ˈdɹiːpiː/,D R IY1 P IY0,0,2.779892
+weight_extreme,prototypical_correct,656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,2,0,0,0.0,0,0.0863,DTW_KNN,4,147,Dratini,/dɹəˈtiːniː/,D R AH0 T IY1 N IY0,0,2.831234
+weight_extreme,prototypical_correct,656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,2,0,0,0.0,0,0.0863,DTW_KNN,5,420,Cherubi,/tʃɚˈuːbiː/,CH ER0 UW1 B IY0,0,2.943434
+weight_extreme,prototypical_correct,704,Goomy,/ˈɡuːmiː/,G UW1 M IY0,3,0,0,0.0566,0,0.0939,"NCA_KNN_Acoustic(nc=12,cosine)",1,810,Grookey,/ˈɡɹuːkiː/,G R UW1 K IY0,0,0.102243
+weight_extreme,prototypical_correct,704,Goomy,/ˈɡuːmiː/,G UW1 M IY0,3,0,0,0.0566,0,0.0939,"NCA_KNN_Acoustic(nc=12,cosine)",2,16,Pidgey,/ˈpɪdʒiː/,P IH1 JH IY0,0,0.115446
+weight_extreme,prototypical_correct,704,Goomy,/ˈɡuːmiː/,G UW1 M IY0,3,0,0,0.0566,0,0.0939,"NCA_KNN_Acoustic(nc=12,cosine)",3,821,Rookidee,/ˈɹʊkədiː/,R UH1 K AH0 D IY0,0,0.134309
+weight_extreme,prototypical_correct,704,Goomy,/ˈɡuːmiː/,G UW1 M IY0,3,0,0,0.0566,0,0.0939,"NCA_KNN_Acoustic(nc=12,cosine)",4,885,Dreepy,/ˈdɹiːpiː/,D R IY1 P IY0,0,0.140612
+weight_extreme,prototypical_correct,704,Goomy,/ˈɡuːmiː/,G UW1 M IY0,3,0,0,0.0566,0,0.0939,"NCA_KNN_Acoustic(nc=12,cosine)",5,656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,0,0.149534
+weight_extreme,prototypical_correct,704,Goomy,/ˈɡuːmiː/,G UW1 M IY0,3,0,0,0.0566,0,0.0939,DTW_KNN,1,415,Combee,/ˈkoʊmbiː/,K OW1 M B IY0,0,2.59701
+weight_extreme,prototypical_correct,704,Goomy,/ˈɡuːmiː/,G UW1 M IY0,3,0,0,0.0566,0,0.0939,DTW_KNN,2,412,Burmy,/ˈbɝːmiː/,B ER1 M IY0,0,2.774682
+weight_extreme,prototypical_correct,704,Goomy,/ˈɡuːmiː/,G UW1 M IY0,3,0,0,0.0566,0,0.0939,DTW_KNN,3,773,Silvally,/sɪlˈvælaɪː/,S IH0 L V AE1 L AY0,1,2.818176
+weight_extreme,prototypical_correct,704,Goomy,/ˈɡuːmiː/,G UW1 M IY0,3,0,0,0.0566,0,0.0939,DTW_KNN,4,109,Koffing,/ˈkɑːfɪŋ/,K AA1 F IH0 NG,0,2.853661
+weight_extreme,prototypical_correct,704,Goomy,/ˈɡuːmiː/,G UW1 M IY0,3,0,0,0.0566,0,0.0939,DTW_KNN,5,764,Comfey,/ˈkʌmfeɪ/,K AH1 M F EY0,0,2.870515
+weight_extreme,misclassified_case,741,Oricorio,/ˌɔːɹɪˈkɔːɹiːoʊ/,AO2 R IH0 K AO1 R IY0 OW0,4,0,1,0.9417,1,0.5936,"NCA_KNN_Acoustic(nc=8,cosine)",1,895,Regidrago,/ˌɹɛdʒiːˈdɹɛɪɡoʊ/,R EH2 JH IY0 D R EH1 IH0 G OW0,1,0.054097
+weight_extreme,misclassified_case,741,Oricorio,/ˌɔːɹɪˈkɔːɹiːoʊ/,AO2 R IH0 K AO1 R IY0 OW0,4,0,1,0.9417,1,0.5936,"NCA_KNN_Acoustic(nc=8,cosine)",2,85,Dodrio,/doʊˈdɹiːoʊ/,D OW0 D R IY1 OW0,1,0.079686
+weight_extreme,misclassified_case,741,Oricorio,/ˌɔːɹɪˈkɔːɹiːoʊ/,AO2 R IH0 K AO1 R IY0 OW0,4,0,1,0.9417,1,0.5936,"NCA_KNN_Acoustic(nc=8,cosine)",3,689,Barbaracle,/bɑːɹˈbɛɹəkəl/,B AA0 R B EH1 R AH0 K AH0 L,1,0.117669
+weight_extreme,misclassified_case,741,Oricorio,/ˌɔːɹɪˈkɔːɹiːoʊ/,AO2 R IH0 K AO1 R IY0 OW0,4,0,1,0.9417,1,0.5936,"NCA_KNN_Acoustic(nc=8,cosine)",4,934,Garganacl,/ˈɡɑːɹɡənækəl/,G AA1 R G AH0 N AE0 K AH0 L,1,0.177448
+weight_extreme,misclassified_case,741,Oricorio,/ˌɔːɹɪˈkɔːɹiːoʊ/,AO2 R IH0 K AO1 R IY0 OW0,4,0,1,0.9417,1,0.5936,"NCA_KNN_Acoustic(nc=8,cosine)",5,877,Morpeko,/mɔːɹˈpɛkoʊ/,M AO0 R P EH1 K OW0,0,0.178538
+weight_extreme,misclassified_case,741,Oricorio,/ˌɔːɹɪˈkɔːɹiːoʊ/,AO2 R IH0 K AO1 R IY0 OW0,4,0,1,0.9417,1,0.5936,DTW_KNN,1,961,Wugtrio,/wʌɡˈtɹiːoʊ/,W AH0 G T R IY1 OW0,0,2.836739
+weight_extreme,misclassified_case,741,Oricorio,/ˌɔːɹɪˈkɔːɹiːoʊ/,AO2 R IH0 K AO1 R IY0 OW0,4,0,1,0.9417,1,0.5936,DTW_KNN,2,968,Orthworm,/ˈɔɹθwɚm/,AO1 R TH W ER0 M,1,3.120222
+weight_extreme,misclassified_case,741,Oricorio,/ˌɔːɹɪˈkɔːɹiːoʊ/,AO2 R IH0 K AO1 R IY0 OW0,4,0,1,0.9417,1,0.5936,DTW_KNN,3,728,Popplio,/ˈpɑːpliːoʊ/,P AA1 P L IY0 OW0,0,3.161842
+weight_extreme,misclassified_case,741,Oricorio,/ˌɔːɹɪˈkɔːɹiːoʊ/,AO2 R IH0 K AO1 R IY0 OW0,4,0,1,0.9417,1,0.5936,DTW_KNN,4,747,Mareanie,/məˈɹiːniː/,M AH0 R IY1 N IY0,0,3.190827
+weight_extreme,misclassified_case,741,Oricorio,/ˌɔːɹɪˈkɔːɹiːoʊ/,AO2 R IH0 K AO1 R IY0 OW0,4,0,1,0.9417,1,0.5936,DTW_KNN,5,389,Torterra,/tɔːɹˈtɛɹə/,T AO0 R T EH1 R AH0,1,3.219262
+weight_extreme,misclassified_case,284,Masquerain,/mæskɚˈeɪn/,M AE0 S K ER0 EY1 N,2,0,1,0.9381,0,0.4438,"NCA_KNN_Acoustic(nc=12,euclidean)",1,727,Incineroar,/ɪnˈsɪnəɹɔːɹ/,IH0 N S IH1 N AH0 R AO0 R,1,4.274976
+weight_extreme,misclassified_case,284,Masquerain,/mæskɚˈeɪn/,M AE0 S K ER0 EY1 N,2,0,1,0.9381,0,0.4438,"NCA_KNN_Acoustic(nc=12,euclidean)",2,933,Naclstack,/ˈnækəlstæk/,N AE1 K AH0 L S T AE0 K,1,5.915473
+weight_extreme,misclassified_case,284,Masquerain,/mæskɚˈeɪn/,M AE0 S K ER0 EY1 N,2,0,1,0.9381,0,0.4438,"NCA_KNN_Acoustic(nc=12,euclidean)",3,867,Runerigus,/ɹuːnɛˈɹiːɡəs/,R UW0 N EH0 R IY1 G AH0 S,1,5.975645
+weight_extreme,misclassified_case,284,Masquerain,/mæskɚˈeɪn/,M AE0 S K ER0 EY1 N,2,0,1,0.9381,0,0.4438,"NCA_KNN_Acoustic(nc=12,euclidean)",4,486,Regigigas,/ˌɹɛdʒiːˈɡiːɡəs/,R EH2 JH IY0 G IY1 G AH0 S,1,6.219919
+weight_extreme,misclassified_case,284,Masquerain,/mæskɚˈeɪn/,M AE0 S K ER0 EY1 N,2,0,1,0.9381,0,0.4438,"NCA_KNN_Acoustic(nc=12,euclidean)",5,766,Passimian,/ˌpæˈsɪmiːən/,P AE2 S IH1 M IY0 AH0 N,1,6.304638
+weight_extreme,misclassified_case,284,Masquerain,/mæskɚˈeɪn/,M AE0 S K ER0 EY1 N,2,0,1,0.9381,0,0.4438,DTW_KNN,1,481,Mesprit,/ˈmɛspɹɪt/,M EH1 S P R IH0 T,0,2.470476
+weight_extreme,misclassified_case,284,Masquerain,/mæskɚˈeɪn/,M AE0 S K ER0 EY1 N,2,0,1,0.9381,0,0.4438,DTW_KNN,2,473,Mamoswine,/ˈmæmoʊswaɪn/,M AE1 M OW0 S W AY0 N,1,2.660396
+weight_extreme,misclassified_case,284,Masquerain,/mæskɚˈeɪn/,M AE0 S K ER0 EY1 N,2,0,1,0.9381,0,0.4438,DTW_KNN,3,858,Hatterene,/ˈhætɚiːn/,HH AE1 T ER0 IY0 N,0,2.783644
+weight_extreme,misclassified_case,284,Masquerain,/mæskɚˈeɪn/,M AE0 S K ER0 EY1 N,2,0,1,0.9381,0,0.4438,DTW_KNN,4,92,Gastly,/ˈɡæsliː/,G AE1 S L IY0,0,2.862667
+weight_extreme,misclassified_case,284,Masquerain,/mæskɚˈeɪn/,M AE0 S K ER0 EY1 N,2,0,1,0.9381,0,0.4438,DTW_KNN,5,868,Milcery,/ˈmɪlsɚiː/,M IH1 L S ER0 IY0,0,2.879635
+weight_extreme,misclassified_case,703,Carbink,/ˈkɑːɹbɪŋk/,K AA1 R B IH0 NG K,2,0,1,0.9347,0,0.2683,"NCA_KNN_Acoustic(nc=12,euclidean)",1,895,Regidrago,/ˌɹɛdʒiːˈdɹɛɪɡoʊ/,R EH2 JH IY0 D R EH1 IH0 G OW0,1,3.948772
+weight_extreme,misclassified_case,703,Carbink,/ˈkɑːɹbɪŋk/,K AA1 R B IH0 NG K,2,0,1,0.9347,0,0.2683,"NCA_KNN_Acoustic(nc=12,euclidean)",2,465,Tangrowth,/ˈtæŋɡroʊθ/,T AE1 NG G R OW0 TH,1,5.486312
+weight_extreme,misclassified_case,703,Carbink,/ˈkɑːɹbɪŋk/,K AA1 R B IH0 NG K,2,0,1,0.9347,0,0.2683,"NCA_KNN_Acoustic(nc=12,euclidean)",3,246,Larvitar,/ˈlɑːɹvətɑːɹ/,L AA1 R V AH0 T AA0 R,1,6.36054
+weight_extreme,misclassified_case,703,Carbink,/ˈkɑːɹbɪŋk/,K AA1 R B IH0 NG K,2,0,1,0.9347,0,0.2683,"NCA_KNN_Acoustic(nc=12,euclidean)",4,880,Dracozolt,/ˈdɹækəzɔːlt/,D R AE1 K AH0 Z AO0 L T,1,6.393937
+weight_extreme,misclassified_case,703,Carbink,/ˈkɑːɹbɪŋk/,K AA1 R B IH0 NG K,2,0,1,0.9347,0,0.2683,"NCA_KNN_Acoustic(nc=12,euclidean)",5,712,Bergmite,/ˈbɝːɡmaɪt/,B ER1 G M AY0 T,1,6.578416
+weight_extreme,misclassified_case,703,Carbink,/ˈkɑːɹbɪŋk/,K AA1 R B IH0 NG K,2,0,1,0.9347,0,0.2683,DTW_KNN,1,412,Burmy,/ˈbɝːmiː/,B ER1 M IY0,0,2.722452
+weight_extreme,misclassified_case,703,Carbink,/ˈkɑːɹbɪŋk/,K AA1 R B IH0 NG K,2,0,1,0.9347,0,0.2683,DTW_KNN,2,813,Scorbunny,/ˈskɔːɹbʌniː/,S K AO1 R B AH0 N IY0,0,2.919386
+weight_extreme,misclassified_case,703,Carbink,/ˈkɑːɹbɪŋk/,K AA1 R B IH0 NG K,2,0,1,0.9347,0,0.2683,DTW_KNN,3,883,Arctovish,/ˈɑɹktəvɪʃ/,AA1 R K T AH0 V IH0 SH,1,3.037889
+weight_extreme,misclassified_case,703,Carbink,/ˈkɑːɹbɪŋk/,K AA1 R B IH0 NG K,2,0,1,0.9347,0,0.2683,DTW_KNN,4,704,Goomy,/ˈɡuːmiː/,G UW1 M IY0,0,3.056744
+weight_extreme,misclassified_case,703,Carbink,/ˈkɑːɹbɪŋk/,K AA1 R B IH0 NG K,2,0,1,0.9347,0,0.2683,DTW_KNN,5,396,Starly,/ˈstɑːɹliː/,S T AA1 R L IY0,0,3.068458
+weight_extreme,misclassified_case,249,Lugia,/ˈluːɡiːə/,L UW1 G IY0 AH0,3,1,0,0.1055,1,0.5371,"NCA_KNN_Acoustic(nc=12,cosine)",1,406,Budew,/bəˈduː/,B AH0 D UW1,0,0.126957
+weight_extreme,misclassified_case,249,Lugia,/ˈluːɡiːə/,L UW1 G IY0 AH0,3,1,0,0.1055,1,0.5371,"NCA_KNN_Acoustic(nc=12,cosine)",2,674,Pancham,/ˈpæntʃəm/,P AE1 N CH AH0 M,0,0.190283
+weight_extreme,misclassified_case,249,Lugia,/ˈluːɡiːə/,L UW1 G IY0 AH0,3,1,0,0.1055,1,0.5371,"NCA_KNN_Acoustic(nc=12,cosine)",3,44,Gloom,/ˈɡluːm/,G L UW1 M,0,0.203346
+weight_extreme,misclassified_case,249,Lugia,/ˈluːɡiːə/,L UW1 G IY0 AH0,3,1,0,0.1055,1,0.5371,"NCA_KNN_Acoustic(nc=12,cosine)",4,492,Shaymin,/ˈʃeɪmɪn/,SH EY1 M IH0 N,0,0.216287
+weight_extreme,misclassified_case,249,Lugia,/ˈluːɡiːə/,L UW1 G IY0 AH0,3,1,0,0.1055,1,0.5371,"NCA_KNN_Acoustic(nc=12,cosine)",5,543,Venipede,/ˈvɛnɪpiːd/,V EH1 N IH0 P IY0 D,0,0.219377
+weight_extreme,misclassified_case,249,Lugia,/ˈluːɡiːə/,L UW1 G IY0 AH0,3,1,0,0.1055,1,0.5371,DTW_KNN,1,258,Mudkip,/ˈmʌdkɪp/,M AH1 D K IH0 P,0,2.900679
+weight_extreme,misclassified_case,249,Lugia,/ˈluːɡiːə/,L UW1 G IY0 AH0,3,1,0,0.1055,1,0.5371,DTW_KNN,2,899,Wyrdeer,/ˈwɪɹdɪɹ/,W IH1 R D IH0 R,1,3.094064
+weight_extreme,misclassified_case,249,Lugia,/ˈluːɡiːə/,L UW1 G IY0 AH0,3,1,0,0.1055,1,0.5371,DTW_KNN,3,116,Horsea,/ˈhɔːɹsiː/,HH AO1 R S IY0,0,3.121308
+weight_extreme,misclassified_case,249,Lugia,/ˈluːɡiːə/,L UW1 G IY0 AH0,3,1,0,0.1055,1,0.5371,DTW_KNN,4,165,Ledyba,/ˈlɛdiːbə/,L EH1 D IY0 B AH0,0,3.149934
+weight_extreme,misclassified_case,249,Lugia,/ˈluːɡiːə/,L UW1 G IY0 AH0,3,1,0,0.1055,1,0.5371,DTW_KNN,5,296,Makuhita,/ˌmɑːkuːˈhiːtə/,M AA2 K UW0 HH IY1 T AH0,1,3.195816
+weight_extreme,misclassified_case,212,Scizor,/ˈsɪzɔːɹ/,S IH1 Z AO0 R,3,1,0,0.1346,1,0.6441,"NCA_KNN_Acoustic(nc=12,cosine)",1,954,Rabsca,/ˈɹæbskə/,R AE1 B S K AH0,0,0.221599
+weight_extreme,misclassified_case,212,Scizor,/ˈsɪzɔːɹ/,S IH1 Z AO0 R,3,1,0,0.1346,1,0.6441,"NCA_KNN_Acoustic(nc=12,cosine)",2,677,Espurr,/ˈɛspɚ/,EH1 S P ER0,0,0.231492
+weight_extreme,misclassified_case,212,Scizor,/ˈsɪzɔːɹ/,S IH1 Z AO0 R,3,1,0,0.1346,1,0.6441,"NCA_KNN_Acoustic(nc=12,cosine)",3,951,Capsakid,/ˈkæpsəkɪd/,K AE1 P S AH0 K IH0 D,0,0.241795
+weight_extreme,misclassified_case,212,Scizor,/ˈsɪzɔːɹ/,S IH1 Z AO0 R,3,1,0,0.1346,1,0.6441,"NCA_KNN_Acoustic(nc=12,cosine)",4,46,Paras,/ˈpɛɹəs/,P EH1 R AH0 S,0,0.254625
+weight_extreme,misclassified_case,212,Scizor,/ˈsɪzɔːɹ/,S IH1 Z AO0 R,3,1,0,0.1346,1,0.6441,"NCA_KNN_Acoustic(nc=12,cosine)",5,143,Snorlax,/ˈsnɔːɹlæks/,S N AO1 R L AE0 K S,1,0.28516
+weight_extreme,misclassified_case,212,Scizor,/ˈsɪzɔːɹ/,S IH1 Z AO0 R,3,1,0,0.1346,1,0.6441,DTW_KNN,1,91,Cloyster,/ˈklɔɪstɚ/,K L OY1 S T ER0,1,2.683768
+weight_extreme,misclassified_case,212,Scizor,/ˈsɪzɔːɹ/,S IH1 Z AO0 R,3,1,0,0.1346,1,0.6441,DTW_KNN,2,195,Quagsire,/ˈkwæɡsaɪɚ/,K W AE1 G S AY0 ER0,1,2.816308
+weight_extreme,misclassified_case,212,Scizor,/ˈsɪzɔːɹ/,S IH1 Z AO0 R,3,1,0,0.1346,1,0.6441,DTW_KNN,3,874,Stonjourner,/ˈstoʊndʒɚnɚ/,S T OW1 N JH ER0 N ER0,1,2.897278
+weight_extreme,misclassified_case,212,Scizor,/ˈsɪzɔːɹ/,S IH1 Z AO0 R,3,1,0,0.1346,1,0.6441,DTW_KNN,4,4,Charmander,/ˈtʃɑːɹmændɚ/,CH AA1 R M AE0 N D ER0,0,2.920229
+weight_extreme,misclassified_case,212,Scizor,/ˈsɪzɔːɹ/,S IH1 Z AO0 R,3,1,0,0.1346,1,0.6441,DTW_KNN,5,93,Haunter,/ˈhɑːntɚ/,HH AA1 N T ER0,0,3.051396

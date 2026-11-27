@@ -1,0 +1,31 @@
+task,feature_set,model,species_id,name,evolution_chain_id,fold,y_true,y_pred,y_prob,ipa_transcription,arpabet_transcription,pronunciation_source,weight,evolution_stage,primary_type,ac_duration_sec,ac_centroid_mean,ac_f0_median,error_type
+weight_extreme,Acoustic,SVC_RBF,741,Oricorio,381,4,0,1,0.90483852922792,/ˌɔːɹɪˈkɔːɹiːoʊ/,AO2 R IH0 K AO1 R IY0 OW0,pokemonlp_wiki,34,0,fire,0.905578231292517,1355.5972900390625,170.68987572037554,False_Positive
+weight_extreme,Acoustic,SVC_RBF,284,Masquerain,141,2,0,1,0.8659788612795656,/mæskɚˈeɪn/,M AE0 S K ER0 EY1 N,pokemonlp_wiki,36,1,bug,0.9287981859410432,1963.8917236328125,160.62851114439007,False_Positive
+weight_extreme,Acoustic,SVC_RBF,129,Magikarp,64,2,0,1,0.8626807476080453,/ˈmædʒɪkɑːɹp/,M AE1 JH IH0 K AA0 R P,pokemonlp_wiki,100,0,water,0.7430385487528345,1555.3948974609375,154.87613210544217,False_Positive
+weight_extreme,Acoustic,SVC_RBF,739,Crabrawler,380,4,0,1,0.858682158918166,/kɹæbˈɹɑːlɚ/,K R AE0 B R AA1 L ER0,pokemonlp_wiki,70,0,fighting,0.6965986394557823,1442.9068603515625,168.3946826383682,False_Positive
+weight_extreme,Acoustic,SVC_RBF,315,Roselia,158,1,0,1,0.8445292784447269,/ɹoʊˈzɛliːə/,R OW0 Z EH1 L IY0 AH0,pokemonlp_wiki,20,1,grass,0.8823582766439909,1860.2728271484373,177.16156305724573,False_Positive
+weight_extreme,Acoustic,SVC_RBF,777,Togedemaru,403,4,0,1,0.8307528787595125,/ˌtoʊɡədɛˈmɑːɹuː/,T OW2 G AH0 D EH0 M AA1 R UW0,pokemonlp_wiki,33,0,electric,0.9752380952380952,1422.6710205078125,163.46252021017284,False_Positive
+weight_extreme,Acoustic,SVC_RBF,829,Gossifleur,437,0,0,1,0.7961636782339846,/ˈɡɑːsəflɚ/,G AA1 S AH0 F L ER0,pokemonlp_wiki,22,0,grass,0.7662585034013606,2295.181884765625,143.8551484980204,False_Positive
+weight_extreme,Acoustic,SVC_RBF,846,Arrokuda,445,4,0,1,0.7918627920357569,/ˌɛrəˈkuːdə/,EH2 R AH0 K UW1 D AH0,pokemonlp_wiki,10,0,water,0.7662585034013606,1550.312744140625,172.6070109333391,False_Positive
+weight_extreme,Acoustic,SVC_RBF,100,Voltorb,44,0,0,1,0.7914938795567058,/ˈvɔːltɔːɹb/,V AO1 L T AO0 R B,pokemonlp_wiki,104,0,electric,0.8126984126984127,1482.75927734375,173.82490716651,False_Positive
+weight_extreme,Acoustic,SVC_RBF,961,Wugtrio,502,3,0,1,0.7835997190499886,/wʌɡˈtɹiːoʊ/,W AH0 G T R IY1 OW0,pokemonlp_wiki,54,1,water,0.8126984126984127,1595.96728515625,145.73534431562314,False_Positive
+weight_extreme,Acoustic,SVC_RBF,771,Pyukumuku,398,4,0,1,0.7824584681063913,/ˌpjuːkuːˈmuːkuː/,P Y UW2 K UW0 M UW1 K UW0,pokemonlp_wiki,12,0,water,0.9984580498866212,1558.6885986328125,165.02826549204093,False_Positive
+weight_extreme,Acoustic,SVC_RBF,1024,Terapagos,548,0,0,1,0.7781362036756515,/tɚˈɑːpəɡoʊs/,T ER0 AA1 P AH0 G OW0 S,pokemonlp_wiki,65,0,normal,0.9520181405895692,2337.24951171875,152.0837226999542,False_Positive
+weight_extreme,Acoustic,SVC_RBF,736,Grubbin,379,2,0,1,0.7748774516268411,/ˈɡɹʌbɪn/,G R AH1 B IH0 N,pokemonlp_wiki,44,0,bug,0.626938775510204,1312.3895263671875,143.79531784861354,False_Positive
+weight_extreme,Acoustic,SVC_RBF,290,Nincada,144,2,0,1,0.7622470578402737,/nɪnˈkɑːdə/,N IH0 N K AA1 D AH0,pokemonlp_wiki,55,0,bug,0.7430385487528345,1552.79638671875,170.39151521160983,False_Positive
+weight_extreme,Acoustic,SVC_RBF,935,Charcadet,490,0,0,1,0.7433772040488345,/ˈtʃɑːɹkədɛt/,CH AA1 R K AH0 D EH0 T,pokemonlp_wiki,105,0,fire,0.7662585034013606,2327.26123046875,169.4057361554075,False_Positive
+weight_extreme,Acoustic,SVC_RBF,95,Onix,41,3,1,0,0.1687961241583504,/ˈɑːnɪks/,AA1 N IH0 K S,pokemonlp_wiki,2100,0,rock,0.5572789115646258,2976.456298828125,197.2568769417636,False_Negative
+weight_extreme,Acoustic,SVC_RBF,241,Miltank,122,1,1,0,0.1697846307593861,/ˈmɪltæŋk/,M IH1 L T AE0 NG K,pokemonlp_wiki,755,0,normal,0.6965986394557823,2039.36083984375,182.7088188003117,False_Negative
+weight_extreme,Acoustic,SVC_RBF,463,Lickilicky,48,4,1,0,0.18080688186914,/ˌlɪkiːˈlɪkiː/,L IH2 K IY0 L IH1 K IY0,pokemonlp_wiki,1400,1,normal,0.8359183673469388,2107.662109375,156.1323211022879,False_Negative
+weight_extreme,Acoustic,SVC_RBF,950,Klawf,497,4,1,0,0.19433057280822,/ˈklɑːf/,K L AA1 F,pokemonlp_wiki,790,0,rock,0.4179591836734694,2389.231689453125,134.8113839982007,False_Negative
+weight_extreme,Acoustic,SVC_RBF,622,Golett,316,3,1,0,0.2083406943133688,/ˈɡɔːlɛt/,G AO1 L EH0 T,pokemonlp_wiki,920,0,ground,0.5340589569160997,2337.347900390625,185.07171450885087,False_Negative
+weight_extreme,Acoustic,SVC_RBF,86,Seel,37,4,1,0,0.2099041307007418,/ˈsiːl/,S IY1 L,pokemonlp_wiki,900,0,water,0.5340589569160997,3255.637939453125,239.24112149213985,False_Negative
+weight_extreme,Acoustic,SVC_RBF,97,Hypno,42,3,1,0,0.2168046279727074,/ˈhɪpnoʊ/,HH IH1 P N OW0,pokemonlp_wiki,756,1,psychic,0.603718820861678,1443.47119140625,181.32829584563092,False_Negative
+weight_extreme,Acoustic,SVC_RBF,317,Swalot,159,0,1,0,0.219014159469084,/ˈswɑːlɑːt/,S W AA1 L AA0 T,pokemonlp_wiki,800,1,poison,0.5804988662131519,3034.515380859375,185.6317869092032,False_Negative
+weight_extreme,Acoustic,SVC_RBF,374,Beldum,192,2,1,0,0.2198439955884989,/ˈbɛldʌm/,B EH1 L D AH0 M,pokemonlp_wiki,952,0,steel,0.5340589569160997,1383.3485107421875,123.7325778247708,False_Negative
+weight_extreme,Acoustic,SVC_RBF,673,Gogoat,345,2,1,0,0.2333908647243053,/ˈɡoʊɡoʊt/,G OW1 G OW0 T,pokemonlp_wiki,910,1,grass,0.626938775510204,2197.595947265625,166.47599535306296,False_Negative
+weight_extreme,Acoustic,SVC_RBF,792,Lunala,413,0,1,0,0.2348301869862479,/luːˈnɑːlə/,L UW0 N AA1 L AH0,pokemonlp_wiki,1200,2,psychic,0.6501587301587302,1536.634521484375,182.0227477303448,False_Negative
+weight_extreme,Acoustic,SVC_RBF,150,Mewtwo,77,0,1,0,0.2391219700665459,/ˈmjuːtuː/,M Y UW1 T UW0,pokemonlp_wiki,1220,0,psychic,0.6965986394557823,1504.569580078125,168.00151823406654,False_Negative
+weight_extreme,Acoustic,SVC_RBF,444,Gabite,230,4,1,0,0.2399096851585734,/ɡəˈbaɪt/,G AH0 B AY1 T,pokemonlp_wiki,560,1,dragon,0.5804988662131519,2367.51904296875,155.04668684222435,False_Negative
+weight_extreme,Acoustic,SVC_RBF,275,Shiftry,137,3,1,0,0.243057768507291,/ˈʃɪftɹiː/,SH IH1 F T R IY0,pokemonlp_wiki,596,2,grass,0.6733786848072563,2847.90087890625,161.93697405644826,False_Negative
+weight_extreme,Acoustic,SVC_RBF,199,Slowking,33,2,1,0,0.2536884433445094,/ˈsloʊkɪŋ/,S L OW1 K IH0 NG,pokemonlp_wiki,795,1,water,0.7894784580498866,2698.147705078125,171.92575913880995,False_Negative

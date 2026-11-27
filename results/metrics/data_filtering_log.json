@@ -1,0 +1,363 @@
+{
+  "initial_default_species_count": 1025,
+  "dropped_count": 43,
+  "dropped_reason_counts": {
+    "apostrophe_or_punctuation": 6,
+    "digit": 1,
+    "hyphen": 9,
+    "non_ascii_or_symbol": 3,
+    "whitespace": 28
+  },
+  "dropped_pokemon": [
+    {
+      "species_id": 29,
+      "name": "Nidoran♀",
+      "reasons": [
+        "non_ascii_or_symbol"
+      ]
+    },
+    {
+      "species_id": 32,
+      "name": "Nidoran♂",
+      "reasons": [
+        "non_ascii_or_symbol"
+      ]
+    },
+    {
+      "species_id": 83,
+      "name": "Farfetch’d",
+      "reasons": [
+        "apostrophe_or_punctuation"
+      ]
+    },
+    {
+      "species_id": 122,
+      "name": "Mr. Mime",
+      "reasons": [
+        "whitespace",
+        "apostrophe_or_punctuation"
+      ]
+    },
+    {
+      "species_id": 233,
+      "name": "Porygon2",
+      "reasons": [
+        "digit"
+      ]
+    },
+    {
+      "species_id": 250,
+      "name": "Ho-Oh",
+      "reasons": [
+        "hyphen"
+      ]
+    },
+    {
+      "species_id": 439,
+      "name": "Mime Jr.",
+      "reasons": [
+        "whitespace",
+        "apostrophe_or_punctuation"
+      ]
+    },
+    {
+      "species_id": 474,
+      "name": "Porygon-Z",
+      "reasons": [
+        "hyphen"
+      ]
+    },
+    {
+      "species_id": 669,
+      "name": "Flabébé",
+      "reasons": [
+        "non_ascii_or_symbol"
+      ]
+    },
+    {
+      "species_id": 772,
+      "name": "Type: Null",
+      "reasons": [
+        "whitespace",
+        "apostrophe_or_punctuation"
+      ]
+    },
+    {
+      "species_id": 782,
+      "name": "Jangmo-o",
+      "reasons": [
+        "hyphen"
+      ]
+    },
+    {
+      "species_id": 783,
+      "name": "Hakamo-o",
+      "reasons": [
+        "hyphen"
+      ]
+    },
+    {
+      "species_id": 784,
+      "name": "Kommo-o",
+      "reasons": [
+        "hyphen"
+      ]
+    },
+    {
+      "species_id": 785,
+      "name": "Tapu Koko",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 786,
+      "name": "Tapu Lele",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 787,
+      "name": "Tapu Bulu",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 788,
+      "name": "Tapu Fini",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 865,
+      "name": "Sirfetch’d",
+      "reasons": [
+        "apostrophe_or_punctuation"
+      ]
+    },
+    {
+      "species_id": 866,
+      "name": "Mr. Rime",
+      "reasons": [
+        "whitespace",
+        "apostrophe_or_punctuation"
+      ]
+    },
+    {
+      "species_id": 984,
+      "name": "Great Tusk",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 985,
+      "name": "Scream Tail",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 986,
+      "name": "Brute Bonnet",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 987,
+      "name": "Flutter Mane",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 988,
+      "name": "Slither Wing",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 989,
+      "name": "Sandy Shocks",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 990,
+      "name": "Iron Treads",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 991,
+      "name": "Iron Bundle",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 992,
+      "name": "Iron Hands",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 993,
+      "name": "Iron Jugulis",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 994,
+      "name": "Iron Moth",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 995,
+      "name": "Iron Thorns",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 1001,
+      "name": "Wo-Chien",
+      "reasons": [
+        "hyphen"
+      ]
+    },
+    {
+      "species_id": 1002,
+      "name": "Chien-Pao",
+      "reasons": [
+        "hyphen"
+      ]
+    },
+    {
+      "species_id": 1003,
+      "name": "Ting-Lu",
+      "reasons": [
+        "hyphen"
+      ]
+    },
+    {
+      "species_id": 1004,
+      "name": "Chi-Yu",
+      "reasons": [
+        "hyphen"
+      ]
+    },
+    {
+      "species_id": 1005,
+      "name": "Roaring Moon",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 1006,
+      "name": "Iron Valiant",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 1009,
+      "name": "Walking Wake",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 1010,
+      "name": "Iron Leaves",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 1020,
+      "name": "Gouging Fire",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 1021,
+      "name": "Raging Bolt",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 1022,
+      "name": "Iron Boulder",
+      "reasons": [
+        "whitespace"
+      ]
+    },
+    {
+      "species_id": 1023,
+      "name": "Iron Crown",
+      "reasons": [
+        "whitespace"
+      ]
+    }
+  ],
+  "retained_with_dropped_parent": [
+    {
+      "species_id": 30,
+      "name": "Nidorina",
+      "evolution_stage": 1,
+      "evolves_from_species_id": 29
+    },
+    {
+      "species_id": 33,
+      "name": "Nidorino",
+      "evolution_stage": 1,
+      "evolves_from_species_id": 32
+    },
+    {
+      "species_id": 670,
+      "name": "Floette",
+      "evolution_stage": 1,
+      "evolves_from_species_id": 669
+    },
+    {
+      "species_id": 773,
+      "name": "Silvally",
+      "evolution_stage": 1,
+      "evolves_from_species_id": 772
+    }
+  ],
+  "final_clean_count": 982,
+  "unique_evolution_chains_clean": 508,
+  "weight_unit_note": "PokéAPI weight is in hectograms (10 = 1.0 kg); height is in decimeters (10 = 1.0 m)",
+  "task_evolution": {
+    "n_samples": 810,
+    "n_unique_chains": 336,
+    "class_0_unevolved": 334,
+    "class_1_evolved": 476,
+    "excluded_single_stage": 172
+  },
+  "task_weight_extreme": {
+    "q30_weight_hg": 108.0,
+    "q70_weight_hg": 552.7999999999997,
+    "n_samples": 591,
+    "n_unique_chains": 422,
+    "class_0_light": 296,
+    "class_1_heavy": 295,
+    "excluded_middle": 391
+  }
+}

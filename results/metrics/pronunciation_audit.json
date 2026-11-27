@@ -1,0 +1,331 @@
+{
+  "total_species": 982,
+  "curated_coverage_count": 982,
+  "curated_coverage_pct": 100.0,
+  "source_counts": {
+    "pokemonlp_wiki": 977,
+    "bulbapedia": 1,
+    "manual_verified": 4
+  },
+  "source_percentages": {
+    "pokemonlp_wiki": 99.49,
+    "bulbapedia": 0.1,
+    "manual_verified": 0.41
+  },
+  "bulbapedia_crosscheck_count": 786,
+  "name_mismatches": [
+    {
+      "source": "bulbapedia_crosscheck",
+      "species_id": 68,
+      "expected": "Machamp",
+      "wiki": "Machoke"
+    }
+  ],
+  "exact_match_count": 209,
+  "exact_match_rate_pct": 21.28,
+  "stress_insensitive_match_count": 288,
+  "stress_insensitive_match_rate_pct": 29.33,
+  "corrected_exact_count": 773,
+  "corrected_exact_pct": 78.72,
+  "corrected_phonemic_count": 694,
+  "corrected_phonemic_pct": 70.67,
+  "iconic_checks": [
+    {
+      "species_id": 6,
+      "name": "Charizard",
+      "old_g2p_arpabet": "K EH1 R IH0 Z AA2 R D",
+      "canonical_ipa": "/ˈtʃɑːɹɪzɑːɹd/",
+      "canonical_arpabet": "CH AA1 R IH0 Z AA0 R D",
+      "pronunciation_source": "pokemonlp_wiki",
+      "exact_match": false,
+      "phonemes_changed": true
+    },
+    {
+      "species_id": 25,
+      "name": "Pikachu",
+      "old_g2p_arpabet": "P IH0 K AE1 CH UW0",
+      "canonical_ipa": "/ˈpiːkətʃuː/",
+      "canonical_arpabet": "P IY1 K AH0 CH UW0",
+      "pronunciation_source": "pokemonlp_wiki",
+      "exact_match": false,
+      "phonemes_changed": true
+    },
+    {
+      "species_id": 76,
+      "name": "Golem",
+      "old_g2p_arpabet": "G OW1 L AH0 M",
+      "canonical_ipa": "/ˈɡɔːləm/",
+      "canonical_arpabet": "G AO1 L AH0 M",
+      "pronunciation_source": "pokemonlp_wiki",
+      "exact_match": false,
+      "phonemes_changed": true
+    },
+    {
+      "species_id": 123,
+      "name": "Scyther",
+      "old_g2p_arpabet": "S K AY1 DH ER0",
+      "canonical_ipa": "/ˈsaɪθɚ/",
+      "canonical_arpabet": "S AY1 TH ER0",
+      "pronunciation_source": "pokemonlp_wiki",
+      "exact_match": false,
+      "phonemes_changed": true
+    },
+    {
+      "species_id": 143,
+      "name": "Snorlax",
+      "old_g2p_arpabet": "S N AO1 R L AE2 K S",
+      "canonical_ipa": "/ˈsnɔːɹlæks/",
+      "canonical_arpabet": "S N AO1 R L AE0 K S",
+      "pronunciation_source": "pokemonlp_wiki",
+      "exact_match": false,
+      "phonemes_changed": false
+    },
+    {
+      "species_id": 172,
+      "name": "Pichu",
+      "old_g2p_arpabet": "P IH0 CH UW1",
+      "canonical_ipa": "/ˈpiːtʃu/",
+      "canonical_arpabet": "P IY1 CH UW0",
+      "pronunciation_source": "pokemonlp_wiki",
+      "exact_match": false,
+      "phonemes_changed": true
+    },
+    {
+      "species_id": 321,
+      "name": "Wailord",
+      "old_g2p_arpabet": "W EY1 L ER0 D",
+      "canonical_ipa": "/ˈweɪlɔːɹd/",
+      "canonical_arpabet": "W EY1 L AO0 R D",
+      "pronunciation_source": "pokemonlp_wiki",
+      "exact_match": false,
+      "phonemes_changed": true
+    }
+  ],
+  "illustrative_corrections": [
+    {
+      "species_id": 123,
+      "name": "Scyther",
+      "old_g2p_arpabet": "S K AY1 DH ER0",
+      "canonical_ipa": "/ˈsaɪθɚ/",
+      "canonical_arpabet": "S AY1 TH ER0",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 1
+    },
+    {
+      "species_id": 321,
+      "name": "Wailord",
+      "old_g2p_arpabet": "W EY1 L ER0 D",
+      "canonical_ipa": "/ˈweɪlɔːɹd/",
+      "canonical_arpabet": "W EY1 L AO0 R D",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 1
+    },
+    {
+      "species_id": 6,
+      "name": "Charizard",
+      "old_g2p_arpabet": "K EH1 R IH0 Z AA2 R D",
+      "canonical_ipa": "/ˈtʃɑːɹɪzɑːɹd/",
+      "canonical_arpabet": "CH AA1 R IH0 Z AA0 R D",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 0
+    },
+    {
+      "species_id": 25,
+      "name": "Pikachu",
+      "old_g2p_arpabet": "P IH0 K AE1 CH UW0",
+      "canonical_ipa": "/ˈpiːkətʃuː/",
+      "canonical_arpabet": "P IY1 K AH0 CH UW0",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 0
+    },
+    {
+      "species_id": 76,
+      "name": "Golem",
+      "old_g2p_arpabet": "G OW1 L AH0 M",
+      "canonical_ipa": "/ˈɡɔːləm/",
+      "canonical_arpabet": "G AO1 L AH0 M",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 0
+    },
+    {
+      "species_id": 172,
+      "name": "Pichu",
+      "old_g2p_arpabet": "P IH0 CH UW1",
+      "canonical_ipa": "/ˈpiːtʃu/",
+      "canonical_arpabet": "P IY1 CH UW0",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 0
+    },
+    {
+      "species_id": 523,
+      "name": "Zebstrika",
+      "old_g2p_arpabet": "Z IH0 B S T R IY1 K AH0 B AH0 L",
+      "canonical_ipa": "/zɛbˈstɹaɪkə/",
+      "canonical_arpabet": "Z EH0 B S T R AY1 K AH0",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 3
+    },
+    {
+      "species_id": 847,
+      "name": "Barraskewda",
+      "old_g2p_arpabet": "B ER0 AE1 S K AO2 D",
+      "canonical_ipa": "/ˌbɛrəˈskjuːdə/",
+      "canonical_arpabet": "B EH2 R AH0 S K Y UW1 D AH0",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 3
+    },
+    {
+      "species_id": 61,
+      "name": "Poliwhirl",
+      "old_g2p_arpabet": "P AA1 L AH0 W IH2 R AH0 L",
+      "canonical_ipa": "/ˈpɑːliːwɝːl/",
+      "canonical_arpabet": "P AA1 L IY0 W ER0 L",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 99,
+      "name": "Kingler",
+      "old_g2p_arpabet": "K IH1 NG G AH0 L ER0",
+      "canonical_ipa": "/ˈkɪŋlɚ/",
+      "canonical_arpabet": "K IH1 NG L ER0",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 103,
+      "name": "Exeggutor",
+      "old_g2p_arpabet": "EH1 K S AH0 G AH2 T ER0",
+      "canonical_ipa": "/ɛɡzˈɛɡjuːtɔːɹ/",
+      "canonical_arpabet": "EH0 G Z EH1 G Y UW0 T AO0 R",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 108,
+      "name": "Lickitung",
+      "old_g2p_arpabet": "L IH1 K AH0 K",
+      "canonical_ipa": "/ˈlɪkɪtʌŋ/",
+      "canonical_arpabet": "L IH1 K IH0 T AH0 NG",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 125,
+      "name": "Electabuzz",
+      "old_g2p_arpabet": "IH0 L EH1 K T AH0 Z AH0 B AH0 S",
+      "canonical_ipa": "/əˈlɛktəbʌz/",
+      "canonical_arpabet": "AH0 L EH1 K T AH0 B AH0 Z",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 134,
+      "name": "Vaporeon",
+      "old_g2p_arpabet": "V EY1 P ER0 IY0 N",
+      "canonical_ipa": "/veɪˈpɔːɹiːɑːn/",
+      "canonical_arpabet": "V EY0 P AO1 R IY0 AA0 N",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 202,
+      "name": "Wobbuffet",
+      "old_g2p_arpabet": "W AA1 B AH0 F EH2 T AH0 D",
+      "canonical_ipa": "/ˈwɑːbəfɛt/",
+      "canonical_arpabet": "W AA1 B AH0 F EH0 T",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 282,
+      "name": "Gardevoir",
+      "old_g2p_arpabet": "G AA1 R D V OY2 ER0",
+      "canonical_ipa": "/ˈɡɑːɹdəvwɑːɹ/",
+      "canonical_arpabet": "G AA1 R D AH0 V W AA0 R",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 284,
+      "name": "Masquerain",
+      "old_g2p_arpabet": "M AE0 S K W EH1 R AH0 N",
+      "canonical_ipa": "/mæskɚˈeɪn/",
+      "canonical_arpabet": "M AE0 S K ER0 EY1 N",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 377,
+      "name": "Regirock",
+      "old_g2p_arpabet": "R EH1 JH ER0 K",
+      "canonical_ipa": "/ˈɹɛdʒiːɹɑːk/",
+      "canonical_arpabet": "R EH1 JH IY0 R AA0 K",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 468,
+      "name": "Togekiss",
+      "old_g2p_arpabet": "T AH0 G EH1 K IH0 S IH0 S",
+      "canonical_ipa": "/ˈtoʊɡəkɪs/",
+      "canonical_arpabet": "T OW1 G AH0 K IH0 S",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 503,
+      "name": "Samurott",
+      "old_g2p_arpabet": "S AE1 M Y UW0 R AA0 T",
+      "canonical_ipa": "/ˈsæmɚɑːt/",
+      "canonical_arpabet": "S AE1 M ER0 AA0 T",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 530,
+      "name": "Excadrill",
+      "old_g2p_arpabet": "EH2 K S K AA1 D AH0 L R IY2",
+      "canonical_ipa": "/ˈɛksədrɪl/",
+      "canonical_arpabet": "EH1 K S AH0 D R IH0 L",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 537,
+      "name": "Seismitoad",
+      "old_g2p_arpabet": "S AY2 S M IH1 T AH0 D AH0 T",
+      "canonical_ipa": "/ˈsaɪzmətoʊd/",
+      "canonical_arpabet": "S AY1 Z M AH0 T OW0 D",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 540,
+      "name": "Sewaddle",
+      "old_g2p_arpabet": "S UW1 D AH0 L",
+      "canonical_ipa": "/səˈwɑːdəl/",
+      "canonical_arpabet": "S AH0 W AA1 D AH0 L",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 563,
+      "name": "Cofagrigus",
+      "old_g2p_arpabet": "K OW0 F AE1 G R AH0 S",
+      "canonical_ipa": "/ˌkɑːfəˈɡɹiːɡəs/",
+      "canonical_arpabet": "K AA2 F AH0 G R IY1 G AH0 S",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    },
+    {
+      "species_id": 584,
+      "name": "Vanilluxe",
+      "old_g2p_arpabet": "V AH0 N IH1 L AH0 K W AH0 S",
+      "canonical_ipa": "/vəˈnɪlʌks/",
+      "canonical_arpabet": "V AH0 N IH1 L AH0 K S",
+      "pronunciation_source": "pokemonlp_wiki",
+      "phoneme_delta": 2
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+task,selection_role,target_species_id,target_name,target_ipa,target_arpabet,target_fold,target_y_true,target_pred_nca,target_prob_nca,target_pred_dtw,target_prob_dtw,neighbor_model,neighbor_rank,neighbor_species_id,neighbor_name,neighbor_ipa,neighbor_arpabet,neighbor_y_true,distance
+evolution,prototypical_correct,729,Brionne,/bɹiːˈɑːn/,B R IY0 AA1 N,1,1,1,1.0,1,1.0,"NCA_KNN_Acoustic(nc=12,cosine)",1,126,Magmar,/ˈmæɡmɑːɹ/,M AE1 G M AA0 R,1,0.151303
+evolution,prototypical_correct,729,Brionne,/bɹiːˈɑːn/,B R IY0 AA1 N,1,1,1,1.0,1,1.0,"NCA_KNN_Acoustic(nc=12,cosine)",2,466,Electivire,/ɪˈlɛktəvɑɪɹ/,IH0 L EH1 K T AH0 V AA0 IH0 R,1,0.179668
+evolution,prototypical_correct,729,Brionne,/bɹiːˈɑːn/,B R IY0 AA1 N,1,1,1,1.0,1,1.0,"NCA_KNN_Acoustic(nc=12,cosine)",3,869,Alcremie,/ˈælkɹəmiː/,AE1 L K R AH0 M IY0,1,0.183471
+evolution,prototypical_correct,729,Brionne,/bɹiːˈɑːn/,B R IY0 AA1 N,1,1,1,1.0,1,1.0,"NCA_KNN_Acoustic(nc=12,cosine)",4,687,Malamar,/ˈmæləmɑːɹ/,M AE1 L AH0 M AA0 R,1,0.184652
+evolution,prototypical_correct,729,Brionne,/bɹiːˈɑːn/,B R IY0 AA1 N,1,1,1,1.0,1,1.0,"NCA_KNN_Acoustic(nc=12,cosine)",5,375,Metang,/məˈtæŋ/,M AH0 T AE1 NG,1,0.19591
+evolution,prototypical_correct,729,Brionne,/bɹiːˈɑːn/,B R IY0 AA1 N,1,1,1,1.0,1,1.0,DTW_KNN,1,112,Rhydon,/ˈɹaɪdɑːn/,R AY1 D AA0 N,1,1.890298
+evolution,prototypical_correct,729,Brionne,/bɹiːˈɑːn/,B R IY0 AA1 N,1,1,1,1.0,1,1.0,DTW_KNN,2,330,Flygon,/ˈflaɪɡɑːn/,F L AY1 G AA0 N,1,2.359133
+evolution,prototypical_correct,729,Brionne,/bɹiːˈɑːn/,B R IY0 AA1 N,1,1,1,1.0,1,1.0,DTW_KNN,3,305,Lairon,/ˈlɛɹɑːn/,L EH1 R AA0 N,1,2.616161
+evolution,prototypical_correct,729,Brionne,/bɹiːˈɑːn/,B R IY0 AA1 N,1,1,1,1.0,1,1.0,DTW_KNN,4,437,Bronzong,/ˈbɹɑːnzɑːŋ/,B R AA1 N Z AA0 NG,1,2.836119
+evolution,prototypical_correct,729,Brionne,/bɹiːˈɑːn/,B R IY0 AA1 N,1,1,1,1.0,1,1.0,DTW_KNN,5,82,Magneton,/ˈmæɡnətɑːn/,M AE1 G N AH0 T AA0 N,1,2.857537
+evolution,prototypical_correct,981,Farigiraf,/fəˈɹɪɡəɹæf/,F AH0 R IH1 G AH0 R AE0 F,1,1,1,1.0,1,0.9103,"NCA_KNN_Acoustic(nc=12,cosine)",1,389,Torterra,/tɔːɹˈtɛɹə/,T AO0 R T EH1 R AH0,1,0.156396
+evolution,prototypical_correct,981,Farigiraf,/fəˈɹɪɡəɹæf/,F AH0 R IH1 G AH0 R AE0 F,1,1,1,1.0,1,0.9103,"NCA_KNN_Acoustic(nc=12,cosine)",2,159,Croconaw,/ˈkɹɑːkənɑː/,K R AA1 K AH0 N AA0,1,0.218242
+evolution,prototypical_correct,981,Farigiraf,/fəˈɹɪɡəɹæf/,F AH0 R IH1 G AH0 R AE0 F,1,1,1,1.0,1,0.9103,"NCA_KNN_Acoustic(nc=12,cosine)",3,575,Gothorita,/ˌɡɑːθɔːɹˈiːɾə/,G AA2 TH AO0 R IY1 T AH0,1,0.229277
+evolution,prototypical_correct,981,Farigiraf,/fəˈɹɪɡəɹæf/,F AH0 R IH1 G AH0 R AE0 F,1,1,1,1.0,1,0.9103,"NCA_KNN_Acoustic(nc=12,cosine)",4,6,Charizard,/ˈtʃɑːɹɪzɑːɹd/,CH AA1 R IH0 Z AA0 R D,1,0.241525
+evolution,prototypical_correct,981,Farigiraf,/fəˈɹɪɡəɹæf/,F AH0 R IH1 G AH0 R AE0 F,1,1,1,1.0,1,0.9103,"NCA_KNN_Acoustic(nc=12,cosine)",5,149,Dragonite,/ˈdɹæɡənaɪt/,D R AE1 G AH0 N AY0 T,1,0.24907
+evolution,prototypical_correct,981,Farigiraf,/fəˈɹɪɡəɹæf/,F AH0 R IH1 G AH0 R AE0 F,1,1,1,1.0,1,0.9103,DTW_KNN,1,389,Torterra,/tɔːɹˈtɛɹə/,T AO0 R T EH1 R AH0,1,3.04894
+evolution,prototypical_correct,981,Farigiraf,/fəˈɹɪɡəɹæf/,F AH0 R IH1 G AH0 R AE0 F,1,1,1,1.0,1,0.9103,DTW_KNN,2,706,Goodra,/ˈɡuːdɹə/,G UW1 D R AH0,1,3.141157
+evolution,prototypical_correct,981,Farigiraf,/fəˈɹɪɡəɹæf/,F AH0 R IH1 G AH0 R AE0 F,1,1,1,1.0,1,0.9103,DTW_KNN,3,879,Copperajah,/ˌkɑːpɚˈɑːʒə/,K AA2 P ER0 AA1 ZH AH0,1,3.240786
+evolution,prototypical_correct,981,Farigiraf,/fəˈɹɪɡəɹæf/,F AH0 R IH1 G AH0 R AE0 F,1,1,1,1.0,1,0.9103,DTW_KNN,4,596,Galvantula,/ɡælˈvæntʃuːlə/,G AE0 L V AE1 N CH UW0 L AH0,1,3.24459
+evolution,prototypical_correct,981,Farigiraf,/fəˈɹɪɡəɹæf/,F AH0 R IH1 G AH0 R AE0 F,1,1,1,1.0,1,0.9103,DTW_KNN,5,117,Seadra,/ˈsiːdɹə/,S IY1 D R AH0,1,3.289735
+evolution,prototypical_correct,699,Aurorus,/əˈɹɔːɹəs/,AH0 R AO1 R AH0 S,1,1,1,1.0,1,0.8898,"NCA_KNN_Acoustic(nc=12,cosine)",1,683,Aromatisse,/əɹoʊməˈtiːs/,AH0 R OW0 M AH0 T IY1 S,1,0.290308
+evolution,prototypical_correct,699,Aurorus,/əˈɹɔːɹəs/,AH0 R AO1 R AH0 S,1,1,1,1.0,1,0.8898,"NCA_KNN_Acoustic(nc=12,cosine)",2,678,Meowstic,/miˈaʊstɪk/,M IY0 AW1 S T IH0 K,1,0.294196
+evolution,prototypical_correct,699,Aurorus,/əˈɹɔːɹəs/,AH0 R AO1 R AH0 S,1,1,1,1.0,1,0.8898,"NCA_KNN_Acoustic(nc=12,cosine)",3,291,Ninjask,/ˈnɪndʒæsk/,N IH1 N JH AE0 S K,1,0.299515
+evolution,prototypical_correct,699,Aurorus,/əˈɹɔːɹəs/,AH0 R AO1 R AH0 S,1,1,1,1.0,1,0.8898,"NCA_KNN_Acoustic(nc=12,cosine)",4,471,Glaceon,/ˈɡleɪsiːɑːn/,G L EY1 S IY0 AA0 N,1,0.306828
+evolution,prototypical_correct,699,Aurorus,/əˈɹɔːɹəs/,AH0 R AO1 R AH0 S,1,1,1,1.0,1,0.8898,"NCA_KNN_Acoustic(nc=12,cosine)",5,292,Shedinja,/ʃɛdˈɪndʒə/,SH EH0 D IH1 N JH AH0,1,0.323778
+evolution,prototypical_correct,699,Aurorus,/əˈɹɔːɹəs/,AH0 R AO1 R AH0 S,1,1,1,1.0,1,0.8898,DTW_KNN,1,46,Paras,/ˈpɛɹəs/,P EH1 R AH0 S,0,2.501252
+evolution,prototypical_correct,699,Aurorus,/əˈɹɔːɹəs/,AH0 R AO1 R AH0 S,1,1,1,1.0,1,0.8898,DTW_KNN,2,683,Aromatisse,/əɹoʊməˈtiːs/,AH0 R OW0 M AH0 T IY1 S,1,2.710044
+evolution,prototypical_correct,699,Aurorus,/əˈɹɔːɹəs/,AH0 R AO1 R AH0 S,1,1,1,1.0,1,0.8898,DTW_KNN,3,205,Forretress,/ˈfɔːɹətɹəs/,F AO1 R AH0 T R AH0 S,1,2.876702
+evolution,prototypical_correct,699,Aurorus,/əˈɹɔːɹəs/,AH0 R AO1 R AH0 S,1,1,1,1.0,1,0.8898,DTW_KNN,4,867,Runerigus,/ɹuːnɛˈɹiːɡəs/,R UW0 N EH0 R IY1 G AH0 S,1,3.077093
+evolution,prototypical_correct,699,Aurorus,/əˈɹɔːɹəs/,AH0 R AO1 R AH0 S,1,1,1,1.0,1,0.8898,DTW_KNN,5,368,Gorebyss,/ˈɡɔːɹəbɪs/,G AO1 R AH0 B IH0 S,1,3.129212
+evolution,prototypical_correct,810,Grookey,/ˈɡɹuːkiː/,G R UW1 K IY0,2,0,0,0.0535,0,0.1364,"NCA_KNN_Acoustic(nc=12,euclidean)",1,704,Goomy,/ˈɡuːmiː/,G UW1 M IY0,0,5.960643
+evolution,prototypical_correct,810,Grookey,/ˈɡɹuːkiː/,G R UW1 K IY0,2,0,0,0.0535,0,0.1364,"NCA_KNN_Acoustic(nc=12,euclidean)",2,821,Rookidee,/ˈɹʊkədiː/,R UH1 K AH0 D IY0,0,7.014075
+evolution,prototypical_correct,810,Grookey,/ˈɡɹuːkiː/,G R UW1 K IY0,2,0,0,0.0535,0,0.1364,"NCA_KNN_Acoustic(nc=12,euclidean)",3,420,Cherubi,/tʃɚˈuːbiː/,CH ER0 UW1 B IY0,0,8.5448
+evolution,prototypical_correct,810,Grookey,/ˈɡɹuːkiː/,G R UW1 K IY0,2,0,0,0.0535,0,0.1364,"NCA_KNN_Acoustic(nc=12,euclidean)",4,885,Dreepy,/ˈdɹiːpiː/,D R IY1 P IY0,0,9.197003
+evolution,prototypical_correct,810,Grookey,/ˈɡɹuːkiː/,G R UW1 K IY0,2,0,0,0.0535,0,0.1364,"NCA_KNN_Acoustic(nc=12,euclidean)",5,656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,0,9.676648
+evolution,prototypical_correct,810,Grookey,/ˈɡɹuːkiː/,G R UW1 K IY0,2,0,0,0.0535,0,0.1364,DTW_KNN,1,656,Froakie,/ˈfɹoʊkiː/,F R OW1 K IY0,0,2.371707
+evolution,prototypical_correct,810,Grookey,/ˈɡɹuːkiː/,G R UW1 K IY0,2,0,0,0.0535,0,0.1364,DTW_KNN,2,821,Rookidee,/ˈɹʊkədiː/,R UH1 K AH0 D IY0,0,2.656926
+evolution,prototypical_correct,810,Grookey,/ˈɡɹuːkiː/,G R UW1 K IY0,2,0,0,0.0535,0,0.1364,DTW_KNN,3,736,Grubbin,/ˈɡɹʌbɪn/,G R AH1 B IH0 N,0,2.938962
+evolution,prototypical_correct,810,Grookey,/ˈɡɹuːkiː/,G R UW1 K IY0,2,0,0,0.0535,0,0.1364,DTW_KNN,4,326,Grumpig,/ˈɡɹʌmpɪɡ/,G R AH1 M P IH0 G,1,2.966111
+evolution,prototypical_correct,810,Grookey,/ˈɡɹuːkiː/,G R UW1 K IY0,2,0,0,0.0535,0,0.1364,DTW_KNN,5,885,Dreepy,/ˈdɹiːpiː/,D R IY1 P IY0,0,2.986398
+evolution,prototypical_correct,607,Litwick,/ˈlɪtwɪk/,L IH1 T W IH0 K,1,0,0,0.0,0,0.2654,"NCA_KNN_Acoustic(nc=12,cosine)",1,633,Deino,/ˈdaɪnoʊ/,D AY1 N OW0,0,0.132946
+evolution,prototypical_correct,607,Litwick,/ˈlɪtwɪk/,L IH1 T W IH0 K,1,0,0,0.0,0,0.2654,"NCA_KNN_Acoustic(nc=12,cosine)",2,172,Pichu,/ˈpiːtʃu/,P IY1 CH UW0,0,0.151312
+evolution,prototypical_correct,607,Litwick,/ˈlɪtwɪk/,L IH1 T W IH0 K,1,0,0,0.0,0,0.2654,"NCA_KNN_Acoustic(nc=12,cosine)",3,659,Bunnelby,/ˈbʌnəlbiː/,B AH1 N AH0 L B IY0,0,0.151428
+evolution,prototypical_correct,607,Litwick,/ˈlɪtwɪk/,L IH1 T W IH0 K,1,0,0,0.0,0,0.2654,"NCA_KNN_Acoustic(nc=12,cosine)",4,443,Gible,/ˈɡɪbəl/,G IH1 B AH0 L,0,0.163403
+evolution,prototypical_correct,607,Litwick,/ˈlɪtwɪk/,L IH1 T W IH0 K,1,0,0,0.0,0,0.2654,"NCA_KNN_Acoustic(nc=12,cosine)",5,236,Tyrogue,/ˈtaɪɹoʊɡ/,T AY1 R OW0 G,0,0.165722
+evolution,prototypical_correct,607,Litwick,/ˈlɪtwɪk/,L IH1 T W IH0 K,1,0,0,0.0,0,0.2654,DTW_KNN,1,749,Mudbray,/ˈmʌdbɹeɪ/,M AH1 D B R EY0,0,2.790994
+evolution,prototypical_correct,607,Litwick,/ˈlɪtwɪk/,L IH1 T W IH0 K,1,0,0,0.0,0,0.2654,DTW_KNN,2,60,Poliwag,/ˈpɑːliːwæɡ/,P AA1 L IY0 W AE0 G,0,2.875916
+evolution,prototypical_correct,607,Litwick,/ˈlɪtwɪk/,L IH1 T W IH0 K,1,0,0,0.0,0,0.2654,DTW_KNN,3,165,Ledyba,/ˈlɛdiːbə/,L EH1 D IY0 B AH0,0,2.965182
+evolution,prototypical_correct,607,Litwick,/ˈlɪtwɪk/,L IH1 T W IH0 K,1,0,0,0.0,0,0.2654,DTW_KNN,4,294,Loudred,/ˈlaʊdɹɛd/,L AW1 D R EH0 D,1,3.035584
+evolution,prototypical_correct,607,Litwick,/ˈlɪtwɪk/,L IH1 T W IH0 K,1,0,0,0.0,0,0.2654,DTW_KNN,5,824,Blipbug,/ˈblɪpbʌɡ/,B L IH1 P B AH0 G,0,3.057285
+evolution,misclassified_case,66,Machop,/məˈtʃɑːp/,M AH0 CH AA1 P,1,0,1,1.0,1,0.7253,"NCA_KNN_Acoustic(nc=12,cosine)",1,857,Hattrem,/ˈhætɹɛm/,HH AE1 T R EH0 M,1,0.142677
+evolution,misclassified_case,66,Machop,/məˈtʃɑːp/,M AH0 CH AA1 P,1,0,1,1.0,1,0.7253,"NCA_KNN_Acoustic(nc=12,cosine)",2,237,Hitmontop,/ˈhɪtmɑːntɑːp/,HH IH1 T M AA0 N T AA0 P,1,0.251148
+evolution,misclassified_case,66,Machop,/məˈtʃɑːp/,M AH0 CH AA1 P,1,0,1,1.0,1,0.7253,"NCA_KNN_Acoustic(nc=12,cosine)",3,518,Musharna,/muːˈʃɑːɹnə/,M UW0 SH AA1 R N AH0,1,0.254514
+evolution,misclassified_case,66,Machop,/məˈtʃɑːp/,M AH0 CH AA1 P,1,0,1,1.0,1,0.7253,"NCA_KNN_Acoustic(nc=12,cosine)",4,82,Magneton,/ˈmæɡnətɑːn/,M AE1 G N AH0 T AA0 N,1,0.262167
+evolution,misclassified_case,66,Machop,/məˈtʃɑːp/,M AH0 CH AA1 P,1,0,1,1.0,1,0.7253,"NCA_KNN_Acoustic(nc=12,cosine)",5,358,Chimecho,/tʃaɪˈmɛkoʊ/,CH AY0 M EH1 K OW0,1,0.271737
+evolution,misclassified_case,66,Machop,/məˈtʃɑːp/,M AH0 CH AA1 P,1,0,1,1.0,1,0.7253,DTW_KNN,1,375,Metang,/məˈtæŋ/,M AH0 T AE1 NG,1,2.805736
+evolution,misclassified_case,66,Machop,/məˈtʃɑːp/,M AH0 CH AA1 P,1,0,1,1.0,1,0.7253,DTW_KNN,2,129,Magikarp,/ˈmædʒɪkɑːɹp/,M AE1 JH IH0 K AA0 R P,0,2.836603
+evolution,misclassified_case,66,Machop,/məˈtʃɑːp/,M AH0 CH AA1 P,1,0,1,1.0,1,0.7253,DTW_KNN,3,164,Noctowl,/ˈnɑːktaʊl/,N AA1 K T AW0 L,1,2.903652
+evolution,misclassified_case,66,Machop,/məˈtʃɑːp/,M AH0 CH AA1 P,1,0,1,1.0,1,0.7253,DTW_KNN,4,219,Magcargo,/mæɡˈkɑːɹɡoʊ/,M AE0 G K AA1 R G OW0,1,2.92763
+evolution,misclassified_case,66,Machop,/məˈtʃɑːp/,M AH0 CH AA1 P,1,0,1,1.0,1,0.7253,DTW_KNN,5,290,Nincada,/nɪnˈkɑːdə/,N IH0 N K AA1 D AH0,0,3.031302
+evolution,misclassified_case,318,Carvanha,/kɑːɹˈvɑːnə/,K AA0 R V AA1 N AH0,1,0,1,1.0,1,0.8166,"NCA_KNN_Acoustic(nc=12,cosine)",1,159,Croconaw,/ˈkɹɑːkənɑː/,K R AA1 K AH0 N AA0,1,0.097141
+evolution,misclassified_case,318,Carvanha,/kɑːɹˈvɑːnə/,K AA0 R V AA1 N AH0,1,0,1,1.0,1,0.8166,"NCA_KNN_Acoustic(nc=12,cosine)",2,62,Poliwrath,/ˈpɑːliːɹæθ/,P AA1 L IY0 R AE0 TH,1,0.131128
+evolution,misclassified_case,318,Carvanha,/kɑːɹˈvɑːnə/,K AA0 R V AA1 N AH0,1,0,1,1.0,1,0.8166,"NCA_KNN_Acoustic(nc=12,cosine)",3,389,Torterra,/tɔːɹˈtɛɹə/,T AO0 R T EH1 R AH0,1,0.160481
+evolution,misclassified_case,318,Carvanha,/kɑːɹˈvɑːnə/,K AA0 R V AA1 N AH0,1,0,1,1.0,1,0.8166,"NCA_KNN_Acoustic(nc=12,cosine)",4,323,Camerupt,/ˈkæmɚʌpt/,K AE1 M ER0 AH0 P T,1,0.176804
+evolution,misclassified_case,318,Carvanha,/kɑːɹˈvɑːnə/,K AA0 R V AA1 N AH0,1,0,1,1.0,1,0.8166,"NCA_KNN_Acoustic(nc=12,cosine)",5,329,Vibrava,/vaɪˈbɹɑːvə/,V AY0 B R AA1 V AH0,1,0.20237
+evolution,misclassified_case,318,Carvanha,/kɑːɹˈvɑːnə/,K AA0 R V AA1 N AH0,1,0,1,1.0,1,0.8166,DTW_KNN,1,565,Carracosta,/ˌkɑːɹəˈkɑːstə/,K AA2 R AH0 K AA1 S T AH0,1,3.163464
+evolution,misclassified_case,318,Carvanha,/kɑːɹˈvɑːnə/,K AA0 R V AA1 N AH0,1,0,1,1.0,1,0.8166,DTW_KNN,2,496,Servine,/ˈsɝːvaɪn/,S ER1 V AY0 N,1,3.187461
+evolution,misclassified_case,318,Carvanha,/kɑːɹˈvɑːnə/,K AA0 R V AA1 N AH0,1,0,1,1.0,1,0.8166,DTW_KNN,3,813,Scorbunny,/ˈskɔːɹbʌniː/,S K AO1 R B AH0 N IY0,0,3.257519
+evolution,misclassified_case,318,Carvanha,/kɑːɹˈvɑːnə/,K AA0 R V AA1 N AH0,1,0,1,1.0,1,0.8166,DTW_KNN,4,740,Crabominable,/kræbˈɑːmɪnəbəl/,K R AE0 B AA1 M IH0 N AH0 B AH0 L,1,3.258742
+evolution,misclassified_case,318,Carvanha,/kɑːɹˈvɑːnə/,K AA0 R V AA1 N AH0,1,0,1,1.0,1,0.8166,DTW_KNN,5,752,Araquanid,/əˈɹæːkwənɪd/,AH0 R AE1 K W AH0 N IH0 D,1,3.26001
+evolution,misclassified_case,698,Amaura,/əˈmɔːɹə/,AH0 M AO1 R AH0,1,0,1,1.0,1,1.0,"NCA_KNN_Acoustic(nc=12,cosine)",1,61,Poliwhirl,/ˈpɑːliːwɝːl/,P AA1 L IY0 W ER0 L,1,0.09477
+evolution,misclassified_case,698,Amaura,/əˈmɔːɹə/,AH0 M AO1 R AH0,1,0,1,1.0,1,1.0,"NCA_KNN_Acoustic(nc=12,cosine)",2,979,Annihilape,/əˈnaɪəleɪp/,AH0 N AY1 AH0 L EY0 P,1,0.097442
+evolution,misclassified_case,698,Amaura,/əˈmɔːɹə/,AH0 M AO1 R AH0,1,0,1,1.0,1,1.0,"NCA_KNN_Acoustic(nc=12,cosine)",3,930,Arboliva,/ɑɹˈbɑːləvə/,AA0 R B AA1 L AH0 V AH0,1,0.10543
+evolution,misclassified_case,698,Amaura,/əˈmɔːɹə/,AH0 M AO1 R AH0,1,0,1,1.0,1,1.0,"NCA_KNN_Acoustic(nc=12,cosine)",4,294,Loudred,/ˈlaʊdɹɛd/,L AW1 D R EH0 D,1,0.126609
+evolution,misclassified_case,698,Amaura,/əˈmɔːɹə/,AH0 M AO1 R AH0,1,0,1,1.0,1,1.0,"NCA_KNN_Acoustic(nc=12,cosine)",5,424,Ambipom,/ˈæmbɪpɑːm/,AE1 M B IH0 P AA0 M,1,0.126825
+evolution,misclassified_case,698,Amaura,/əˈmɔːɹə/,AH0 M AO1 R AH0,1,0,1,1.0,1,1.0,DTW_KNN,1,271,Lombre,/ˈlɑːmbɹeɪ/,L AA1 M B R EY0,1,2.968058
+evolution,misclassified_case,698,Amaura,/əˈmɔːɹə/,AH0 M AO1 R AH0,1,0,1,1.0,1,1.0,DTW_KNN,2,192,Sunflora,/ˌsʌnˈflɔːɹə/,S AH2 N F L AO1 R AH0,1,3.111243
+evolution,misclassified_case,698,Amaura,/əˈmɔːɹə/,AH0 M AO1 R AH0,1,0,1,1.0,1,1.0,DTW_KNN,3,792,Lunala,/luːˈnɑːlə/,L UW0 N AA1 L AH0,1,3.359135
+evolution,misclassified_case,698,Amaura,/əˈmɔːɹə/,AH0 M AO1 R AH0,1,0,1,1.0,1,1.0,DTW_KNN,4,930,Arboliva,/ɑɹˈbɑːləvə/,AA0 R B AA1 L AH0 V AH0,1,3.375283
+evolution,misclassified_case,698,Amaura,/əˈmɔːɹə/,AH0 M AO1 R AH0,1,0,1,1.0,1,1.0,DTW_KNN,5,687,Malamar,/ˈmæləmɑːɹ/,M AE1 L AH0 M AA0 R,1,3.38006
+evolution,misclassified_case,97,Hypno,/ˈhɪpnoʊ/,HH IH1 P N OW0,1,1,0,0.0,0,0.265,"NCA_KNN_Acoustic(nc=12,cosine)",1,633,Deino,/ˈdaɪnoʊ/,D AY1 N OW0,0,0.034547
+evolution,misclassified_case,97,Hypno,/ˈhɪpnoʊ/,HH IH1 P N OW0,1,1,0,0.0,0,0.265,"NCA_KNN_Acoustic(nc=12,cosine)",2,602,Tynamo,/ˈtaɪnəmoʊ/,T AY1 N AH0 M OW0,0,0.126514
+evolution,misclassified_case,97,Hypno,/ˈhɪpnoʊ/,HH IH1 P N OW0,1,1,0,0.0,0,0.265,"NCA_KNN_Acoustic(nc=12,cosine)",3,431,Glameow,/ˈɡlæmiːaʊ/,G L AE1 M IY0 AW0,0,0.157743
+evolution,misclassified_case,97,Hypno,/ˈhɪpnoʊ/,HH IH1 P N OW0,1,1,0,0.0,0,0.265,"NCA_KNN_Acoustic(nc=12,cosine)",4,803,Poipole,/ˈpɔːɪpɔl/,P OY1 P AO0 L,0,0.160735
+evolution,misclassified_case,97,Hypno,/ˈhɪpnoʊ/,HH IH1 P N OW0,1,1,0,0.0,0,0.265,"NCA_KNN_Acoustic(nc=12,cosine)",5,236,Tyrogue,/ˈtaɪɹoʊɡ/,T AY1 R OW0 G,0,0.161529
+evolution,misclassified_case,97,Hypno,/ˈhɪpnoʊ/,HH IH1 P N OW0,1,1,0,0.0,0,0.265,DTW_KNN,1,633,Deino,/ˈdaɪnoʊ/,D AY1 N OW0,0,2.274427
+evolution,misclassified_case,97,Hypno,/ˈhɪpnoʊ/,HH IH1 P N OW0,1,1,0,0.0,0,0.265,DTW_KNN,2,519,Pidove,/piːˈdʌv/,P IY0 D AH1 V,0,2.628281
+evolution,misclassified_case,97,Hypno,/ˈhɪpnoʊ/,HH IH1 P N OW0,1,1,0,0.0,0,0.265,DTW_KNN,3,170,Chinchou,/ˈtʃɪntʃaʊ/,CH IH1 N CH AW0,0,2.667689
+evolution,misclassified_case,97,Hypno,/ˈhɪpnoʊ/,HH IH1 P N OW0,1,1,0,0.0,0,0.265,DTW_KNN,4,834,Drednaw,/ˈdɹɛdnɑː/,D R EH1 D N AA0,1,2.745714
+evolution,misclassified_case,97,Hypno,/ˈhɪpnoʊ/,HH IH1 P N OW0,1,1,0,0.0,0,0.265,DTW_KNN,5,572,Minccino,/mɪnˈtʃiːnoʊ/,M IH0 N CH IY1 N OW0,0,2.745779
+evolution,misclassified_case,901,Ursaluna,/ˌɝsəˈluːnə/,ER2 S AH0 L UW1 N AH0,1,1,0,0.0,1,0.6353,"NCA_KNN_Acoustic(nc=12,cosine)",1,175,Togepi,/ˈtoʊgəpiː/,T OW1 G AH0 P IY0,0,0.184029
+evolution,misclassified_case,901,Ursaluna,/ˌɝsəˈluːnə/,ER2 S AH0 L UW1 N AH0,1,1,0,0.0,1,0.6353,"NCA_KNN_Acoustic(nc=12,cosine)",2,564,Tirtouga,/tɪɹˈtuːɡə/,T IH0 R T UW1 G AH0,0,0.219534
+evolution,misclassified_case,901,Ursaluna,/ˌɝsəˈluːnə/,ER2 S AH0 L UW1 N AH0,1,1,0,0.0,1,0.6353,"NCA_KNN_Acoustic(nc=12,cosine)",3,74,Geodude,/ˈdʒiːoʊduːd/,JH IY1 OW0 D UW0 D,0,0.235844
+evolution,misclassified_case,901,Ursaluna,/ˌɝsəˈluːnə/,ER2 S AH0 L UW1 N AH0,1,1,0,0.0,1,0.6353,"NCA_KNN_Acoustic(nc=12,cosine)",4,296,Makuhita,/ˌmɑːkuːˈhiːtə/,M AA2 K UW0 HH IY1 T AH0,0,0.247629
+evolution,misclassified_case,901,Ursaluna,/ˌɝsəˈluːnə/,ER2 S AH0 L UW1 N AH0,1,1,0,0.0,1,0.6353,"NCA_KNN_Acoustic(nc=12,cosine)",5,152,Chikorita,/ˌtʃɪkɔːɹˈiːɾə/,CH IH2 K AO0 R IY1 T AH0,0,0.254797
+evolution,misclassified_case,901,Ursaluna,/ˌɝsəˈluːnə/,ER2 S AH0 L UW1 N AH0,1,1,0,0.0,1,0.6353,DTW_KNN,1,864,Cursola,/ˈkɝsələ/,K ER1 S AH0 L AH0,1,2.609014
+evolution,misclassified_case,901,Ursaluna,/ˌɝsəˈluːnə/,ER2 S AH0 L UW1 N AH0,1,1,0,0.0,1,0.6353,DTW_KNN,2,222,Corsola,/ˈkɔːɹsələ/,K AO1 R S AH0 L AH0,0,2.742684
+evolution,misclassified_case,901,Ursaluna,/ˌɝsəˈluːnə/,ER2 S AH0 L UW1 N AH0,1,1,0,0.0,1,0.6353,DTW_KNN,3,14,Kakuna,/kəˈkuːnə/,K AH0 K UW1 N AH0,1,2.934212
+evolution,misclassified_case,901,Ursaluna,/ˌɝsəˈluːnə/,ER2 S AH0 L UW1 N AH0,1,1,0,0.0,1,0.6353,DTW_KNN,4,847,Barraskewda,/ˌbɛrəˈskjuːdə/,B EH2 R AH0 S K Y UW1 D AH0,1,3.100677
+evolution,misclassified_case,901,Ursaluna,/ˌɝsəˈluːnə/,ER2 S AH0 L UW1 N AH0,1,1,0,0.0,1,0.6353,DTW_KNN,5,116,Horsea,/ˈhɔːɹsiː/,HH AO1 R S IY0,0,3.140909

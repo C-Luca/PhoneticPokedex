@@ -1,0 +1,1152 @@
+{
+  "classification": {
+    "evolution": {
+      "Baseline::DummyClassifier": {
+        "fold_0": {
+          "strategy": "most_frequent"
+        },
+        "fold_1": {
+          "strategy": "most_frequent"
+        },
+        "fold_2": {
+          "strategy": "most_frequent"
+        },
+        "fold_3": {
+          "strategy": "most_frequent"
+        },
+        "fold_4": {
+          "strategy": "most_frequent"
+        }
+      },
+      "IPA::LogisticRegression": {
+        "fold_0": {
+          "clf__C": 0.01
+        },
+        "fold_1": {
+          "clf__C": 0.01
+        },
+        "fold_2": {
+          "clf__C": 0.01
+        },
+        "fold_3": {
+          "clf__C": 0.01
+        },
+        "fold_4": {
+          "clf__C": 0.01
+        }
+      },
+      "IPA::GaussianNB": {
+        "fold_0": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_1": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_2": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_3": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_4": {
+          "clf__var_smoothing": 0.1
+        }
+      },
+      "IPA::NCA_KNN": {
+        "fold_0": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 4
+        },
+        "fold_1": {
+          "knn__metric": "cosine",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 4
+        },
+        "fold_2": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 4
+        },
+        "fold_3": {
+          "knn__metric": "cosine",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 4
+        },
+        "fold_4": {
+          "knn__metric": "cosine",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 8
+        }
+      },
+      "IPA::SVC_RBF": {
+        "fold_0": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "fold_1": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "fold_2": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "fold_3": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "fold_4": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        }
+      },
+      "IPA::RandomForest": {
+        "fold_0": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 10
+        },
+        "fold_1": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 10
+        },
+        "fold_2": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 10
+        },
+        "fold_3": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 5
+        },
+        "fold_4": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 10
+        }
+      },
+      "Acoustic::LogisticRegression": {
+        "fold_0": {
+          "clf__C": 0.01
+        },
+        "fold_1": {
+          "clf__C": 0.01
+        },
+        "fold_2": {
+          "clf__C": 0.01
+        },
+        "fold_3": {
+          "clf__C": 0.01
+        },
+        "fold_4": {
+          "clf__C": 0.01
+        }
+      },
+      "Acoustic::GaussianNB": {
+        "fold_0": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_1": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_2": {
+          "clf__var_smoothing": 1e-09
+        },
+        "fold_3": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_4": {
+          "clf__var_smoothing": 0.1
+        }
+      },
+      "Acoustic::NCA_KNN": {
+        "fold_0": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 8
+        },
+        "fold_1": {
+          "knn__metric": "cosine",
+          "knn__n_neighbors": 5,
+          "nca__n_components": 12
+        },
+        "fold_2": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 12
+        },
+        "fold_3": {
+          "knn__metric": "cosine",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 12
+        },
+        "fold_4": {
+          "knn__metric": "cosine",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 12
+        }
+      },
+      "Acoustic::SVC_RBF": {
+        "fold_0": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        },
+        "fold_1": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "fold_2": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        },
+        "fold_3": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        },
+        "fold_4": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        }
+      },
+      "Acoustic::RandomForest": {
+        "fold_0": {
+          "clf__max_depth": 5,
+          "clf__min_samples_leaf": 10
+        },
+        "fold_1": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 3
+        },
+        "fold_2": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 5
+        },
+        "fold_3": {
+          "clf__max_depth": 5,
+          "clf__min_samples_leaf": 10
+        },
+        "fold_4": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 3
+        }
+      },
+      "Hybrid::LogisticRegression": {
+        "fold_0": {
+          "clf__C": 0.01
+        },
+        "fold_1": {
+          "clf__C": 0.01
+        },
+        "fold_2": {
+          "clf__C": 0.01
+        },
+        "fold_3": {
+          "clf__C": 0.01
+        },
+        "fold_4": {
+          "clf__C": 0.01
+        }
+      },
+      "Hybrid::GaussianNB": {
+        "fold_0": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_1": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_2": {
+          "clf__var_smoothing": 0.001
+        },
+        "fold_3": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_4": {
+          "clf__var_smoothing": 0.1
+        }
+      },
+      "Hybrid::NCA_KNN": {
+        "fold_0": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 8
+        },
+        "fold_1": {
+          "knn__metric": "cosine",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 8
+        },
+        "fold_2": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 4
+        },
+        "fold_3": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 8
+        },
+        "fold_4": {
+          "knn__metric": "cosine",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 12
+        }
+      },
+      "Hybrid::SVC_RBF": {
+        "fold_0": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "fold_1": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "fold_2": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "fold_3": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "fold_4": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        }
+      },
+      "Hybrid::RandomForest": {
+        "fold_0": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 3
+        },
+        "fold_1": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 3
+        },
+        "fold_2": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 10
+        },
+        "fold_3": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 5
+        },
+        "fold_4": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 10
+        }
+      },
+      "Acoustic_Seq::DTW_KNN": {
+        "fold_0": {
+          "n_neighbors": 5,
+          "inner_roc_auc": 0.594635
+        },
+        "fold_1": {
+          "n_neighbors": 11,
+          "inner_roc_auc": 0.615411
+        },
+        "fold_2": {
+          "n_neighbors": 7,
+          "inner_roc_auc": 0.604783
+        },
+        "fold_3": {
+          "n_neighbors": 15,
+          "inner_roc_auc": 0.581077
+        },
+        "fold_4": {
+          "n_neighbors": 11,
+          "inner_roc_auc": 0.600913
+        }
+      }
+    },
+    "weight_extreme": {
+      "Baseline::DummyClassifier": {
+        "fold_0": {
+          "strategy": "most_frequent"
+        },
+        "fold_1": {
+          "strategy": "most_frequent"
+        },
+        "fold_2": {
+          "strategy": "most_frequent"
+        },
+        "fold_3": {
+          "strategy": "most_frequent"
+        },
+        "fold_4": {
+          "strategy": "most_frequent"
+        }
+      },
+      "IPA::LogisticRegression": {
+        "fold_0": {
+          "clf__C": 0.01
+        },
+        "fold_1": {
+          "clf__C": 0.01
+        },
+        "fold_2": {
+          "clf__C": 0.01
+        },
+        "fold_3": {
+          "clf__C": 0.01
+        },
+        "fold_4": {
+          "clf__C": 0.1
+        }
+      },
+      "IPA::GaussianNB": {
+        "fold_0": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_1": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_2": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_3": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_4": {
+          "clf__var_smoothing": 0.1
+        }
+      },
+      "IPA::NCA_KNN": {
+        "fold_0": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 9,
+          "nca__n_components": 4
+        },
+        "fold_1": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 8
+        },
+        "fold_2": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 8
+        },
+        "fold_3": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 9,
+          "nca__n_components": 4
+        },
+        "fold_4": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 8
+        }
+      },
+      "IPA::SVC_RBF": {
+        "fold_0": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "fold_1": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "fold_2": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        },
+        "fold_3": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "fold_4": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        }
+      },
+      "IPA::RandomForest": {
+        "fold_0": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 3
+        },
+        "fold_1": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 10
+        },
+        "fold_2": {
+          "clf__max_depth": 5,
+          "clf__min_samples_leaf": 3
+        },
+        "fold_3": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 10
+        },
+        "fold_4": {
+          "clf__max_depth": 5,
+          "clf__min_samples_leaf": 10
+        }
+      },
+      "Acoustic::LogisticRegression": {
+        "fold_0": {
+          "clf__C": 0.1
+        },
+        "fold_1": {
+          "clf__C": 0.01
+        },
+        "fold_2": {
+          "clf__C": 0.01
+        },
+        "fold_3": {
+          "clf__C": 0.1
+        },
+        "fold_4": {
+          "clf__C": 0.1
+        }
+      },
+      "Acoustic::GaussianNB": {
+        "fold_0": {
+          "clf__var_smoothing": 1e-09
+        },
+        "fold_1": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_2": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_3": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_4": {
+          "clf__var_smoothing": 0.1
+        }
+      },
+      "Acoustic::NCA_KNN": {
+        "fold_0": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 12
+        },
+        "fold_1": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 12
+        },
+        "fold_2": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 12
+        },
+        "fold_3": {
+          "knn__metric": "cosine",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 12
+        },
+        "fold_4": {
+          "knn__metric": "cosine",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 8
+        }
+      },
+      "Acoustic::SVC_RBF": {
+        "fold_0": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        },
+        "fold_1": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        },
+        "fold_2": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        },
+        "fold_3": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        },
+        "fold_4": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        }
+      },
+      "Acoustic::RandomForest": {
+        "fold_0": {
+          "clf__max_depth": 7,
+          "clf__min_samples_leaf": 10
+        },
+        "fold_1": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 10
+        },
+        "fold_2": {
+          "clf__max_depth": 7,
+          "clf__min_samples_leaf": 3
+        },
+        "fold_3": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 5
+        },
+        "fold_4": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 5
+        }
+      },
+      "Hybrid::LogisticRegression": {
+        "fold_0": {
+          "clf__C": 0.01
+        },
+        "fold_1": {
+          "clf__C": 0.01
+        },
+        "fold_2": {
+          "clf__C": 0.01
+        },
+        "fold_3": {
+          "clf__C": 0.01
+        },
+        "fold_4": {
+          "clf__C": 0.1
+        }
+      },
+      "Hybrid::GaussianNB": {
+        "fold_0": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_1": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_2": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_3": {
+          "clf__var_smoothing": 0.1
+        },
+        "fold_4": {
+          "clf__var_smoothing": 1e-09
+        }
+      },
+      "Hybrid::NCA_KNN": {
+        "fold_0": {
+          "knn__metric": "cosine",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 12
+        },
+        "fold_1": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 4
+        },
+        "fold_2": {
+          "knn__metric": "euclidean",
+          "knn__n_neighbors": 9,
+          "nca__n_components": 4
+        },
+        "fold_3": {
+          "knn__metric": "cosine",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 12
+        },
+        "fold_4": {
+          "knn__metric": "cosine",
+          "knn__n_neighbors": 15,
+          "nca__n_components": 12
+        }
+      },
+      "Hybrid::SVC_RBF": {
+        "fold_0": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "fold_1": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        },
+        "fold_2": {
+          "clf__C": 1.0,
+          "clf__gamma": "scale"
+        },
+        "fold_3": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        },
+        "fold_4": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        }
+      },
+      "Hybrid::RandomForest": {
+        "fold_0": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 3
+        },
+        "fold_1": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 10
+        },
+        "fold_2": {
+          "clf__max_depth": 7,
+          "clf__min_samples_leaf": 5
+        },
+        "fold_3": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 3
+        },
+        "fold_4": {
+          "clf__max_depth": 7,
+          "clf__min_samples_leaf": 10
+        }
+      },
+      "Acoustic_Seq::DTW_KNN": {
+        "fold_0": {
+          "n_neighbors": 11,
+          "inner_roc_auc": 0.656558
+        },
+        "fold_1": {
+          "n_neighbors": 15,
+          "inner_roc_auc": 0.598513
+        },
+        "fold_2": {
+          "n_neighbors": 11,
+          "inner_roc_auc": 0.625655
+        },
+        "fold_3": {
+          "n_neighbors": 11,
+          "inner_roc_auc": 0.57511
+        },
+        "fold_4": {
+          "n_neighbors": 15,
+          "inner_roc_auc": 0.675813
+        }
+      }
+    }
+  },
+  "regression": {
+    "log10_weight": {
+      "Baseline::DummyRegressor": {
+        "fold_0": {
+          "strategy": "mean"
+        },
+        "fold_1": {
+          "strategy": "mean"
+        },
+        "fold_2": {
+          "strategy": "mean"
+        },
+        "fold_3": {
+          "strategy": "mean"
+        },
+        "fold_4": {
+          "strategy": "mean"
+        }
+      },
+      "IPA::Ridge": {
+        "fold_0": {
+          "reg__alpha": 100.0
+        },
+        "fold_1": {
+          "reg__alpha": 100.0
+        },
+        "fold_2": {
+          "reg__alpha": 100.0
+        },
+        "fold_3": {
+          "reg__alpha": 100.0
+        },
+        "fold_4": {
+          "reg__alpha": 100.0
+        }
+      },
+      "IPA::SVR_RBF": {
+        "fold_0": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        },
+        "fold_1": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        },
+        "fold_2": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        },
+        "fold_3": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.1,
+          "reg__gamma": 0.01
+        },
+        "fold_4": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        }
+      },
+      "IPA::RandomForestRegressor": {
+        "fold_0": {
+          "reg__max_depth": 3,
+          "reg__min_samples_leaf": 10
+        },
+        "fold_1": {
+          "reg__max_depth": 3,
+          "reg__min_samples_leaf": 10
+        },
+        "fold_2": {
+          "reg__max_depth": 3,
+          "reg__min_samples_leaf": 10
+        },
+        "fold_3": {
+          "reg__max_depth": 3,
+          "reg__min_samples_leaf": 3
+        },
+        "fold_4": {
+          "reg__max_depth": 5,
+          "reg__min_samples_leaf": 3
+        }
+      },
+      "Acoustic::Ridge": {
+        "fold_0": {
+          "reg__alpha": 100.0
+        },
+        "fold_1": {
+          "reg__alpha": 100.0
+        },
+        "fold_2": {
+          "reg__alpha": 100.0
+        },
+        "fold_3": {
+          "reg__alpha": 100.0
+        },
+        "fold_4": {
+          "reg__alpha": 100.0
+        }
+      },
+      "Acoustic::SVR_RBF": {
+        "fold_0": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        },
+        "fold_1": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        },
+        "fold_2": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        },
+        "fold_3": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        },
+        "fold_4": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        }
+      },
+      "Acoustic::RandomForestRegressor": {
+        "fold_0": {
+          "reg__max_depth": 7,
+          "reg__min_samples_leaf": 3
+        },
+        "fold_1": {
+          "reg__max_depth": 7,
+          "reg__min_samples_leaf": 5
+        },
+        "fold_2": {
+          "reg__max_depth": 3,
+          "reg__min_samples_leaf": 5
+        },
+        "fold_3": {
+          "reg__max_depth": 7,
+          "reg__min_samples_leaf": 10
+        },
+        "fold_4": {
+          "reg__max_depth": 5,
+          "reg__min_samples_leaf": 3
+        }
+      },
+      "Hybrid::Ridge": {
+        "fold_0": {
+          "reg__alpha": 100.0
+        },
+        "fold_1": {
+          "reg__alpha": 100.0
+        },
+        "fold_2": {
+          "reg__alpha": 100.0
+        },
+        "fold_3": {
+          "reg__alpha": 100.0
+        },
+        "fold_4": {
+          "reg__alpha": 100.0
+        }
+      },
+      "Hybrid::SVR_RBF": {
+        "fold_0": {
+          "reg__C": 1.0,
+          "reg__epsilon": 0.2,
+          "reg__gamma": "scale"
+        },
+        "fold_1": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        },
+        "fold_2": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        },
+        "fold_3": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        },
+        "fold_4": {
+          "reg__C": 0.1,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        }
+      },
+      "Hybrid::RandomForestRegressor": {
+        "fold_0": {
+          "reg__max_depth": 5,
+          "reg__min_samples_leaf": 3
+        },
+        "fold_1": {
+          "reg__max_depth": 5,
+          "reg__min_samples_leaf": 5
+        },
+        "fold_2": {
+          "reg__max_depth": 3,
+          "reg__min_samples_leaf": 5
+        },
+        "fold_3": {
+          "reg__max_depth": 5,
+          "reg__min_samples_leaf": 5
+        },
+        "fold_4": {
+          "reg__max_depth": 5,
+          "reg__min_samples_leaf": 3
+        }
+      }
+    },
+    "base_stat_total": {
+      "Baseline::DummyRegressor": {
+        "fold_0": {
+          "strategy": "mean"
+        },
+        "fold_1": {
+          "strategy": "mean"
+        },
+        "fold_2": {
+          "strategy": "mean"
+        },
+        "fold_3": {
+          "strategy": "mean"
+        },
+        "fold_4": {
+          "strategy": "mean"
+        }
+      },
+      "IPA::Ridge": {
+        "fold_0": {
+          "reg__alpha": 100.0
+        },
+        "fold_1": {
+          "reg__alpha": 100.0
+        },
+        "fold_2": {
+          "reg__alpha": 100.0
+        },
+        "fold_3": {
+          "reg__alpha": 100.0
+        },
+        "fold_4": {
+          "reg__alpha": 100.0
+        }
+      },
+      "IPA::SVR_RBF": {
+        "fold_0": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.05,
+          "reg__gamma": 0.01
+        },
+        "fold_1": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.05,
+          "reg__gamma": 0.01
+        },
+        "fold_2": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.05,
+          "reg__gamma": 0.01
+        },
+        "fold_3": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.05,
+          "reg__gamma": 0.01
+        },
+        "fold_4": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.05,
+          "reg__gamma": 0.01
+        }
+      },
+      "IPA::RandomForestRegressor": {
+        "fold_0": {
+          "reg__max_depth": 3,
+          "reg__min_samples_leaf": 10
+        },
+        "fold_1": {
+          "reg__max_depth": 5,
+          "reg__min_samples_leaf": 3
+        },
+        "fold_2": {
+          "reg__max_depth": 3,
+          "reg__min_samples_leaf": 10
+        },
+        "fold_3": {
+          "reg__max_depth": 3,
+          "reg__min_samples_leaf": 10
+        },
+        "fold_4": {
+          "reg__max_depth": 5,
+          "reg__min_samples_leaf": 10
+        }
+      },
+      "Acoustic::Ridge": {
+        "fold_0": {
+          "reg__alpha": 100.0
+        },
+        "fold_1": {
+          "reg__alpha": 100.0
+        },
+        "fold_2": {
+          "reg__alpha": 100.0
+        },
+        "fold_3": {
+          "reg__alpha": 100.0
+        },
+        "fold_4": {
+          "reg__alpha": 100.0
+        }
+      },
+      "Acoustic::SVR_RBF": {
+        "fold_0": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.05,
+          "reg__gamma": 0.01
+        },
+        "fold_1": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.05,
+          "reg__gamma": 0.01
+        },
+        "fold_2": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.05,
+          "reg__gamma": 0.01
+        },
+        "fold_3": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        },
+        "fold_4": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        }
+      },
+      "Acoustic::RandomForestRegressor": {
+        "fold_0": {
+          "reg__max_depth": 5,
+          "reg__min_samples_leaf": 10
+        },
+        "fold_1": {
+          "reg__max_depth": 5,
+          "reg__min_samples_leaf": 5
+        },
+        "fold_2": {
+          "reg__max_depth": 3,
+          "reg__min_samples_leaf": 3
+        },
+        "fold_3": {
+          "reg__max_depth": 7,
+          "reg__min_samples_leaf": 10
+        },
+        "fold_4": {
+          "reg__max_depth": 7,
+          "reg__min_samples_leaf": 10
+        }
+      },
+      "Hybrid::Ridge": {
+        "fold_0": {
+          "reg__alpha": 100.0
+        },
+        "fold_1": {
+          "reg__alpha": 100.0
+        },
+        "fold_2": {
+          "reg__alpha": 100.0
+        },
+        "fold_3": {
+          "reg__alpha": 100.0
+        },
+        "fold_4": {
+          "reg__alpha": 100.0
+        }
+      },
+      "Hybrid::SVR_RBF": {
+        "fold_0": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.05,
+          "reg__gamma": 0.01
+        },
+        "fold_1": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.05,
+          "reg__gamma": 0.01
+        },
+        "fold_2": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        },
+        "fold_3": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        },
+        "fold_4": {
+          "reg__C": 10.0,
+          "reg__epsilon": 0.2,
+          "reg__gamma": 0.01
+        }
+      },
+      "Hybrid::RandomForestRegressor": {
+        "fold_0": {
+          "reg__max_depth": 7,
+          "reg__min_samples_leaf": 10
+        },
+        "fold_1": {
+          "reg__max_depth": 7,
+          "reg__min_samples_leaf": 3
+        },
+        "fold_2": {
+          "reg__max_depth": 3,
+          "reg__min_samples_leaf": 3
+        },
+        "fold_3": {
+          "reg__max_depth": 7,
+          "reg__min_samples_leaf": 3
+        },
+        "fold_4": {
+          "reg__max_depth": 7,
+          "reg__min_samples_leaf": 10
+        }
+      }
+    }
+  }
+}

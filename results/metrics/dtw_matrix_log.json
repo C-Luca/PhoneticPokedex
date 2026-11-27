@@ -1,0 +1,151 @@
+{
+  "n_species": 982,
+  "metric": "euclidean_on_cmvn_13mfcc",
+  "length_normalized": true,
+  "from_cache": false,
+  "elapsed_sec": 15.668,
+  "off_diagonal_stats": {
+    "min": 1.478404559775238,
+    "p05": 3.4103648709093926,
+    "median": 4.099794083101976,
+    "p95": 4.728395872415504,
+    "max": 5.67664115526751
+  },
+  "sample_nearest_neighbors": {
+    "Pikachu": [
+      {
+        "species_id": 613,
+        "name": "Cubchoo",
+        "dtw_distance": 2.479511
+      },
+      {
+        "species_id": 406,
+        "name": "Budew",
+        "dtw_distance": 2.754583
+      },
+      {
+        "species_id": 178,
+        "name": "Xatu",
+        "dtw_distance": 2.878127
+      },
+      {
+        "species_id": 177,
+        "name": "Natu",
+        "dtw_distance": 2.913952
+      },
+      {
+        "species_id": 358,
+        "name": "Chimecho",
+        "dtw_distance": 2.918987
+      }
+    ],
+    "Pichu": [
+      {
+        "species_id": 243,
+        "name": "Raikou",
+        "dtw_distance": 2.358613
+      },
+      {
+        "species_id": 252,
+        "name": "Treecko",
+        "dtw_distance": 2.653059
+      },
+      {
+        "species_id": 204,
+        "name": "Pineco",
+        "dtw_distance": 2.722386
+      },
+      {
+        "species_id": 132,
+        "name": "Ditto",
+        "dtw_distance": 2.811101
+      },
+      {
+        "species_id": 619,
+        "name": "Mienfoo",
+        "dtw_distance": 2.847992
+      }
+    ],
+    "Bulbasaur": [
+      {
+        "species_id": 139,
+        "name": "Omastar",
+        "dtw_distance": 2.296902
+      },
+      {
+        "species_id": 525,
+        "name": "Boldore",
+        "dtw_distance": 2.464446
+      },
+      {
+        "species_id": 293,
+        "name": "Whismur",
+        "dtw_distance": 2.561948
+      },
+      {
+        "species_id": 2,
+        "name": "Ivysaur",
+        "dtw_distance": 2.590364
+      },
+      {
+        "species_id": 3,
+        "name": "Venusaur",
+        "dtw_distance": 2.726245
+      }
+    ],
+    "Snorlax": [
+      {
+        "species_id": 684,
+        "name": "Swirlix",
+        "dtw_distance": 2.703278
+      },
+      {
+        "species_id": 528,
+        "name": "Swoobat",
+        "dtw_distance": 2.719942
+      },
+      {
+        "species_id": 361,
+        "name": "Snorunt",
+        "dtw_distance": 2.734134
+      },
+      {
+        "species_id": 208,
+        "name": "Steelix",
+        "dtw_distance": 2.858296
+      },
+      {
+        "species_id": 670,
+        "name": "Floette",
+        "dtw_distance": 2.918303
+      }
+    ],
+    "Charizard": [
+      {
+        "species_id": 718,
+        "name": "Zygarde",
+        "dtw_distance": 2.740094
+      },
+      {
+        "species_id": 880,
+        "name": "Dracozolt",
+        "dtw_distance": 2.960596
+      },
+      {
+        "species_id": 94,
+        "name": "Gengar",
+        "dtw_distance": 3.00936
+      },
+      {
+        "species_id": 47,
+        "name": "Parasect",
+        "dtw_distance": 3.016454
+      },
+      {
+        "species_id": 864,
+        "name": "Cursola",
+        "dtw_distance": 3.050684
+      }
+    ]
+  }
+}

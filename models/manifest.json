@@ -1,0 +1,139 @@
+{
+  "classification": {
+    "evolution": {
+      "IPA": {
+        "model_name": "SVC_RBF",
+        "params": {
+          "clf__C": 0.1,
+          "clf__gamma": 0.01
+        },
+        "cv_roc_auc_mean": 0.69011570077987,
+        "cv_roc_auc_std": 0.0348423370484054,
+        "cv_roc_auc_oof": 0.6845059880239521,
+        "artifact": "evolution_IPA.joblib"
+      },
+      "Acoustic": {
+        "model_name": "RandomForest",
+        "params": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 3
+        },
+        "cv_roc_auc_mean": 0.692245004546218,
+        "cv_roc_auc_std": 0.0363210474506231,
+        "cv_roc_auc_oof": 0.6921010919337794,
+        "artifact": "evolution_Acoustic.joblib"
+      },
+      "Hybrid": {
+        "model_name": "RandomForest",
+        "params": {
+          "clf__max_depth": 3,
+          "clf__min_samples_leaf": 3
+        },
+        "cv_roc_auc_mean": 0.7068164743569325,
+        "cv_roc_auc_std": 0.0366205755523141,
+        "cv_roc_auc_oof": 0.7044167966587832,
+        "artifact": "evolution_Hybrid.joblib"
+      }
+    },
+    "weight_extreme": {
+      "IPA": {
+        "model_name": "LogisticRegression",
+        "params": {
+          "clf__C": 0.01
+        },
+        "cv_roc_auc_mean": 0.6735973115137346,
+        "cv_roc_auc_std": 0.0686733545491049,
+        "cv_roc_auc_oof": 0.6643094365551993,
+        "artifact": "weight_extreme_IPA.joblib"
+      },
+      "Acoustic": {
+        "model_name": "SVC_RBF",
+        "params": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        },
+        "cv_roc_auc_mean": 0.7058640171439704,
+        "cv_roc_auc_std": 0.0400976620220151,
+        "cv_roc_auc_oof": 0.7039509848831883,
+        "artifact": "weight_extreme_Acoustic.joblib"
+      },
+      "Hybrid": {
+        "model_name": "SVC_RBF",
+        "params": {
+          "clf__C": 1.0,
+          "clf__gamma": 0.01
+        },
+        "cv_roc_auc_mean": 0.7193600233781414,
+        "cv_roc_auc_std": 0.0508128283461424,
+        "cv_roc_auc_oof": 0.7104328905176363,
+        "artifact": "weight_extreme_Hybrid.joblib"
+      }
+    }
+  },
+  "regression": {
+    "log10_weight": {
+      "model_name": "SVR_RBF",
+      "feature_set": "Hybrid",
+      "params": {
+        "reg__C": 0.1,
+        "reg__epsilon": 0.2,
+        "reg__gamma": 0.01
+      },
+      "cv_r2_mean": 0.0843568695384565,
+      "cv_r2_std": 0.0062612285715581,
+      "artifact": "reg_log10_weight_Hybrid.joblib"
+    },
+    "base_stat_total": {
+      "model_name": "Ridge",
+      "feature_set": "Hybrid",
+      "params": {
+        "reg__alpha": 100.0
+      },
+      "cv_r2_mean": 0.1482628448576716,
+      "cv_r2_std": 0.0316182792631095,
+      "artifact": "reg_base_stat_total_Hybrid.joblib"
+    }
+  },
+  "presets": [
+    {
+      "name": "Kipix",
+      "slug": "kipix",
+      "ipa": "/\u02c8k\u026ap\u026aks/",
+      "arpabet": "K IH1 P IH0 K S",
+      "pronunciation_source": "g2p_en (OOV Neural Estimator)",
+      "ac_duration_sec": 0.604,
+      "audio_file": "kipix.mp3",
+      "spectrogram_file": "kipix_spec.png"
+    },
+    {
+      "name": "Moluna",
+      "slug": "moluna",
+      "ipa": "/mo\u028a\u02c8lu\u02d0n\u0259/",
+      "arpabet": "M OW0 L UW1 N AH0",
+      "pronunciation_source": "g2p_en (OOV Neural Estimator)",
+      "ac_duration_sec": 0.697,
+      "audio_file": "moluna.mp3",
+      "spectrogram_file": "moluna_spec.png"
+    },
+    {
+      "name": "Gorgadon",
+      "slug": "gorgadon",
+      "ipa": "/\u02c8\u0261\u0254\u02d0\u0279\u0261\u0259d\u0251\u02d0n/",
+      "arpabet": "G AO1 R G AH0 D AA0 N",
+      "pronunciation_source": "g2p_en (OOV Neural Estimator)",
+      "ac_duration_sec": 0.743,
+      "audio_file": "gorgadon.mp3",
+      "spectrogram_file": "gorgadon_spec.png"
+    },
+    {
+      "name": "Zippit",
+      "slug": "zippit",
+      "ipa": "/\u02c8z\u026ap\u026at/",
+      "arpabet": "Z IH1 P IH0 T",
+      "pronunciation_source": "g2p_en (OOV Neural Estimator)",
+      "ac_duration_sec": 0.673,
+      "audio_file": "zippit.mp3",
+      "spectrogram_file": "zippit_spec.png"
+    }
+  ]
+}

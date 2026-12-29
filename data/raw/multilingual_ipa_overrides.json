@@ -1,0 +1,27 @@
+{
+  "_note": "Broad IPA for names where espeak-ng applies English (or clearly wrong) reading rules. Written by hand from spelling and French/German adaptation patterns; NOT yet checked by native speakers.",
+  "fr": {
+    "Pikachu": "pikatʃu", "Raichu": "ʁajtʃu", "Pichu": "pitʃu", "Jungko": "ʒuŋko", "Hoopa": "upa", "Sharpedo": "ʃaʁpedo",
+    "Tortank": "tɔʁtɑ̃k", "Roucool": "ʁukul", "Nidoqueen": "nidokwin", "Nidoking": "nidokiŋ", "Mystherbe": "mistɛʁb",
+    "Tentacool": "tɑ̃takul", "Gravalanch": "ɡʁavalɑ̃ʃ", "Krabby": "kʁabi", "Kicklee": "kikli", "Électhor": "elɛktɔʁ",
+    "Mewtwo": "mjutu", "Mew": "mju", "Hoothoot": "utut", "Coxy": "kɔksi", "Lanturn": "lɑ̃tyʁn", "Marill": "maʁil",
+    "Azumarill": "azymaʁil", "Foretress": "fɔʁtʁɛs", "Steelix": "stiliks", "Snubbull": "snœbul", "Granbull": "ɡʁɑ̃bul",
+    "Qwilfish": "kwilfiʃ", "Ursaring": "yʁsaʁiŋ", "Octillery": "ɔktilʁi", "Phanpy": "fɑ̃pi", "Armulys": "aʁmylis",
+    "Blindalys": "blɛ̃dalis", "Parecool": "paʁekul", "Vigoroth": "viɡɔʁɔt", "Ninjask": "ninʒask", "Azurill": "azyʁil",
+    "Skitty": "skiti", "Delcatty": "dɛlkati", "Galeking": "ɡalekiŋ", "Wailmer": "wɛlmɛʁ", "Wailord": "wɛlɔʁd",
+    "Spoink": "spwɛ̃k", "Cacnea": "kaknea", "Vacilys": "vasilis", "Anorith": "anɔʁit", "Coquiperl": "kɔkipɛʁl",
+    "Relicanth": "ʁəlikɑ̃t", "Draby": "dʁabi", "Registeel": "ʁeʒistil", "Deoxys": "deɔksis", "Lixy": "liksi",
+    "Créhelf": "kʁeɛlf", "Heatran": "itʁɑ̃", "Nodulithe": "nɔdylit", "Géolithe": "ʒeɔlit", "Gigalithe": "ʒiɡalit",
+    "Fragilady": "fʁaʒiladi", "Zoroark": "zɔʁɔaʁk", "Carabing": "kaʁabiŋ", "Lewsor": "lœsɔʁ", "Limaspeed": "limaspid",
+    "Golgopathe": "ɡɔlɡɔpat", "Banshitrouye": "bɑ̃ʃitʁuj", "Séracrawl": "seʁakʁol", "Xerneas": "kzɛʁneas",
+    "Cosmovum": "kɔsmɔvɔm", "Marshadow": "maʁʃado", "Gorythmic": "ɡɔʁitmik", "Monthracite": "mɔ̃tʁasit",
+    "Angoliath": "ɑ̃ɡɔljat", "Crèmy": "kʁɛmi", "Charmilly": "ʃaʁmiji", "Wimessir": "wimesiʁ", "Éthernatos": "etɛʁnatos",
+    "Wushours": "wuʃuʁ", "Ursaking": "yʁsakiŋ", "Terracool": "teʁakul"
+  },
+  "de": {
+    "Pikachu": "piːkatʃuː", "Raichu": "ʁaɪtʃuː", "Pichu": "piːtʃuː", "Nidoqueen": "niːdoːkwiːn", "Kicklee": "kɪkliː",
+    "Nockchan": "nɔktʃan", "Mewtu": "mjuːtuː", "Mew": "mjuː", "Hoothoot": "huːthuːt", "Hoopa": "huːpaː",
+    "Registeel": "ʁeːɡɪstiːl", "Jirachi": "dʒiːʁatʃiː", "Seedraking": "zeːdʁaːkɪŋ", "Waaty": "vaːtiː",
+    "Puppance": "pʊpans", "Swaroness": "svaːʁoːnɛs", "Cupidos": "kuːpiːdɔs"
+  }
+}

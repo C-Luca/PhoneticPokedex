@@ -24,10 +24,13 @@ DATA_RAW_DIR: Path = PROJECT_ROOT / "data" / "raw"
 DATA_RAW_PRONUNCIATIONS_DIR: Path = DATA_RAW_DIR / "pronunciations"
 MANUAL_IPA_OVERRIDES_PATH: Path = DATA_RAW_DIR / "manual_ipa_overrides.json"
 DATA_AUDIO_DIR: Path = PROJECT_ROOT / "data" / "audio"
+DATA_AUDIO_VOICE2_DIR: Path = PROJECT_ROOT / "data" / "audio_voice2"
 DATA_AUDIO_CUSTOM_DIR: Path = PROJECT_ROOT / "data" / "audio_custom"
 DATA_SPECTROGRAM_CACHE_DIR: Path = PROJECT_ROOT / "data" / "spectrograms_cache"
 DATA_PROCESSED_DIR: Path = PROJECT_ROOT / "data" / "processed"
 CANONICAL_PRONUNCIATIONS_CSV: Path = DATA_PROCESSED_DIR / "canonical_pronunciations.csv"
+MULTILINGUAL_IPA_OVERRIDES_PATH: Path = DATA_RAW_DIR / "multilingual_ipa_overrides.json"
+MULTILINGUAL_FEATURES_CSV: Path = DATA_PROCESSED_DIR / "multilingual_features.csv"
 RESULTS_METRICS_DIR: Path = PROJECT_ROOT / "results" / "metrics"
 BACKUP_G2P_METRICS_DIR: Path = RESULTS_METRICS_DIR / "backup_g2p_baseline"
 PRONUNCIATION_AUDIT_JSON: Path = RESULTS_METRICS_DIR / "pronunciation_audit.json"
@@ -78,6 +81,7 @@ BASE_STAT_IDS: tuple[int, ...] = (1, 2, 3, 4, 5, 6)
 
 # Neural TTS synthesis settings
 TTS_VOICE: str = "en-US-GuyNeural"
+TTS_VOICE_2: str = "en-US-JennyNeural"  # replication voice (steps 17-18)
 TTS_RATE: str = "+0%"
 TTS_PITCH: str = "+0Hz"
 TTS_CONCURRENCY: int = 5
@@ -154,3 +158,29 @@ ACOUSTIC_FEATURE_COLS: list[str] = (
 )
 
 HYBRID_FEATURE_COLS: list[str] = IPA_FEATURE_COLS + ACOUSTIC_FEATURE_COLS
+
+# Multilingual extension (steps 08-09): PokéAPI language ids and language-neutral feature schema
+ML_LANGUAGE_IDS: dict[str, int] = {"en": 9, "ja": 1, "fr": 5, "de": 6, "ko": 3}
+
+ML_LENGTH_COLS: list[str] = ["ml_n_segments", "ml_n_syllables", "ml_n_consonants", "ml_n_long"]
+
+ML_QUALITY_COLS: list[str] = [
+    "ml_prop_voiced_obstruents",
+    "ml_prop_voiceless_obstruents",
+    "ml_prop_voiced_stops",
+    "ml_prop_voiceless_stops",
+    "ml_prop_sibilants",
+    "ml_prop_sonorants",
+    "ml_prop_high_vowels",
+    "ml_prop_front_vowels",
+    "ml_prop_back_vowels",
+    "ml_prop_low_vowels",
+    "ml_init_voiced_obstruent",
+    "ml_init_voiceless_obstruent",
+    "ml_init_sonorant",
+]
+
+ML_FEATURE_COLS: list[str] = ML_LENGTH_COLS + ML_QUALITY_COLS
+
+# Korean three-way laryngeal contrast (exploratory `ko_laryngeal` variant only)
+ML_LARYNGEAL_COLS: list[str] = ["ml_prop_aspirated", "ml_prop_tense", "ml_init_aspirated", "ml_init_tense"]

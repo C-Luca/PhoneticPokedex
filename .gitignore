@@ -14,3 +14,7 @@ venv/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Large, rebuilt by steps 15 and 17
+data/processed/hubert_embeddings.npz
+data/processed/hubert_embeddings_voice2.npz
